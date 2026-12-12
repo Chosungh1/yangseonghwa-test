@@ -256,7 +256,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     <div class="cq"><span>유형</span><div class="opts" data-k="base"><button type="button" data-v="400" aria-pressed="true">일반 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
     <div class="cq"><span>얼리버드 (2027년 2월 28일까지 계약)</span><div class="opts" data-k="early"><button type="button" data-v="50" aria-pressed="true">적용 (50만 원 할인)</button><button type="button" data-v="0" aria-pressed="false">미적용</button></div></div>
     <div class="cq"><span>같은 동에서 2세대 이상 함께</span><div class="opts" data-k="bundle"><button type="button" data-v="0" aria-pressed="true">아니요</button><button type="button" data-v="50" aria-pressed="false">예 (50만 원 할인)</button></div></div>
-    <div class="cq"><span>먼저 받은 2차 검토</span><div class="opts" data-k="pre"><button type="button" data-v="30" aria-pressed="true">현장 30만 원</button><button type="button" data-v="15" aria-pressed="false">화상 15만 원</button><button type="button" data-v="0" aria-pressed="false">받지 않음</button></div></div>
+    <div class="cq"><span>먼저 받은 검토 (사전 검토비는 2차 검토비에 포함되어 한 번만 공제됩니다)</span><div class="opts" data-k="pre"><button type="button" data-v="30" aria-pressed="true">2차 현장 30만 원</button><button type="button" data-v="15" aria-pressed="false">2차 화상 15만 원</button><button type="button" data-v="3" aria-pressed="false">사전 검토만 3만 원</button><button type="button" data-v="5" aria-pressed="false">사전 검토만 5만 원</button><button type="button" data-v="0" aria-pressed="false">받지 않음</button></div></div>
     <div class="out" id="calcout" aria-live="polite"></div>
   </div>
   <h3 style="font-size:16px;margin-top:22px">결제 방법</h3>
@@ -331,8 +331,8 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   function draw(){
     var fee=st.base-st.early-st.bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';
     h+=row('', '3차 대행비', [st.early?'얼리버드 50만 원':'',st.bundle?'묶음 할인 50만 원':''].filter(Boolean).join(' · ')+((st.early||st.bundle)?' 반영':''), fee);
-    if(st.pre)h+=row('minus','기납부 2차 검토비','착수금에서 공제',st.pre,true);
-    h+=row('', '① 계약 시 (착수금)', '대행비의 40%'+(st.pre?' − 2차 검토비':''), first);
+    if(st.pre)h+=row('minus','기납부 검토비','착수금에서 공제',st.pre,true);
+    h+=row('', '① 계약 시 (착수금)', '대행비의 40%'+(st.pre?' − 기납부 검토비':''), first);
     h+=row('', '② 구청 접수 전', '대행비의 40%', p2);
     h+=row('', '③ 구청 접수 전 (따로 결제)', '대행비의 20% · 불승인 시 전액 환불', p3);
     h+=row('tot','앞으로 낼 금액 합계','',first+p2+p3);

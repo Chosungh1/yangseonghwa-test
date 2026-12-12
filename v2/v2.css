@@ -1,0 +1,111 @@
+/* v2 — 미니멀 리디자인 (애플·테슬라 톤). 기존 마크업 위에 덧씌우는 스타일입니다. */
+html:root:root:root{
+  --ink:#1d1d1f;--sub:#6e6e73;--paper:#f5f5f7;--card:#ffffff;--line:#e3e3e8;
+  --accent:#0071e3;--navy:#1d1d1f;
+  --ok:#1a7f45;--okbg:#eaf7ef;--warn:#a85a00;--warnbg:#fff5e6;--no:#d70015;--nobg:#fff0f1;
+  --body:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --r:24px;--shadow:0 1px 2px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme:dark){html:root:root:root:not([data-theme="light"]){
+  color-scheme:dark;--ink:#f5f5f7;--sub:#9a9aa0;--paper:#000;--card:#161617;--line:#2a2a2d;
+  --accent:#2997ff;--navy:#f5f5f7;
+  --ok:#30d158;--okbg:#0f2a19;--warn:#ffb340;--warnbg:#2e2105;--no:#ff453a;--nobg:#330d0b;
+  --shadow:0 0 0 1px rgba(255,255,255,.06);
+}}
+html body{font-family:var(--body);letter-spacing:-.011em;-webkit-font-smoothing:antialiased;padding-top:52px}
+html body main{gap:18px;padding-top:12px}
+
+/* 상단 내비 */
+.v2nav{position:fixed;inset:0 0 auto 0;z-index:50;height:52px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 max(18px,calc((100% - 980px)/2));background:color-mix(in srgb,var(--paper) 78%,transparent);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.v2nav b{font-size:15px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.v2nav nav{display:flex;gap:18px}
+.v2nav a{font-size:13px;color:var(--sub);text-decoration:none;font-weight:500}
+.v2nav a[aria-current="page"],.v2nav a:hover{color:var(--ink)}
+.v2bar{position:fixed;top:52px;left:0;height:2px;width:0;background:var(--accent);z-index:51;transition:width .35s ease}
+
+/* 히어로 */
+html body .top{text-align:center;padding:44px 0 18px}
+html body .top .brand{font-size:13px;font-weight:600;color:var(--sub);letter-spacing:.06em;text-transform:none}
+html body .top h1{font-size:clamp(40px,10vw,64px);font-weight:800;line-height:1.06;letter-spacing:-.04em;margin-top:12px}
+html body .top h1 em{background:linear-gradient(90deg,#0071e3,#8a5cff 60%,#e0457b);-webkit-background-clip:text;background-clip:text;color:transparent}
+html body .top>p{font-size:clamp(17px,4.2vw,21px);color:var(--sub);margin:16px auto 0;max-width:30em;line-height:1.5}
+html body .top .period{justify-content:center;gap:10px;margin-top:28px}
+html body .top .period span{background:var(--card);border:0;box-shadow:var(--shadow);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+html body .top .period span:last-child{color:var(--sub);font-weight:500}
+html body .top p:has(>a){display:inline-block;margin:22px 6px 0!important}
+html body .top p>a{display:inline-flex;align-items:center;gap:6px;padding:11px 20px;border-radius:999px;background:var(--ink);color:var(--paper)!important;text-decoration:none;font-size:15px!important;font-weight:600!important}
+html body .top p+p>a{background:transparent;color:var(--accent)!important;padding:11px 8px}
+.v2dday{display:flex;justify-content:center;gap:28px;margin-top:30px}
+.v2dday div{display:flex;flex-direction:column;align-items:center}
+.v2dday strong{font-size:clamp(34px,8vw,48px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.v2dday small{font-size:13px;color:var(--sub);margin-top:8px}
+
+/* 질문 카드 */
+html body .q,html body .card,html body .steps li{border:0;border-radius:var(--r);box-shadow:var(--shadow);padding:26px 24px 26px}
+html body .q h2{font-size:21px;font-weight:700;letter-spacing:-.025em;gap:12px;align-items:center}
+html body .q h2 b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--paper);color:var(--sub);font-size:14px;display:grid;place-items:center}
+html body .q.v2done h2 b{background:var(--ink);color:var(--paper)}
+html body .q .hint{font-size:15px;margin:6px 0 16px}
+html body .opts{gap:8px}
+html body .opts button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:11px 18px;min-height:46px;font-weight:500;font-size:16px;transition:background .15s,color .15s,border-color .15s,transform .1s}
+html body .opts button:hover{border-color:var(--ink)}
+html body .opts button:active{transform:scale(.97)}
+html body .opts button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:600}
+html body #region{border-radius:14px!important;border:1px solid var(--line)!important;background:var(--paper)!important;padding:14px 16px!important}
+
+/* 결과 */
+html body .result{border:0;border-radius:28px;box-shadow:var(--shadow);padding:30px 26px;background:var(--card)}
+html body .result h2{font-size:clamp(26px,6.5vw,34px);font-weight:800;letter-spacing:-.035em;line-height:1.2;margin-top:14px}
+html body .result .tag{font-size:13px;font-weight:700;padding:5px 12px}
+html body .result.ok,html body .result.warn,html body .result.no{border:0}
+html body .result.ok{background:var(--okbg)}html body .result.warn{background:var(--warnbg)}html body .result.no{background:var(--nobg)}
+
+/* 문의 */
+html body .ask{background:#000;color:#f5f5f7;border-radius:28px;padding:34px 24px}
+@media (prefers-color-scheme:dark){html body .ask{background:var(--card)}}
+html body .ask h2{font-size:clamp(24px,6vw,30px);font-weight:800;letter-spacing:-.03em}
+html body .ask p{color:#a1a1a6}
+html body .ask p a{color:#2997ff}
+html body .contact a,html body .contact button{border-radius:18px;min-height:70px;padding:14px 18px;transition:transform .15s}
+html body .contact a:hover,html body .contact button:hover{transform:translateY(-2px)}
+html body .contact strong{font-size:18px;font-weight:700;letter-spacing:-.02em}
+
+/* FAQ·카드 공통 */
+html body .card>h2{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-bottom:14px}
+html body details{border-top:1px solid var(--line);padding:14px 0}
+html body summary{font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+html body summary::-webkit-details-marker{display:none}
+html body summary::after{content:"+";color:var(--sub);font-weight:400;font-size:20px;line-height:1}
+html body details[open] summary::after{content:"–"}
+
+/* 진행·비용 페이지 */
+html body .test{border:0;border-radius:14px;background:var(--warnbg);font-weight:600;text-align:center}
+html body .steps{gap:12px}
+html body .steps li{grid-template-columns:40px 1fr;padding:20px 22px}
+html body .steps .n{width:40px;height:40px;background:var(--ink);color:var(--paper);font-weight:700;font-size:16px}
+html body .steps h3{font-size:19px;letter-spacing:-.02em}
+html body .free,html body .paid{font-weight:600!important}
+html body .ph{font-size:20px;font-weight:800;letter-spacing:-.025em;margin-top:22px}
+html body .ph span{background:var(--ink);color:var(--paper);border-radius:999px;padding:3px 12px;font-size:13px}
+html body .plans{gap:12px}
+html body .plan{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--card)}
+html body .plan.best{border:2px solid var(--accent)}
+html body .plan .pp{font-size:30px;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+html body .plan.best .pp{color:var(--accent)}
+html body .plan .pf::before{color:var(--ink)}
+html body .zone,html body .calc{border:0;border-radius:18px;background:var(--paper);padding:16px 18px}
+html body .disc div{border-radius:14px}
+html body .out{border-radius:14px}
+html body .out .tot b{color:var(--accent);font-size:22px;font-weight:800}
+html body table th{font-weight:600}
+html body .contact a{border-radius:18px}
+html body .contact a.plain{border:1px solid var(--line);background:var(--card)}
+
+/* 등장 애니메이션 */
+@media (prefers-reduced-motion:no-preference){
+  .v2in{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+  .v2in.v2show{opacity:1;transform:none}
+}
+@media (max-width:560px){.v2nav nav{gap:12px}.v2nav a{font-size:12px}html body .q,html body .card{padding:22px 18px}}

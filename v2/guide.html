@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>양성화 진행 안내 (시안)</title>
+<meta name="description" content="양성화 특별법 신고가 어떤 순서로 진행되는지, 단계별 비용과 준비 서류를 한 장으로 정리했습니다.">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow column — test banner, title, 4-step flow, then stacked cards (scope, price, payment, refund, documents, FAQ), contact buttons last */
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#ffffff;--line:#d5dbe6;--accent:#d35f1a;--navy:#16305c;
+--ok:#1c7a4a;--okbg:#e4f4ea;--warn:#96610a;--warnbg:#fbf0d6;--no:#a8322c;--nobg:#fbe6e3;
+--body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;word-break:keep-all}
+main{max-width:680px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.test{background:var(--warnbg);color:var(--warn);border:1px solid var(--warn);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700}
+.top .brand{font-size:14px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.top h1{font-size:clamp(28px,7vw,38px);font-weight:900;line-height:1.25;margin-top:6px}
+.top h1 em{font-style:normal;color:var(--accent)}
+.top p{margin:10px 0 0;color:var(--sub)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px}
+.card>h2{font-size:20px;font-weight:900;margin-bottom:10px}
+.card p{margin:8px 0 0}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:3px 0}
+.sub{color:var(--sub);font-size:15px}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.steps .n{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--card);font-weight:900;display:grid;place-items:center;font-size:18px}
+.steps h3{font-size:18px;font-weight:700}
+.steps h3 span{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:2px}
+.free{background:var(--okbg);color:var(--ok)}.paid{background:var(--warnbg);color:var(--warn)}
+.steps p{margin:4px 0 0;font-size:15px;color:var(--sub)}
+/* tables */
+.tw{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:460px}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.won{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+th.won{text-align:right}
+@media (max-width:600px){
+table{min-width:0;display:block}tbody{display:block}
+tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+tr:first-child{display:none}
+td{display:block;border:0;padding:2px 0}
+td.won{text-align:left;color:var(--accent);font-size:17px}
+td[data-l]::before{content:attr(data-l) " ";font-size:13px;font-weight:700;color:var(--sub);display:block;margin-top:4px}
+td br{display:none}
+}
+.note{margin-top:10px;font-size:14px;color:var(--sub)}
+.tbd{background:var(--warnbg);color:var(--warn);border-radius:6px;padding:0 6px;font-size:13px;font-weight:700}
+.ph{font-size:18px;font-weight:900;margin-top:14px;display:flex;align-items:center;gap:8px}
+.ph span{background:var(--navy);color:var(--card);border-radius:8px;padding:2px 10px;font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.plans.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan{border:1.5px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;background:var(--paper)}
+.plan.best{border-color:var(--accent)}
+.plan .pt{font-weight:700;font-size:16px}
+.plan .pt small{display:inline-block;font-size:12px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:4px;background:var(--card)}
+.plan .pp{font-size:26px;font-weight:900;color:var(--accent);line-height:1.2;font-variant-numeric:tabular-nums}
+.plan .pp small{font-size:14px;font-weight:700;margin-left:2px}
+.plan p{margin:0;font-size:14px}
+.plan .pf{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
+.plan .pf::before{content:"이런 경우 ";font-weight:700;color:var(--navy)}
+.plans.two .plan .pf::before{content:""}
+.zone{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.zone>b{display:block;font-size:14px;margin-bottom:4px}
+.zr{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
+.zr span:last-child{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.disc{display:grid;gap:8px;margin-top:12px}
+.disc div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:var(--okbg);border-radius:10px;padding:10px 14px;font-size:14px}
+.disc b{color:var(--ok)}.disc span{flex:1;min-width:150px}.disc em{font-style:normal;font-weight:900;color:var(--ok);font-variant-numeric:tabular-nums}
+@media (max-width:600px){.plans,.plans.two{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr auto;column-gap:10px}.plan .pt{grid-column:1}.plan .pp{grid-column:2;grid-row:1;font-size:22px;text-align:right}.plan p,.plan .pf{grid-column:1/-1}}
+.calc{margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
+.cq{margin-bottom:12px}.cq>span{display:block;font-size:14px;font-weight:700;color:var(--sub);margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 13px;min-height:44px;cursor:pointer;font-weight:500}
+.opts button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--card);font-weight:700}
+.out{background:var(--card);border-radius:10px;padding:4px 14px 12px}
+.out .r{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.out .r span:first-child{font-size:15px}.out .r small{display:block;color:var(--sub);font-size:13px}
+.out .r b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.out .r b small{display:block;text-align:right;font-weight:500}
+.out .tot{border-bottom:0;font-weight:700}.out .tot b{color:var(--accent);font-size:19px}
+.out .minus b{color:var(--ok)}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:6px 0 0;color:var(--sub);font-size:15px}
+.contact{display:grid;gap:10px;margin-top:12px}
+.contact a{display:block;text-decoration:none;border-radius:12px;padding:13px 16px;background:var(--navy);color:var(--card);min-height:48px}
+.contact a small{display:block;font-size:13px;opacity:.85}
+.contact a strong{font-size:17px}
+.contact a.kakao{background:#fee500;color:#191600}
+.contact a.plain{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}
+.fine{font-size:14px;color:var(--sub)}
+.fine ul{margin:0;padding-left:18px}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="v2.css">
+<script src="v2.js" defer></script>
+</head>
+<body>
+<main>
+
+<div class="test">시안 페이지입니다. 금액과 조건은 확정 전이며, 대표 확인 후 바뀔 수 있습니다.</div>
+
+<header class="top">
+  <div class="brand">건축사 조성현의 공간노트</div>
+  <h1>양성화, <em>이렇게 진행</em>됩니다</h1>
+  <p>무료 확인부터 사용승인까지 다섯 단계입니다. 단계마다 해 드리는 일과 비용, 준비하실 서류를 정리했습니다.</p>
+</header>
+
+<ol class="steps">
+  <li><div class="n">1</div><div><h3>1분 확인 <span class="free">무료</span></h3><p>일곱 가지 질문으로 대상 여부를 스스로 확인합니다. <a href="./">1분 확인 하러 가기 →</a></p></div></li>
+  <li><div class="n">2</div><div><h3>1차 안내 <span class="free">무료</span></h3><p>고른 내용과 건물 상황을 보내 주시면, 말씀하신 내용을 기준으로 대상 가능성과 절차를 한 번 안내해 드립니다.</p></div></li>
+  <li><div class="n">3</div><div><h3>사전 검토 <span class="paid">3만 원부터</span></h3><p>건축물대장 전체와 토지 조건을 열람해 쟁점과 필요한 서류를 서면으로 정리해 드립니다. 다음 단계로 진행하시면 전액 공제됩니다.</p></div></li>
+  <li><div class="n">4</div><div><h3>2차 검토 <span class="paid">유료</span></h3><p>현장 또는 화상으로 건물을 직접 확인하고, 신고가 되는지와 예상 비용을 정리해 드립니다.</p></div></li>
+  <li><div class="n">5</div><div><h3>3차 신고 대행 <span class="paid">유료</span></h3><p>실측·도면·현장조사서 작성, 구청 접수, 심의·보완 대응, 사용승인까지 맡습니다.</p></div></li>
+</ol>
+
+<section class="card">
+  <h2>단계별로 해 드리는 일</h2>
+  <div class="tw"><table>
+    <tr><th>단계</th><th>해 드리는 것</th><th>포함하지 않는 것</th></tr>
+    <tr><td><b>1차 안내</b> · 무료</td><td data-l="해 드리는 것">보내 주신 내용 기준의 대상 가능성 안내(가능성 높음·확인 필요·어려움), 건축물대장 기본 정보 확인(사용승인일·용도·면적·층수), 절차와 필요 서류 종류 안내, 추가 질문 1회 답변</td><td data-l="포함하지 않는 것">건축물대장 전체(소유자·위반 표시·변동사항)와 토지 열람, 개별 건물 판정, 현장 방문, 반복 상담</td></tr>
+    <tr><td><b>사전 검토</b> · 유료</td><td data-l="해 드리는 것">건축물대장 전체(층별·위반 표시·변동사항)와 소유자 일치 여부 확인, 용도지역·대지면적과 건폐율·용적률 여유, 지적도·항공사진으로 대지 경계 확인, 조례 해당 여부, 이 건물에 맞춘 필요 서류 목록을 서면으로 정리</td><td data-l="포함하지 않는 것">현장 방문, 위반 면적 실측, 구조·소방 점검, 견적 확정</td></tr>
+    <tr><td><b>2차 검토</b> · 유료</td><td data-l="해 드리는 것">현장 또는 화상 확인, 위반 범위와 면적 확인, 대지 경계·도로·구조·소방 쟁점 점검, 신고 가능 여부와 예상 비용 정리</td><td data-l="포함하지 않는 것">실측 도면 작성, 측량·구조 검토 등 외부 전문가 업무, 구청 제출</td></tr>
+    <tr><td><b>3차 대행</b> · 유료</td><td data-l="해 드리는 것">실측, 설계도서(배치도·평면도·입면도·단면도), 현장조사서, 신고서 작성과 접수, 심의·보완 대응(2회까지), 사용승인서 수령 안내</td><td data-l="포함하지 않는 것">과태료·세금·등기, 측량비, 보완 공사, 주차장 비용, 외부 전문가 비용</td></tr>
+  </table></div>
+  <p class="note">사전 검토는 주소, 위반 내용, 지은 시기, 사진, 대지 경계 상황 다섯 가지를 받고 결제를 확인한 뒤 시작합니다. 1차 안내에서는 건축물대장 기본 정보만 확인합니다.</p>
+</section>
+
+<section class="card">
+  <h2>비용</h2>
+  <p class="sub">모든 금액은 부가세 별도입니다.</p>
+
+  <h3 class="ph"><span>사전</span> 검토 비용</h3>
+  <p class="sub">서류만으로 쟁점을 먼저 정리하는 단계입니다.</p>
+  <div class="plans two">
+    <div class="plan">
+      <div class="pt">일반</div>
+      <div class="pp">3만 원</div>
+      <p>단독·다가구 1동, 다세대 1세대</p>
+      <div class="pf">옥탑·베란다·1층 확장처럼 면적만 늘린 경우</div>
+    </div>
+    <div class="plan">
+      <div class="pt">복합</div>
+      <div class="pp">5만 원</div>
+      <p>층·호별로 나눠 봐야 하는 경우</p>
+      <div class="pf">상가 등을 주택으로 씀, 세대 수 증가, 대장에 위반 표시가 있음</div>
+    </div>
+  </div>
+  <ul>
+    <li>사전 검토비는 2차 검토비 또는 3차 착수금에서 <b>전액 공제</b>됩니다(1회).</li>
+    <li>검토 착수 전에는 전액 환불되며, 결과 리포트 발송 후에는 환불되지 않습니다.</li>
+    <li>현장 확인 전 공부서류를 기준으로 한 검토로, 신고 수리 및 승인 여부를 확정하는 것은 아닙니다.</li>
+    <li>검토 결과는 의뢰인께 드리며, 소유 관계 등 개인정보에 관한 사항은 소유주 본인 또는 위임받은 분께만 안내드립니다.</li>
+  </ul>
+
+  <h3 class="ph" style="margin-top:26px"><span>2차</span> 검토 비용</h3>
+  <p class="sub">건물과 상황에 맞는 방법 하나를 고릅니다.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="pt">화상 검토</div>
+      <div class="pp">15만 원</div>
+      <p>영상 통화로 건축사가 건물을 확인합니다.</p>
+      <div class="pf">옥탑·베란다처럼 건물 안쪽을 늘린 경우, 먼 지역</div>
+    </div>
+    <div class="plan best">
+      <div class="pt">현장 검토 <small>정기 방문</small></div>
+      <div class="pp">30만 원</div>
+      <p>사무소가 정한 지역별 방문일에 갑니다. 전국 같은 금액입니다.</p>
+      <div class="pf">대지 경계·도로가 걸린 경우, 무허가 건물</div>
+    </div>
+    <div class="plan">
+      <div class="pt">현장 검토 <small>날짜 지정</small></div>
+      <div class="pp">30만 원<small>부터</small></div>
+      <p>원하는 날짜에 따로 방문합니다. 서울·경기는 추가 금액이 없습니다.</p>
+      <div class="pf">일정이 급한 경우</div>
+    </div>
+  </div>
+  <div class="zone">
+    <b>날짜 지정 방문의 지역별 추가 금액</b>
+    <div class="zr"><span>서울·경기</span><span>추가 없음</span></div>
+    <div class="zr"><span>인천, 강원 영서, 충북, 충남 북부</span><span>+10만 원</span></div>
+    <div class="zr"><span>대전·세종, 충남 남부, 전북, 강원 영동, 경북 북부</span><span>+30만 원</span></div>
+    <div class="zr"><span>광주·전남, 부산·울산·경남, 대구, 경북 동해안, 제주</span><span>+50만 원</span></div>
+  </div>
+  <ul>
+    <li>검토일로부터 30일 이내에 3차 계약을 체결하시면 2차 검토비는 <b>착수금에서 전액 공제</b>됩니다.</li>
+    <li>화상 검토 후 현장 검토로 전환하시는 경우 차액만 청구됩니다.</li>
+    <li>결과는 신고 가능 여부, 주요 쟁점, 견적, 예상 과태료 범위를 정리한 요약서(1매)로 제공됩니다. 대지 경계와 구조 상태는 현장에서만 확인할 수 있습니다.</li>
+    <li>정기 방문은 지역별 신청 건수에 따라 일정이 조정될 수 있습니다.</li>
+  </ul>
+
+  <h3 class="ph" style="margin-top:26px"><span>3차</span> 신고 대행 비용</h3>
+  <p class="sub">어느 유형인지는 2차 검토에서 확정합니다.</p>
+  <div class="plans two">
+    <div class="plan">
+      <div class="pt">일반</div>
+      <div class="pp">400만 원</div>
+      <p>옥탑, 베란다, 1층 확장처럼 <b>면적만 늘린 경우</b></p>
+      <div class="pf">단독·다가구·다세대 1세대</div>
+    </div>
+    <div class="plan">
+      <div class="pt">복합</div>
+      <div class="pp">500만 원</div>
+      <p>아래 중 하나에 해당하는 경우</p>
+      <div class="pf">① 상가 등을 주택으로 쓰는 부분이 있음<br>② 가구·세대 수가 대장보다 늘어남<br>③ 대장이 없는 무허가 건물</div>
+    </div>
+  </div>
+  <div class="disc">
+    <div><b>얼리버드</b><span>2027년 2월 28일까지 계약</span><em>−50만 원</em></div>
+    <div><b>같은 동 묶음</b><span>한 동에서 2세대 이상 함께, 세대당</span><em>−50만 원</em></div>
+  </div>
+  <div class="zone">
+    <b>추가 금액이 붙는 경우</b>
+    <div class="zr"><span>기존 도면이 없어 전 층을 실측</span><span>+50만 원</span></div>
+    <div class="zr"><span>위반 면적 50㎡ 초과 (50㎡마다)</span><span>+40만 원</span></div>
+    <div class="zr"><span>방화·피난 보완 설계가 필요</span><span>+50만 원</span></div>
+  </div>
+  <ul>
+    <li>무허가 건물은 건물 전체 도면을 새로 작성하므로 550만 원부터이며, 2차는 현장 검토로만 진행합니다.</li>
+    <li>가구·세대 수가 많이 늘어난 경우에는 2차 검토에서 별도 견적을 드립니다.</li>
+    <li>심의·현장 확인에 따른 보완 대응은 2회까지 대행비에 포함됩니다.</li>
+  </ul>
+  <h3 style="font-size:16px;margin-top:16px">대행비와 별도로 건축주가 부담하는 비용</h3>
+  <ul>
+    <li><b>과태료</b>: 이행강제금 5회분에서 이미 낸 금액을 뺀 금액 (구청 부과)</li>
+    <li><b>세금·등기</b>: 늘어난 면적에 대한 취득세, 등록면허세, 등기 비용</li>
+    <li><b>보완 공사</b>: 안전·방화·피난·소방·위생 기준을 맞추기 위한 공사비와 소방시설 설치비</li>
+    <li><b>주차장</b>: 가구 수 증가 등으로 생기는 부설주차장 설치비 또는 납부액</li>
+    <li><b>측량·경계</b>: 경계·현황 측량비, 옆 땅 침범 해소와 대지 사용 승낙에 드는 비용</li>
+    <li><b>외부 전문가</b>: 구조 안전 진단·확인, 정화조 용량 검토 등이 필요한 경우 실비</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>결제와 환불 <span class="tbd">조건 미정</span></h2>
+  <div class="tw"><table>
+    <tr><th>시점</th><th>내용</th><th class="won">비율</th></tr>
+    <tr><td><b>계약 시</b></td><td>착수금. 입금 확인 후 실측과 도면 작업을 시작합니다.</td><td class="won">40%</td></tr>
+    <tr><td><b>구청 접수 전 ①</b></td><td>도면과 서류를 확인하신 뒤 납부. 결제 확인 후 접수합니다.</td><td class="won">40%</td></tr>
+    <tr><td><b>구청 접수 전 ②</b></td><td>별도로 결제하시는 금액입니다. <b>심의에서 승인되지 않을 경우 이 20%는 전액 환불됩니다.</b></td><td class="won">20%</td></tr>
+  </table></div>
+  <h3 style="font-size:16px;margin-top:18px">내 경우 언제 얼마를 내나요</h3>
+  <p class="sub" style="margin-top:2px">해당하는 것을 고르면 단계별 금액이 바로 계산됩니다.</p>
+  <div class="calc">
+    <div class="cq"><span>유형</span><div class="opts" data-k="base"><button type="button" data-v="400" aria-pressed="true">일반 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
+    <div class="cq"><span>얼리버드 (2027년 2월 28일까지 계약)</span><div class="opts" data-k="early"><button type="button" data-v="50" aria-pressed="true">적용 (50만 원 할인)</button><button type="button" data-v="0" aria-pressed="false">미적용</button></div></div>
+    <div class="cq"><span>같은 동에서 2세대 이상 함께</span><div class="opts" data-k="bundle"><button type="button" data-v="0" aria-pressed="true">아니요</button><button type="button" data-v="50" aria-pressed="false">예 (50만 원 할인)</button></div></div>
+    <div class="cq"><span>먼저 받은 2차 검토</span><div class="opts" data-k="pre"><button type="button" data-v="30" aria-pressed="true">현장 30만 원</button><button type="button" data-v="15" aria-pressed="false">화상 15만 원</button><button type="button" data-v="0" aria-pressed="false">받지 않음</button></div></div>
+    <div class="out" id="calcout" aria-live="polite"></div>
+  </div>
+  <h3 style="font-size:16px;margin-top:22px">결제 방법</h3>
+  <ul>
+    <li>계좌이체: 사업자는 세금계산서, 개인은 현금영수증을 발행해 드립니다.</li>
+    <li>카드 결제: 금액은 계좌이체와 같습니다. <span class="tbd">결제 수단 준비 중</span></li>
+  </ul>
+  <h3 style="font-size:16px;margin-top:22px">진행이 멈추는 경우</h3>
+  <div class="tw"><table>
+    <tr><th>경우</th><th>처리</th></tr>
+    <tr><td>계약 후 현장 실측 전에 취소</td><td>받은 금액 전액 환불</td></tr>
+    <tr><td>실측 후, 도면 완성 전에 취소</td><td>착수금의 절반 환불</td></tr>
+    <tr><td>도면 완성 후 취소</td><td>착수금 환불 없음. 이후 단계 금액은 청구하지 않음</td></tr>
+    <tr><td>접수 후 심의에서 불승인</td><td>따로 결제하신 20%를 전액 환불(카드 결제는 결제 취소, 계좌이체는 송금). 나머지 80%는 환불 없음. 보완해서 다시 신청할 수 있으면 재신청 1회는 무료</td></tr>
+    <tr><td>사무소 사정으로 진행하지 못한 경우</td><td>받은 금액 전액 환불</td></tr>
+  </table></div>
+<p class="note">사용승인 여부는 허가권자와 건축위원회가 판단합니다. 사무소는 승인을 보장하지 않으며, 대행비는 수행한 업무에 대한 비용입니다. 그래서 가능성이 낮은 건은 2차 검토에서 미리 말씀드리고 3차 계약을 권하지 않습니다.</p>
+  <p class="note">다음 경우에는 그때까지 진행한 단계의 비용을 정산하며, 따로 결제하신 20%의 환불 대상에서도 빠집니다: 의뢰하신 분의 사정으로 멈춘 경우, 알려 주신 내용이나 자료가 사실과 다르거나 빠진 경우, 2023년 12월 31일 이전에 지은 사실을 증명하지 못한 경우, 소유권·동의 등 권리 문제가 생긴 경우.</p>
+</section>
+
+<section class="card">
+  <h2>준비하실 서류</h2>
+  <ul>
+    <li><b>대지 권리를 보여 주는 서류</b>: 본인 소유면 등기 내용으로 확인합니다. 남의 땅에 걸쳐 있으면 그 땅 주인의 사용 승낙서가 필요합니다.</li>
+    <li><b>지은 시기를 보여 주는 자료</b>: 2023년 12월 31일 이전에 완공됐음을 알 수 있는 사진, 공사 계약서, 과거 항공사진 등</li>
+    <li><b>이행강제금 고지서·납부 내역</b>: 부과받은 적이 있다면</li>
+    <li><b>건물 사진</b>: 위반 부분의 안팎, 건물 전체, 옆 건물·도로와 맞닿은 부분</li>
+    <li><b>측량 성과도</b>: 경계복원측량을 했다면</li>
+  </ul>
+  <p class="note">건축물대장과 토지이용계획은 사무소에서 직접 확인합니다. 설계도서와 현장조사서는 건축사가 작성합니다. 구청이 추가 자료를 요청하면 따로 안내해 드립니다.</p>
+</section>
+
+<section class="card">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>기간은 얼마나 걸리나요?</summary><p>신고 접수 후 구청의 법정 처리 기간은 30일입니다. 실측과 도면 작성, 심의 일정과 보완에 따라 전체 기간은 더 길어질 수 있습니다.</p></details>
+  <details><summary>신고는 언제까지 할 수 있나요?</summary><p>2026년 12월 17일부터 2028년 6월 16일까지입니다. 기간이 지나면 신청할 수 없습니다.</p></details>
+  <details><summary>건축사 없이 직접 신고할 수 있나요?</summary><p>신고서에는 건축사가 작성한 설계도서와 현장조사서를 붙여야 합니다.</p></details>
+  <details><summary>반드시 승인되나요?</summary><p>아닙니다. 구조 안전, 방화·위생, 도시계획사업, 이웃의 일조 피해 등을 건축위원회가 심의해 결정합니다.</p></details>
+  <details><summary>승인이 나지 않으면 철거해야 하나요?</summary><p>승인이 나지 않았다고 해서 그 자체로 철거 명령이 내려지는 것은 아닙니다. 다만 접수 과정에서 확인된 위반은 담당 부서가 건축법에 따라 따로 판단합니다. 그래서 신고 전에 승인 가능성을 먼저 검토합니다.</p></details>
+  <details><summary>건물 주인이 아닌데 문의해도 되나요?</summary><p>문의와 1차 안내, 2차 검토까지는 소유주가 아니어도 가능합니다. 사전 검토 결과는 의뢰인께 드리되, 소유 관계 등 개인정보에 관한 사항은 소유주 본인 또는 위임받은 분께만 안내드립니다. 3차 신고 접수는 건물 소유주 명의로 진행합니다. 2차 검토를 신청하시기 전에 소유주분의 진행 의사를 먼저 확인해 두시기 바랍니다.</p></details>
+  <details><summary>건축물대장이 없는 무허가 건물도 되나요?</summary><p>대상이 될 수 있습니다. 다만 건물 전체의 도면을 새로 작성해야 하고, 땅의 권리와 도로, 구역 제한을 함께 확인해야 해서 현장 검토가 꼭 필요합니다.</p></details>
+  <details><summary>건물이 옆 땅이나 도로로 조금 넘어갔는데요?</summary><p>건물의 벽체·기둥·지붕(처마)은 내 대지 안에 있어야 합니다. 옆 땅으로 넘어간 부분은 그 땅 주인의 사용 승낙이 필요하고, 도로·하천 등으로 넘어간 부분은 대상이 되기 어렵습니다. 경계가 애매하면 한국국토정보공사(LX) 경계복원측량으로 확인합니다.</p></details>
+  <details><summary>재개발·정비구역 안에 있는 집인데요?</summary><p>정비구역은 원칙적으로 제외되지만, 정비사업에 지장이 없는 건물은 적용될 수 있습니다. 사업 종류와 단계에 따라 달라 지자체 판단이 필요합니다.</p></details>
+  <details><summary>지방에 있는 건물도 가능한가요?</summary><p>전국 어디든 가능합니다. 1차 안내와 사전 검토는 주소와 사진으로 진행하고, 2차 검토는 화상 또는 지역별 정기 방문일에 현장에서 진행합니다.</p></details>
+  <details><summary>우리 동네는 기준이 다른가요?</summary><p>단독주택 면적과 주차장 비용 등은 시·군·구 조례에 따라 달라집니다. <a href="ordinance.html">우리 동네 조례 현황 보기 →</a></p></details>
+</section>
+
+<section class="card">
+  <h2>다음 단계</h2>
+  <p>아직 1분 확인을 하지 않으셨다면 먼저 확인해 보세요. 1차 안내, 사전 검토, 2차 검토 신청은 카카오톡 채널로 받습니다.</p>
+  <div class="contact">
+    <a href="./" class="plain"><small>무료 · 연락처 입력 없음</small><strong>1분 확인 하기</strong></a>
+    <a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener" class="kakao"><small>주소와 사진을 보내 주세요</small><strong>카카오톡으로 문의·검토 신청</strong></a>
+    <a href="mailto:cho-arc@daum.net" class="plain"><small>이메일 문의</small><strong>cho-arc@daum.net</strong></a>
+  </div>
+</section>
+
+<footer class="fine">
+  <ul>
+    <li>「특정건축물 정리에 관한 특별조치법」(법률 제21820호)과 같은 법 시행령(대통령령 제36922호)을 기준으로 정리했습니다.</li>
+    <li>이 페이지는 일반 안내이며, 개별 건물의 판단은 검토 결과에 따릅니다.</li>
+    <li>건축사 조성현 · 조성현미디어랩&amp;건축사사무소 · 전화 031-773-3311</li>
+  </ul>
+</footer>
+
+</main>
+<script>
+(function(){
+  var st={base:400,early:50,bundle:0,pre:30};
+  function w(n){return (Math.round(n*10)/10).toLocaleString("ko-KR")+"만 원"}
+  function row(c,a,sub,n,neg){return '<div class="r '+c+'"><span>'+a+(sub?'<small>'+sub+'</small>':'')+'</span><b>'+(neg?'− ':'')+w(n)+'<small>부가세 포함 '+w(n*1.1)+'</small></b></div>'}
+  function draw(){
+    var fee=st.base-st.early-st.bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';
+    h+=row('', '3차 대행비', [st.early?'얼리버드 50만 원':'',st.bundle?'묶음 할인 50만 원':''].filter(Boolean).join(' · ')+((st.early||st.bundle)?' 반영':''), fee);
+    if(st.pre)h+=row('minus','기납부 2차 검토비','착수금에서 공제',st.pre,true);
+    h+=row('', '① 계약 시 (착수금)', '대행비의 40%'+(st.pre?' − 2차 검토비':''), first);
+    h+=row('', '② 구청 접수 전', '대행비의 40%', p2);
+    h+=row('', '③ 구청 접수 전 (따로 결제)', '대행비의 20% · 불승인 시 전액 환불', p3);
+    h+=row('tot','앞으로 낼 금액 합계','',first+p2+p3);
+    h+=row('minus','불승인 시 환불 금액','③ 금액',p3);
+    document.getElementById('calcout').innerHTML=h;
+  }
+  document.querySelectorAll('.calc .opts').forEach(function(g){
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      st[g.dataset.k]=+b.dataset.v;draw()})});
+  draw();
+})();
+</script>
+</body>
+</html>

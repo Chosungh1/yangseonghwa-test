@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우리 집 양성화 대상 확인</title>
+<meta name="claude:search" content="위반건축물 양성화 특별법(특정건축물 정리에 관한 특별조치법) 대상 여부를 일곱 가지 질문으로 간이 확인하는 한국어 자가진단 페이지. 건물 유형, 완공 시점, 주거 비율, 면적, 위반 내용, 대지 권리, 대지 경계를 고르면 결과와 이유가 바로 나오고 건축사사무소 문의 연락처가 함께 표시된다. 남색과 주황색의 단정한 체크리스트 도구.">
+<meta name="description" content="옥탑·베란다 등 위반건축물이 양성화 특별법 대상인지 일곱 가지 질문으로 1분 만에 확인하세요. 무료, 연락처 입력 없음.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="우리 집, 양성화 대상일까요? 1분 무료 확인">
+<meta property="og:description" content="옥탑·베란다 등 위반건축물이 양성화 특별법 대상인지 일곱 가지 질문으로 확인하세요. 신고 2026.12.17 ~ 2028.6.16 | 건축사 조성현">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow column, questions as stacked cards, result panel after the questions and pinned summary on top */
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#ffffff;--line:#d5dbe6;--accent:#d35f1a;--navy:#16305c;
+--ok:#1c7a4a;--okbg:#e4f4ea;--warn:#96610a;--warnbg:#fbf0d6;--no:#a8322c;--nobg:#fbe6e3;
+--body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;word-break:keep-all}
+main{max-width:680px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:22px}
+h1,h2{text-wrap:balance;margin:0}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="v2.css">
+<script src="v2.js" defer></script>
+</head>
+<body>
+<main>
+
+<style>
+.top .brand{font-size:14px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.top h1{font-size:clamp(28px,7vw,38px);font-weight:900;line-height:1.25;margin-top:6px}
+.top h1 em{font-style:normal;color:var(--accent)}
+.top p{margin:10px 0 0;color:var(--sub)}
+.period{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.period span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
+</style>
+<header class="top">
+  <div class="brand">건축사 조성현의 공간노트</div>
+  <h1>우리 집, <em>양성화 대상</em>일까요?</h1>
+  <p>일곱 가지만 고르면 바로 알 수 있습니다. 무료이고, 이름이나 연락처를 적지 않습니다.</p>
+  <div class="period"><span>신고 시작 2026. 12. 17.</span><span>신고 마감 2028. 6. 16.</span><span>기간이 지나면 신청 불가</span></div>
+  <p style="margin:12px 0 0;font-size:15px"><a href="guide.html" style="color:var(--navy);font-weight:700">진행 순서·비용 안내 보기 →</a></p>
+  <p style="margin:12px 0 0;font-size:15px"><a href="ordinance.html" style="color:var(--navy);font-weight:700">우리 동네 양성화 조례 현황 보기 →</a></p>
+</header>
+
+<style>
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px}
+.q h2{font-size:19px;font-weight:700;display:flex;gap:10px;align-items:baseline}
+.q h2 b{color:var(--accent);font-variant-numeric:tabular-nums}
+.q .hint{margin:4px 0 12px;color:var(--sub);font-size:15px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:11px 15px;min-height:48px;cursor:pointer;font-weight:500;text-align:left}
+.opts button:hover{border-color:var(--navy)}
+.opts button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--card);font-weight:700}
+#q4wait{color:var(--sub);font-size:15px;margin:0}
+</style>
+<section class="q" id="q1"><h2><b>1</b>어떤 건물인가요?</h2><p class="hint">건축물대장의 용도를 기준으로 고르세요.</p>
+<div class="opts" data-k="type">
+<button type="button" data-v="dasedae">다세대주택 (빌라)</button><button type="button" data-v="dagagu">다가구주택</button><button type="button" data-v="dandok">단독주택</button><button type="button" data-v="geunsaeng">상가주택·근린생활시설</button><button type="button" data-v="apt">아파트·오피스텔</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q2"><h2><b>2</b>위반한 부분은 언제 지어졌나요?</h2><p class="hint">옥탑, 확장한 베란다 등 허가 없이 지은 부분이 사실상 완성된 때입니다.</p>
+<div class="opts" data-k="built">
+<button type="button" data-v="before">2023년 12월 31일 이전</button><button type="button" data-v="after">2024년 이후</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q3"><h2><b>3</b>건물의 절반 이상을 주거용으로 쓰나요?</h2><p class="hint">전체 연면적 가운데 집으로 쓰는 면적의 비율입니다.</p>
+<div class="opts" data-k="resi">
+<button type="button" data-v="yes">네, 절반 이상</button><button type="button" data-v="no">아니요, 절반 미만</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q4"><h2><b>4</b>면적은 얼마나 되나요?</h2><p class="hint" id="q4hint">1번에서 건물 유형을 고르면 해당하는 면적 기준이 나옵니다.</p>
+<p id="q4wait">먼저 1번을 골라 주세요.</p>
+<div class="opts" data-k="area" id="q4opts" hidden></div></section>
+
+<section class="q" id="q5"><h2><b>5</b>어떤 위반인가요?</h2><p class="hint">해당하는 것을 모두 고르세요. 결과에는 영향이 없고, 문의할 때 함께 전달됩니다.</p>
+<div class="opts" data-k="viol" data-multi="1">
+<button type="button" data-v="옥탑 증축">옥탑 증축</button><button type="button" data-v="베란다·발코니 확장">베란다·발코니 확장</button><button type="button" data-v="방 쪼개기(가구 수 증가)">방 쪼개기</button><button type="button" data-v="용도 변경(상가를 집으로)">상가를 집으로 사용</button><button type="button" data-v="기타">기타</button></div></section>
+
+<section class="q" id="q6"><h2><b>6</b>건물이 선 땅은 누구 것인가요?</h2><p class="hint">신고하려면 대지의 소유권이나 사용할 권리를 증명해야 합니다.</p>
+<div class="opts" data-k="land">
+<button type="button" data-v="own">내 땅이거나 사용 권리가 있음</button><button type="button" data-v="other">남의 땅이거나 국·공유지</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q7"><h2><b>7</b>건물이 내 땅 경계 안에 있나요?</h2><p class="hint">허가 없이 늘린 부분까지 포함해서, 건물의 벽·기둥·지붕(처마)이 옆 땅이나 도로로 넘어가지 않았는지 골라 주세요.</p>
+<div class="opts" data-k="bnd">
+<button type="button" data-v="in_survey">측량해 봤고, 모두 내 땅 안</button><button type="button" data-v="in_guess">안에 있는 것 같음 (측량은 안 함)</button><button type="button" data-v="neighbor">옆 땅으로 넘어감</button><button type="button" data-v="road">도로·하천 등 국·공유지로 넘어감</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q8"><h2><b>8</b>어느 시·군·구인가요? <span style="font-size:14px;font-weight:500;color:var(--sub)">(선택)</span></h2><p class="hint">고르면 우리 지역 조례(단독주택 330㎡ 확대, 주차장 완화)를 결과에 반영합니다. 주소는 묻지 않습니다.</p>
+<input id="region" list="regions" type="text" placeholder="예: 양평군, 이천시, 구로구" autocomplete="off" aria-label="시군구" style="width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)">
+<datalist id="regions"></datalist>
+<p id="regionMsg" style="margin:8px 0 0;font-size:15px;color:var(--sub)"></p></section>
+
+<style>
+.result{border-radius:16px;padding:20px 20px 22px;border:2px solid var(--line);background:var(--card)}
+.result .tag{display:inline-block;font-size:14px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--paper);color:var(--sub)}
+.result h2{font-size:clamp(22px,5.5vw,27px);font-weight:900;line-height:1.35;margin-top:10px}
+.result ul{margin:12px 0 0;padding-left:20px}
+.result li{margin:4px 0}
+.result.ok{border-color:var(--ok);background:var(--okbg)}.result.ok .tag{background:var(--ok);color:var(--okbg)}
+.result.warn{border-color:var(--warn);background:var(--warnbg)}.result.warn .tag{background:var(--warn);color:var(--warnbg)}
+.result.no{border-color:var(--no);background:var(--nobg)}.result.no .tag{background:var(--no);color:var(--nobg)}
+.result .note{margin:14px 0 0;font-size:15px;color:var(--sub)}
+</style>
+<section class="result" id="result" aria-live="polite">
+  <span class="tag" id="rtag">결과</span>
+  <h2 id="rtitle">질문에 답하면 결과가 여기에 나옵니다.</h2>
+  <ul id="rlist"><li>1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다.</li></ul>
+  <p class="note" id="rnote"></p>
+</section>
+
+<style>
+.ask{background:var(--navy);color:var(--card);border-radius:16px;padding:22px 20px}
+.ask h2{font-size:21px;font-weight:900}
+.ask p{margin:8px 0 0}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
+.contact a,.contact button{display:block;background:var(--card);color:var(--ink);border:0;border-radius:12px;padding:13px 15px;text-decoration:none;text-align:left;cursor:pointer;min-height:64px}
+.contact small{display:block;font-size:13px;color:var(--sub);font-weight:500}
+.contact strong{font-size:19px;font-weight:900;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.contact a.kakao{background:#fee500;color:#191600}.contact a.kakao small{color:#4a4300}
+.contact a.insta{background:linear-gradient(45deg,#f9a03f,#e1306c 50%,#833ab4);color:#fff}.contact a.insta small{color:#fff;opacity:.9}
+#copied{margin:10px 0 0;font-size:15px;min-height:1.6em}
+</style>
+<section class="ask">
+  <h2>더 궁금하거나 신고를 맡기려면</h2>
+  <p>건물마다 조건이 다릅니다. 위에서 고른 내용과 건물 상황을 알려 주시면 대상 가능성과 절차를 <strong>무료로 1차 안내</strong>해 드립니다. 건축물대장 전체와 토지 조건까지 열람하는 정밀 검토는 사전 검토(3만 원부터, 다음 단계에서 전액 차감)로 진행합니다. <a href="guide.html">단계와 비용 보기 →</a></p>
+  <p>이 단계에서는 구청에 아무것도 제출하지 않습니다.</p>
+  <div class="contact">
+    <a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener" class="kakao" id="kakao"><small>고른 내용이 자동 복사됩니다 · 채팅창에 붙여 넣기</small><strong>카카오톡으로 문의하기</strong></a>
+    <a href="https://ig.me/m/csh_architects_n_associates" target="_blank" rel="noopener" class="insta" id="insta"><small>고른 내용이 자동 복사됩니다 · DM에 붙여 넣기</small><strong>인스타그램 DM 보내기</strong></a>
+    <a href="mailto:cho-arc@daum.net"><small>이메일 문의</small><strong>cho-arc@daum.net</strong></a>
+    <button type="button" id="copy"><small>문자·이메일에 붙여 넣기</small><strong>내 답변 복사하기</strong></button>
+  </div>
+  <p id="copied" role="status"></p>
+  <p style="margin:12px 0 0"><a href="guide.html" style="color:var(--navy);font-weight:700">진행 순서·비용·준비 서류 보기 →</a></p>
+</section>
+
+<style>
+.fine{font-size:14px;color:var(--sub)}
+.fine h2{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.fine ul{margin:0;padding-left:18px}
+</style>
+<style>
+.faq{max-width:760px;margin:0 auto;padding:8px 20px 8px}
+.faq h2{font-size:20px;margin:8px 0 12px}
+.faq details{border:1px solid var(--line,#dde);border-radius:12px;padding:12px 16px;margin-bottom:10px;background:var(--card,#fff)}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px}
+.faq p{margin:10px 0 0;font-size:15px;line-height:1.7}
+</style>
+<section class="faq" id="faq">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>내 건물이 내 땅 안에 있는지 어떻게 확인하나요?</summary>
+    <p>양성화하려면 늘리거나 고친 부분까지 건물의 벽체·기둥·지붕(처마)이 모두 내 대지 안에 있어야 합니다. 도로나 이웃 땅으로 넘어간 부분은 철거하거나 땅 주인의 사용 승낙을 받아야 할 수 있습니다.</p>
+    <p>경계가 애매하면 한국국토정보공사(LX)에 <b>경계복원측량</b>을 의뢰합니다. 측량 후 경계에 박은 말뚝을 기준으로 내 건물이 그 안에 들어오는지 확인하면 됩니다. 사전 검토에서는 지적도와 항공사진으로 먼저 살펴봐 드립니다.</p>
+  </details>
+  <details><summary>재개발·재건축 지역(정비구역)도 되나요?</summary>
+    <p>정비구역 안 건물은 원칙적으로 특별법 대상에서 제외됩니다. 다만 정비사업에 지장이 없는 건물은 예외로 적용될 수 있어 사업 종류와 단계에 따라 달라집니다(법 제3조 제2항).</p>
+  </details>
+  <details><summary>세입자도 신고할 수 있나요?</summary>
+    <p>신고는 건축주 또는 소유자가 합니다(법 제4조). 세입자라면 건물 소유자와 함께 준비해야 합니다.</p>
+  </details>
+  <details><summary>우리 동네는 기준이 다른가요?</summary>
+    <p>단독주택 면적(165㎡→최대 330㎡)과 주차장 비용은 시·군·구 조례로 달라질 수 있습니다. <a href="ordinance.html">우리 동네 조례 현황</a>에서 주소로 확인하세요.</p>
+  </details>
+</section>
+
+<footer class="fine">
+  <h2>이 확인에 대하여</h2>
+  <ul>
+    <li>「특정건축물 정리에 관한 특별조치법」(법률 제21820호)에 공개된 대상 기준으로 만든 간이 확인입니다. 법적 효력이 있는 판정이 아닙니다.</li>
+    <li>실제 사용승인에는 제외 구역 해당 여부, 구조 안전, 방화·위생, 도로 기준, 지자체 조례, 건축위원회 심의가 더 적용됩니다.</li>
+    <li>건축사 조성현 · 조성현미디어랩&amp;건축사사무소 · 전화 031-773-3311</li>
+  </ul>
+</footer>
+
+</main>
+<script src="ordinance-data.js"></script>
+<script>
+(function(){
+  var st={type:null,built:null,resi:null,area:null,land:null,bnd:null,viol:[],region:null};
+  var ORD={};(window.ORD_DATA||[]).forEach(function(d){ORD[d.k]=d});
+  var areaOpts={
+    dasedae:{hint:"다세대주택은 한 세대의 전용면적이 기준입니다.",o:[["in","세대당 전용 85㎡ 이하 (약 25평)"],["over","85㎡ 초과"],["unknown","모르겠어요"]]},
+    dagagu:{hint:"다가구주택은 건물 전체 연면적이 기준입니다.",o:[["in","연면적 660㎡ 이하 (약 200평)"],["over","660㎡ 초과"],["unknown","모르겠어요"]]},
+    dandok:{hint:"단독주택은 건물 전체 연면적이 기준입니다.",o:[["in","연면적 165㎡ 이하 (약 50평)"],["mid","165㎡ 초과 330㎡ 이하"],["over","330㎡ 초과"],["unknown","모르겠어요"]]},
+    geunsaeng:{hint:"주거로 쓰는 부분의 유형에 따라 기준이 달라집니다.",o:[["unknown","건축사 확인이 필요해요"]]},
+    unknown:{hint:"건물 유형에 따라 면적 기준이 달라집니다.",o:[["unknown","모르겠어요"]]},
+    apt:{hint:"아파트·오피스텔은 면적과 관계없이 아래 결과를 확인하세요.",o:[["unknown","해당 없음"]]}
+  };
+  var label={type:{dasedae:"다세대주택",dagagu:"다가구주택",dandok:"단독주택",geunsaeng:"상가주택·근린생활시설",apt:"아파트·오피스텔",unknown:"모름"},
+    built:{before:"2023.12.31 이전",after:"2024년 이후",unknown:"모름"},resi:{yes:"절반 이상 주거",no:"절반 미만",unknown:"모름"},
+    land:{own:"본인 땅 또는 사용 권리 있음",other:"남의 땅 또는 국·공유지",unknown:"모름"},
+    bnd:{in_survey:"측량으로 확인, 모두 내 땅 안",in_guess:"안에 있는 것 같음(측량 안 함)",neighbor:"옆 땅으로 넘어감",road:"도로·하천 등 국·공유지로 넘어감",unknown:"모름"}};
+  function $(id){return document.getElementById(id)}
+  function areaLabel(){var a=areaOpts[st.type];if(!a||!st.area)return "미응답";for(var i=0;i<a.o.length;i++)if(a.o[i][0]===st.area)return a.o[i][1];return "미응답"}
+  function bind(box){
+    box.addEventListener("click",function(e){
+      var b=e.target.closest("button");if(!b)return;
+      var k=box.dataset.k,v=b.dataset.v;
+      if(box.dataset.multi){var i=st.viol.indexOf(v);if(i<0)st.viol.push(v);else st.viol.splice(i,1);b.setAttribute("aria-pressed",i<0?"true":"false")}
+      else{st[k]=v;box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+        if(k==="type")buildArea()}
+      render();
+    });
+  }
+  function buildArea(){
+    var a=areaOpts[st.type],box=$("q4opts");st.area=null;box.innerHTML="";
+    a.o.forEach(function(o){var b=document.createElement("button");b.type="button";b.dataset.v=o[0];b.textContent=o[1];b.setAttribute("aria-pressed","false");box.appendChild(b)});
+    if(a.o.length===1){st.area=a.o[0][0];box.firstChild.setAttribute("aria-pressed","true")}
+    $("q4hint").textContent=a.hint;$("q4wait").hidden=true;box.hidden=false;
+  }
+  function judge(){
+    var no=[],chk=[],ok=[];
+    if(st.type==="apt")no.push("아파트·오피스텔은 이번 특별법의 대상 유형(다세대·다가구·단독주택)이 아닙니다.");
+    if(st.built==="after")no.push("2023년 12월 31일까지 사실상 완공된 건축물만 대상입니다.");
+    if(st.resi==="no")no.push("연면적의 절반 이상을 주거용으로 쓰는 건축물만 대상입니다.");
+    if(st.area==="over")no.push("면적이 건물 유형별 기준을 넘습니다.");
+    if(st.type==="geunsaeng")chk.push("상가주택·근린생활시설은 주거로 쓰는 부분에 따라 포함될 수 있어 도면 확인이 필요합니다.");
+    if(st.type==="unknown")chk.push("건축물대장으로 건물 유형부터 확인해야 합니다.");
+    if(st.built==="unknown")chk.push("완공 시점을 항공사진, 과세 자료 등으로 확인해야 합니다.");
+    if(st.resi==="unknown")chk.push("주거용 면적 비율을 도면으로 확인해야 합니다.");
+    if(st.area==="unknown"&&st.type!=="apt"&&st.type!=="geunsaeng"&&st.type!=="unknown")chk.push("면적을 건축물대장과 실측으로 확인해야 합니다.");
+    var R=st.region?ORD[st.region]:null;
+    if(st.area==="mid"){
+      if(R&&R.st==="공포"&&/330/.test(R.area))ok.push(st.region+" 조례로 단독주택 330㎡까지 대상입니다.");
+      else if(R)chk.push(st.region+" 조례가 의회를 통과해 공포를 기다리고 있습니다(330㎡ 예정). 공포 후 신고하는 것이 안전합니다.");
+      else if(st.region)chk.push(st.region+"은(는) 아직 조례가 없어 지금은 165㎡ 기준입니다. 조례가 나온 뒤 신고하는 것이 유리합니다.");
+      else chk.push("단독주택 165㎡ 초과 330㎡ 이하는 해당 지자체 조례가 허용해야 대상입니다. 8번에서 지역을 고르면 바로 확인됩니다.");
+    }
+    var parkCase=st.type==="geunsaeng"||st.viol.indexOf("방 쪼개기(가구 수 증가)")>=0||st.viol.indexOf("용도 변경(상가를 집으로)")>=0;
+    if(parkCase){
+      if(R)chk.push("주차장: "+st.region+" — "+R.park.replace(" (공포 원문 확인 전)","(공포 전)")+".");
+      else chk.push("가구 수를 늘렸거나 상가를 집으로 쓴 경우 주차장 설치 또는 비용 납부가 필요할 수 있습니다. 지역 조례로 완화될 수 있습니다.");
+    }
+    if(st.land==="other")chk.push("대지의 소유권이나 사용 권리를 증명할 수 있어야 신고할 수 있습니다.");
+    if(st.land==="unknown")chk.push("대지 경계와 권리 관계를 확인해야 합니다.");
+    if(st.bnd==="in_guess"||st.bnd==="unknown")chk.push("늘린 부분의 벽체·기둥·지붕(처마)이 내 대지 경계 안에 있는지 확인이 필요합니다. 애매하면 한국국토정보공사(LX)에 경계복원측량을 의뢰해, 측량 말뚝 안에 건물이 들어오는지 확인합니다.");
+    if(st.bnd==="neighbor")chk.push("옆 땅으로 넘어간 부분은 그 땅 주인의 사용 승낙을 받거나, 넘어간 부분을 철거해야 신고할 수 있습니다.");
+    if(st.bnd==="road")chk.push("도로·하천 등 국·공유지로 넘어간 부분은 대상이 되기 어렵습니다. 넘어간 부분을 정리하면 나머지는 검토할 수 있습니다.");
+    if(st.bnd==="in_survey")ok.push("건물이 대지 경계 안에 있는 것으로 확인됩니다(측량 기준).");
+    if(st.built==="before")ok.push("완공 시점 기준을 충족합니다.");
+    if(st.resi==="yes")ok.push("주거용 비율 기준을 충족합니다.");
+    if(st.area==="in")ok.push("면적 기준 안에 있습니다.");
+    if(st.land==="own")ok.push("대지 권리 요건을 갖춘 것으로 보입니다.");
+    return {no:no,chk:chk,ok:ok};
+  }
+  function render(){
+    var need=["type","built","resi","area","land","bnd"],left=need.filter(function(k){return !st[k]}).length;
+    var j=judge(),r=$("result"),cls="",tag,title,items,note="";
+    if(j.no.length){cls="no";tag="대상 아님 가능성";title="이번 특별법의 대상이 아닐 가능성이 큽니다.";items=j.no;note="예외나 다른 합법화 방법이 있을 수 있습니다. 포기하기 전에 한 번 문의해 보세요."}
+    else if(left){tag="남은 질문 "+left+"개";title="질문에 답하면 결과가 여기에 나옵니다.";items=j.ok.concat(j.chk);if(!items.length)items=["1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다."]}
+    else if(j.chk.length){cls="warn";tag="추가 확인 필요";title="대상일 수 있습니다. 몇 가지를 더 확인해야 합니다.";items=j.chk;note="아래 연락처로 고른 내용을 알려 주시면 건축사가 확인해 드립니다."}
+    else{cls="ok";tag="대상 가능성 높음";title="양성화 대상일 가능성이 높습니다.";items=j.ok;note="구조 안전, 제외 구역 등은 현장과 서류로 최종 확인합니다. 신고는 2026년 12월 17일부터 받습니다."}
+    r.className="result"+(cls?" "+cls:"");$("rtag").textContent=tag;$("rtitle").textContent=title;$("rnote").textContent=note;
+    var ul=$("rlist");ul.innerHTML="";items.forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li)});
+  }
+  function summary(){
+    return ["[양성화 1차 문의]","건물 유형: "+(label.type[st.type]||"미응답"),"완공 시점: "+(label.built[st.built]||"미응답"),"주거 비율: "+(label.resi[st.resi]||"미응답"),
+      "면적: "+areaLabel(),"위반 내용: "+(st.viol.length?st.viol.join(", "):"미응답"),"대지: "+(label.land[st.land]||"미응답"),"대지 경계: "+(label.bnd[st.bnd]||"미응답"),"지역: "+(st.region||"미응답"),
+      "간이 결과: "+$("rtag").textContent,"건물 주소: ","연락 가능한 시간: "].join("\n");
+  }
+  document.querySelectorAll(".opts").forEach(function(b){b.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});bind(b)});
+  $("copy").addEventListener("click",function(){
+    var t=summary(),m=$("copied");
+    function done(){m.textContent="복사했습니다. 문자나 이메일에 붙여 넣고 건물 주소를 적어 보내 주세요."}
+    function fail(){m.textContent="복사가 막혀 있습니다. 카카오톡 채팅창에 건물 주소와 위반 내용을 직접 적어 보내 주세요."}
+    try{navigator.clipboard.writeText(t).then(done,fail)}catch(e){fail()}
+  });
+  var REG=window.ORD_REGIONS||[],dl=$("regions");REG.forEach(function(k){var o=document.createElement("option");o.value=k;dl.appendChild(o)});
+  function matchRegion(v){v=(v||"").trim();if(!v)return null;if(REG.indexOf(v)>=0)return v;var t=v.split(/\s+/).pop();
+    var c=REG.filter(function(k){var n=k.split(" ")[1];return n===t||n.replace(/[시군구]$/,"")===t});return c.length===1?c[0]:(c.length?c[0]:null)}
+  $("region").addEventListener("change",onReg);$("region").addEventListener("blur",onReg);
+  $("region").addEventListener("keydown",function(e){if(e.key==="Enter")onReg()});
+  function onReg(){var k=matchRegion($("region").value),m=$("regionMsg");st.region=k;
+    if(k){$("region").value=k;var d=ORD[k];m.innerHTML=d?(d.st==="공포"?"✔ 조례 공포 ("+d.date+")":"◔ 의회 통과, 공포 대기")+' · <a href="ordinance.html" style="color:var(--navy)">조례 현황</a>':"아직 조례 없음 · 법 기본 기준 적용"+(((window.ORD_NOTES||{})[k.split(" ")[0]])?" · "+window.ORD_NOTES[k.split(" ")[0]]:"")}
+    else m.textContent=$("region").value?"목록에서 시·군·구를 골라 주세요.":"";render()}
+  $("insta").addEventListener("click",function(){
+    var t=summary(),m=$("copied");
+    try{navigator.clipboard.writeText(t).then(function(){m.textContent="고른 내용을 복사했습니다. 인스타그램 DM 창에 붙여 넣고 건물 주소를 적어 보내 주세요."},function(){})}catch(e){}
+  });
+  $("kakao").addEventListener("click",function(){
+    var t=summary(),m=$("copied");
+    try{navigator.clipboard.writeText(t).then(function(){m.textContent="고른 내용을 복사했습니다. 카카오톡 채팅창에 붙여 넣고 건물 주소를 적어 보내 주세요."},function(){})}catch(e){}
+  });
+  render();
+})();
+</script>
+</body>
+</html>

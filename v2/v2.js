@@ -1,9 +1,8 @@
 (function(){
   var here=location.pathname.split('/').pop()||'index.html';
   var nav=document.createElement('header');nav.className='v2nav';
-  nav.innerHTML='<b>건축사 조성현</b><nav>'+
+  nav.innerHTML='<b>건축사 조성현의 공간노트</b><nav>'+
     '<a href="./"'+(here==='index.html'||here===''?' aria-current="page"':'')+'>1분 확인</a>'+
-    '<a href="guide.html"'+(here==='guide.html'?' aria-current="page"':'')+'>진행·비용</a>'+
     '<a href="ordinance.html"'+(here==='ordinance.html'?' aria-current="page"':'')+'>우리 동네 조례</a>'+
     '<a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav>';
   document.body.prepend(nav);

@@ -26,8 +26,8 @@ html body main{gap:16px;padding-top:6px}
 .v2bar{position:fixed;top:52px;left:0;height:2px;width:0;background:var(--accent);z-index:51;transition:width .35s ease}
 
 /* 히어로 — 첫 화면에서 제목과 1번 질문이 함께 보이도록 낮게 */
-html body .top{text-align:left;padding:14px 2px 0}
-html body .top .brand{font-size:13px;font-weight:600;color:var(--sub);letter-spacing:.02em}
+html body .top{text-align:left;padding:18px 2px 0}
+html body .top .brand{display:none}
 html body .top h1{font-size:clamp(32px,8.6vw,46px);font-weight:800;line-height:1.14;letter-spacing:-.04em;margin-top:6px}
 html body .top h1 em{background:linear-gradient(90deg,#0071e3,#8a5cff 60%,#e0457b);-webkit-background-clip:text;background-clip:text;color:transparent}
 html body .top>p{font-size:16px;color:var(--sub);margin:10px 0 0;line-height:1.5}
@@ -42,7 +42,8 @@ html body .q,html body .card,html body .steps li{border:0;border-radius:var(--r)
 html body .q h2{font-size:21px;font-weight:700;letter-spacing:-.025em;gap:12px;align-items:center}
 html body .q h2 b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--paper);color:var(--sub);font-size:14px;display:grid;place-items:center}
 html body .q.v2done h2 b{background:var(--ink);color:var(--paper)}
-html body .q .hint{font-size:15px;margin:6px 0 16px}
+html body .q .hint{font-size:15px;margin:6px 0 16px;color:var(--accent);font-weight:500}
+html body #q4wait,html body #regionMsg{color:var(--accent)!important}
 html body .opts{gap:8px}
 html body .opts button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:11px 18px;min-height:46px;font-weight:500;font-size:16px;transition:background .15s,color .15s,border-color .15s,transform .1s}
 html body .opts button:hover{border-color:var(--ink)}

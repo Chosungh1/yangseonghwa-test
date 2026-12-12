@@ -38,13 +38,21 @@ button{font:inherit}
 .top h1 em{font-style:normal;color:var(--accent)}
 .top p{margin:10px 0 0;color:var(--sub)}
 .period{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.period span b{color:var(--accent);font-weight:900;margin-right:2px}
 .period span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
 </style>
 <header class="top">
   <div class="brand">건축사 조성현의 공간노트</div>
   <h1>우리 집, <em>양성화 대상</em>일까요?</h1>
   <p>일곱 가지만 고르면 바로 알 수 있습니다. 무료이고, 이름이나 연락처를 적지 않습니다.</p>
-  <div class="period"><span>신고 시작 2026. 12. 17.</span><span>신고 마감 2028. 6. 16.</span><span>기간이 지나면 신청 불가</span></div>
+  <div class="period"><span id="dStart">신고 시작 2026. 12. 17.</span><span id="dEnd">신고 마감 2028. 6. 16.</span><span>기간이 지나면 신청 불가</span></div>
+  <script>
+  (function(){var day=864e5,t=new Date();t=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+  var ds=Math.round((new Date(2026,11,17)-t)/day),de=Math.round((new Date(2028,5,16)-t)/day);
+  var a=document.getElementById('dStart'),b=document.getElementById('dEnd');
+  a.innerHTML=ds>0?'<b>D-'+ds+'</b> 신고 시작 2026. 12. 17.':'<b>신고 접수 중</b> 2026. 12. 17. 시작';
+  if(de>=0)b.innerHTML='<b>'+de+'일 남음</b> · 마감 2028. 6. 16.';else b.innerHTML='<b>신고 마감</b> 2028. 6. 16.';})();
+  </script>
   <p style="margin:12px 0 0;font-size:15px"><a href="ordinance.html" style="color:var(--navy);font-weight:700">우리 동네 양성화 조례 현황 보기 →</a></p>
 </header>
 

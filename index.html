@@ -27,9 +27,30 @@ h1,h2{text-wrap:balance;margin:0}
 button{font:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav>div{max-width:680px;margin:0 auto;padding:0 18px;height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nav b{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.nav nav{display:flex;gap:14px;white-space:nowrap}
+.nav a{font-size:13px;color:var(--sub);text-decoration:none;font-weight:500}
+.nav a[aria-current="page"]{color:var(--ink);font-weight:700}
+@media (max-width:380px){.nav b{font-size:14px}.nav nav{gap:10px}.nav a{font-size:12px}}
+.flow{list-style:none;margin:0;padding:4px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.flow li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:13px 0;position:relative}
+.flow li:not(.sep):not(:last-child)::after{content:"";position:absolute;left:16px;top:calc(50% + 19px);height:calc(100% - 38px);width:2px;background:var(--line)}
+.flow .fn{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--card);display:grid;place-items:center;font-weight:900;font-size:16px}
+.flow li.f0 .fn{background:var(--ok)}
+.flow b{display:block;font-size:17px;line-height:1.3}
+.flow small{display:block;color:var(--sub);font-size:14px;line-height:1.45;margin-top:2px}
+.flow em{font-style:normal;font-weight:900;font-size:16px;white-space:nowrap;color:var(--accent);font-variant-numeric:tabular-nums;text-align:right}
+.flow li.f0 em{color:var(--ok)}
+.flow li.sep{display:block;padding:7px 0;text-align:center;font-size:13px;font-weight:700;color:var(--sub);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.flowtitle{font-size:20px;font-weight:900;margin:0 0 10px}
 </style>
 </head>
 <body>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./" aria-current="page">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+
 <main>
 
 <style>
@@ -42,7 +63,6 @@ button{font:inherit}
 .period span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:clamp(12px,3.5vw,14px);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
 </style>
 <header class="top">
-  <div class="brand">건축사 조성현의 공간노트</div>
   <h1>우리 집, <em>양성화 대상</em>일까요?</h1>
   <p>일곱 가지만 고르면 바로 알 수 있습니다. 무료이고, 이름이나 연락처를 적지 않습니다.</p>
   <div class="period"><span id="dStart">신고 시작 2026.12.17</span><span id="dEnd">마감 2028.6.16</span></div>
@@ -141,8 +161,21 @@ button{font:inherit}
     <button type="button" id="copy"><small>문자·이메일에 붙여 넣기</small><strong>내 답변 복사하기</strong></button>
   </div>
   <p id="copied" role="status"></p>
-  <p style="margin:12px 0 0"><a href="guide.html" style="color:var(--navy);font-weight:700">진행 순서·비용·준비 서류 보기 →</a></p>
 </section>
+
+<section>
+  <h2 class="flowtitle">이렇게 진행됩니다</h2>
+  <ol class="flow">
+    <li class="f0"><span class="fn">1</span><div><b>1분 확인</b><small>일곱 가지 질문으로 스스로 확인</small></div><em>무료</em></li>
+    <li class="f0"><span class="fn">2</span><div><b>1차 안내</b><small>대상 가능성과 절차를 안내</small></div><em>무료</em></li>
+    <li class="sep">여기까지 무료 · 구청에는 아무것도 제출하지 않습니다</li>
+    <li><span class="fn">3</span><div><b>사전 검토</b><small>건축물대장·토지 서류를 열람해 서면으로 정리</small></div><em>유료</em></li>
+    <li><span class="fn">4</span><div><b>2차 검토</b><small>화상 또는 현장에서 건물 확인, 견적</small></div><em>유료</em></li>
+    <li><span class="fn">5</span><div><b>신고 대행</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>유료</em></li>
+  </ol>
+  <p style="margin:10px 2px 0;font-size:14px;color:var(--sub)">앞 단계에서 내신 검토비는 다음 단계 금액에서 공제됩니다. 비용은 1차 안내 때 건물에 맞춰 알려 드립니다.</p>
+</section>
+
 
 <style>
 .fine{font-size:14px;color:var(--sub)}

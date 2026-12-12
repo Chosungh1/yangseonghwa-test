@@ -15,8 +15,8 @@
     var s=new Date(2026,11,17),e=new Date(2028,5,16);
     var ds=Math.round((s-t)/day),de=Math.round((e-t)/day);
     var box=document.createElement('div');box.className='v2dday';
-    box.innerHTML=(ds>0?'<div><strong>D-'+ds+'</strong><small>신고 시작 2026.12.17</small></div>':'<div><strong>접수 중</strong><small>2026.12.17 시작</small></div>')+
-      (de>=0?'<div><strong>'+de+'일</strong><small>마감까지 · 2028.6.16</small></div>':'');
+    box.innerHTML=(ds>0?'<span><b>D-'+ds+'</b>신고 시작 2026.12.17</span>':'<span><b>접수 중</b>2026.12.17 시작</span>')+
+      (de>=0?'<span><b>'+de+'일</b>남음 · 마감 2028.6.16</span>':'');
     period.replaceWith(box);
   }
 

@@ -2,11 +2,13 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<script>(function(){var q=location.search,t=/(^|[?&])dark\b/.test(q)?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(t==='dark'&&/^(\.\/|[a-z-]+\.html)/.test(h)&&h.indexOf('?')<0)a.setAttribute('href',h.replace(/(#.*)?$/,'?'+t+'$1'));});});})();</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>양성화 진행 안내 (시안)</title>
 <meta name="description" content="양성화 특별법 신고가 어떤 순서로 진행되는지, 단계별 비용과 준비 서류를 한 장으로 정리했습니다.">
-<meta name="theme-color" content="#16305c">
+<meta name="theme-color" content="#f3f5f9">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -14,7 +16,8 @@
 :root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#ffffff;--line:#d5dbe6;--accent:#d35f1a;--navy:#16305c;
 --ok:#1c7a4a;--okbg:#e4f4ea;--warn:#96610a;--warnbg:#fbf0d6;--no:#a8322c;--nobg:#fbe6e3;
 --body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;word-break:keep-all}
 main{max-width:680px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:22px}

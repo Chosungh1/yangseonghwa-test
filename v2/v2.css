@@ -121,3 +121,8 @@ html body .flow li.f0 .fn{background:var(--ok)!important}
 html body .flow em{color:var(--accent)!important}
 html body .flow li.f0 em{color:var(--ok)!important}
 html body details.more{border:0!important;border-radius:var(--r)!important;box-shadow:var(--shadow)}
+
+.biz{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.7;color:var(--sub)}
+.biz p{margin:0}.biz a{color:var(--sub);text-decoration:underline}
+.terms h2{font-size:17px;margin:0 0 8px}.terms ol{padding-left:20px;margin:6px 0}.terms li{margin:4px 0}.terms p{margin:6px 0}
+.biz .nw{white-space:nowrap}

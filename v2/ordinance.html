@@ -28,12 +28,33 @@ h1,h2{text-wrap:balance;margin:0}
 button{font:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav>div{max-width:680px;margin:0 auto;padding:0 18px;height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nav b{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.nav nav{display:flex;gap:14px;white-space:nowrap}
+.nav a{font-size:13px;color:var(--sub);text-decoration:none;font-weight:500}
+.nav a[aria-current="page"]{color:var(--ink);font-weight:700}
+@media (max-width:380px){.nav b{font-size:14px}.nav nav{gap:10px}.nav a{font-size:12px}}
+.flow{list-style:none;margin:0;padding:4px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.flow li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:13px 0;position:relative}
+.flow li:not(.sep):not(:last-child)::after{content:"";position:absolute;left:16px;top:calc(50% + 19px);height:calc(100% - 38px);width:2px;background:var(--line)}
+.flow .fn{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--card);display:grid;place-items:center;font-weight:900;font-size:16px}
+.flow li.f0 .fn{background:var(--ok)}
+.flow b{display:block;font-size:17px;line-height:1.3}
+.flow small{display:block;color:var(--sub);font-size:14px;line-height:1.45;margin-top:2px}
+.flow em{font-style:normal;font-weight:900;font-size:16px;white-space:nowrap;color:var(--accent);font-variant-numeric:tabular-nums;text-align:right}
+.flow li.f0 em{color:var(--ok)}
+.flow li.sep{display:block;padding:7px 0;text-align:center;font-size:13px;font-weight:700;color:var(--sub);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.flowtitle{font-size:20px;font-weight:900;margin:0 0 10px}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="v2.css">
 <script src="v2.js" defer></script>
 </head>
 <body>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./">1분 확인</a><a href="ordinance.html" aria-current="page">우리 동네 조례</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+
 <main>
 <style>
 .top .brand{font-size:14px;font-weight:700;color:var(--navy)}
@@ -57,7 +78,7 @@ button{font:inherit}
 .res a{color:var(--navy);font-weight:700}
 .map{width:100%;height:auto;display:block}
 .map path{fill:#dfe4ec;stroke:#fff;stroke-width:.4;cursor:pointer}
-.map path.p{fill:var(--ok)}.map path.w{fill:#e9a23b}.map path.sel{stroke:var(--accent);stroke-width:1.6}
+.map path.p{fill:var(--ok)}.map path.w{fill:#e9a23b}.map path.e{fill:#f6d9a6}.map path.sel{stroke:var(--accent);stroke-width:1.6}
 @media (prefers-color-scheme:dark){.map path{fill:#2a3854;stroke:#0f1828}}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--sub);margin-top:8px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
@@ -72,7 +93,6 @@ td.n{white-space:nowrap;font-weight:700}
 .fine{font-size:14px;color:var(--sub)}.fine ul{margin:0;padding-left:18px}
 </style>
 <header class="top">
-  <div class="brand">건축사 조성현의 공간노트</div>
   <h1>우리 동네 <em>양성화 조례</em>, 나왔을까요?</h1>
   <p>단독주택 330㎡ 확대와 주차장 완화는 시·군·구 조례로 정합니다. 주소를 넣으면 우리 지역 현황을 바로 보여 드립니다.</p>
 </header>
@@ -91,13 +111,19 @@ td.n{white-space:nowrap;font-weight:700}
 <section class="box">
   <h2>전국 지도</h2>
   <svg class="map" id="map" viewBox="0 0 W H" role="img" aria-label="시군구별 양성화 조례 현황 지도"></svg>
-  <div class="legend"><span><i style="background:var(--ok)"></i>조례 공포</span><span><i style="background:#e9a23b"></i>의회 통과·공포 대기</span><span><i style="background:#dfe4ec"></i>아직 없음 (법 기본 기준)</span></div>
+  <div class="legend"><span><i style="background:var(--ok)"></i>조례 공포</span><span><i style="background:#e9a23b"></i>의회 통과·공포 대기</span><span><i style="background:#f6d9a6"></i>입법예고·지자체 발표 (조례안)</span><span><i style="background:#dfe4ec"></i>아직 없음 (법 기본 기준)</span></div>
 </section>
 
 <section class="box">
   <h2>조례가 나온 지역 <span style="font-size:14px;font-weight:500;color:var(--sub)">(전국, 공포 순)</span></h2>
   <table><thead><tr><th>지역</th><th>공포일</th><th>단독주택</th><th>주차장</th></tr></thead><tbody id="tb"></tbody></table>
   <p class="fine" id="upd"></p>
+</section>
+
+<section class="box" id="prepbox">
+  <h2>조례를 준비 중인 지역 <span style="font-size:14px;font-weight:500;color:var(--sub)">(입법예고·지자체 발표, 공포 전)</span></h2>
+  <table><thead><tr><th>지역</th><th>단계</th><th>단독주택</th><th>주차장</th></tr></thead><tbody id="tb2"></tbody></table>
+  <p class="fine">조례안·보도자료 기준입니다. 의회 심의와 공포 과정에서 내용이 바뀔 수 있으며, 공포 원문을 확인하면 위 표로 옮깁니다.</p>
 </section>
 
 <section class="cta">
@@ -109,6 +135,7 @@ td.n{white-space:nowrap;font-weight:700}
 <footer class="fine">
   <ul>
     <li>국가법령정보센터 자치법규 원문 기준입니다. '공포 대기'는 의회 통과 후 공포 전 단계로, 공포 원문에서 내용이 달라질 수 있습니다.</li>
+    <li>'입법예고'는 조례안 단계, '지자체 발표'는 지자체가 조례 마련을 발표했으나 공포 원문을 아직 확인하지 못한 단계입니다. 두 경우 모두 확정 기준이 아닙니다.</li>
     <li>조례가 없는 지역은 법 기본 기준(단독주택 165㎡ 이하, 주차장 법 기준)이 적용됩니다(특별법 부칙 제4조).</li>
     <li>신고 기간 2026. 12. 17. ~ 2028. 6. 16. · 건축사 조성현 · 조성현미디어랩&amp;건축사사무소</li>
   </ul>
@@ -124,12 +151,14 @@ var MAP={"w":600,"h":637,"f":[{"c":"39020","s":"제주","n":"서귀포시","d":"
 function $(i){return document.getElementById(i)}
 function keyOf(s,n){var m=n.match(/^(.+시)(.+구)$/);return s+" "+(m?m[1]:n)}
 var byKey={};DATA.forEach(function(d){byKey[d.k]=d});
+function lab(d){return {"공포":"조례 공포","의결":"의회 통과 · 공포 대기","발표":"지자체 발표 · 공포 확인 중","예고":"입법예고 중 (조례안)"}[d.st]||"공포 전"}
+function cls(d){return d.st==="공포"?"p":(d.st==="의결"?"w":"e")}
 var svg=$("map");svg.setAttribute("viewBox","0 0 "+MAP.w+" "+MAP.h);
 var paths={},names={};
 MAP.f.forEach(function(f){
   var p=document.createElementNS("http://www.w3.org/2000/svg","path");p.setAttribute("d",f.d);
-  var k=keyOf(f.s,f.n);var d=byKey[k];if(d)p.setAttribute("class",d.st==="공포"?"p":"w");
-  var t=document.createElementNS("http://www.w3.org/2000/svg","title");t.textContent=k+(d?" · "+(d.st==="공포"?"조례 공포":"공포 대기"):"");p.appendChild(t);
+  var k=keyOf(f.s,f.n);var d=byKey[k];if(d)p.setAttribute("class",cls(d));
+  var t=document.createElementNS("http://www.w3.org/2000/svg","title");t.textContent=k+(d?" · "+lab(d):"");p.appendChild(t);
   p.addEventListener("click",function(){show(k)});
   svg.appendChild(p);(paths[k]=paths[k]||[]).push(p);names[k]=1;
 });
@@ -138,7 +167,7 @@ function show(k){
   Object.keys(paths).forEach(function(x){paths[x].forEach(function(p){p.classList.toggle("sel",x===k)})});
   var d=byKey[k],r=$("res");r.hidden=false;
   if(d){r.className="res "+(d.st==="공포"?"ok":"wait");
-    r.innerHTML='<span class="tag">'+(d.st==="공포"?"조례 공포":"의회 통과 · 공포 대기")+'</span><h3>'+k+'</h3><dl><dt>날짜</dt><dd>'+d.date+'</dd><dt>단독주택</dt><dd>'+d.area+'</dd><dt>주차장</dt><dd>'+d.park+'</dd><dt>근거</dt><dd>'+(d.url?'<a href="'+d.url+'" target="_blank" rel="noopener">'+d.no+'</a>':d.no)+'</dd></dl>';
+    r.innerHTML='<span class="tag">'+lab(d)+'</span><h3>'+k+'</h3><dl><dt>날짜</dt><dd>'+d.date+'</dd><dt>단독주택</dt><dd>'+d.area+'</dd><dt>주차장</dt><dd>'+d.park+'</dd><dt>근거</dt><dd>'+(d.url?'<a href="'+d.url+'" target="_blank" rel="noopener">'+d.no+'</a>':d.no)+'</dd></dl>'+(d.st!=="공포"?'<p style="margin:10px 0 0;font-size:15px">공포 전이라 지금은 법 기본 기준(단독주택 165㎡ 이하, 주차장 법 기준)이 적용됩니다. 165~330㎡ 단독주택이나 주차장이 걸리는 건물은 조례 공포 후 신고하는 것이 유리할 수 있습니다.</p>':'');
   }else{r.className="res";
     r.innerHTML='<span class="tag">아직 조례 없음</span><h3>'+k+'</h3><p>아직 공포된 양성화 조례를 찾지 못했습니다. 지금은 법 기본 기준이 적용됩니다.</p><dl><dt>단독주택</dt><dd>연면적 165㎡ 이하</dd><dt>주차장</dt><dd>법 기준 (세대 수를 늘렸거나 근생을 주택으로 쓴 경우 설치 또는 비용 납부)</dd></dl>'+((window.ORD_NOTES||{})[k.split(" ")[0]]?'<p style="margin:10px 0 0;font-size:15px;font-weight:700">'+window.ORD_NOTES[k.split(" ")[0]]+'</p>':'')+'<p style="margin:10px 0 0;font-size:15px">165~330㎡ 단독주택이나 주차장이 걸리는 건물은 조례가 나온 뒤 신고하는 것이 유리할 수 있습니다. 신고 기간은 2028년 6월 16일까지입니다.</p>';
   }
@@ -162,8 +191,9 @@ $("addr").addEventListener("click",function(){
     $("q").value=a.address;show(names[k]?k:k);
   }}).open();
 });
-var tb=$("tb");DATA.forEach(function(d){
-  var tr=document.createElement("tr");tr.innerHTML='<td class="n">'+d.k+'</td><td>'+d.date+'</td><td>'+d.area.replace(" (공포 원문 확인 전)","*")+'</td><td>'+d.park.replace(" (공포 원문 확인 전)","*")+'</td>';tr.style.cursor="pointer";tr.onclick=function(){show(d.k)};tb.appendChild(tr)});
+var tb=$("tb"),tb2=$("tb2"),STAR=/ \((공포 원문 확인 전|조례안)\)/g;DATA.forEach(function(d){var pre=(d.st==="발표"||d.st==="예고");
+  var tr=document.createElement("tr");tr.innerHTML='<td class="n">'+d.k+'</td><td>'+(pre?({"발표":"지자체 발표","예고":"입법예고"}[d.st])+"<br><small>"+d.date+"</small>":d.date)+'</td><td>'+d.area.replace(STAR,"*")+'</td><td>'+d.park.replace(STAR,"*")+'</td>';tr.style.cursor="pointer";tr.onclick=function(){show(d.k)};(pre?tb2:tb).appendChild(tr)});
+if(!tb2.children.length)$("prepbox").hidden=true;
 $("upd").textContent="최종 확인 "+UPDATED+" · * 표시는 공포 원문 확인 전";
 })();
 </script>

@@ -1,0 +1,87 @@
+/* v5 — 테슬라 풍: 사진 첫 화면, 얇은 글씨, 흰·검·회색, 큰 숫자 */
+html:root:root:root{
+  --ink:#171a20;--sub:#5c5e62;--paper:#ffffff;--card:#ffffff;--line:#e2e3e3;
+  --accent:#171a20;--navy:#171a20;--btn:#3e6ae1;
+  --ok:#2b7a4b;--okbg:#f1f7f3;--warn:#8a5a00;--warnbg:#fbf6ec;--no:#b3261e;--nobg:#fcf1f0;
+  --body:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+html:root:root:root[data-theme="dark"]{
+  color-scheme:dark;--ink:#eeeeee;--sub:#a2a3a5;--paper:#171a20;--card:#22252c;--line:#33363d;
+  --accent:#eeeeee;--navy:#eeeeee;--ok:#6fcf97;--okbg:#17271f;--warn:#e8b65a;--warnbg:#2a2312;--no:#ff7a70;--nobg:#2c1615;
+}
+html body{font-family:var(--body);font-weight:400;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;background:var(--paper)}
+html body main{gap:14px;padding-top:0}
+
+/* 상단 메뉴: 사진 위 투명 */
+html body .nav{position:fixed;left:0;right:0;top:0;background:transparent;border-bottom:0;transition:background .25s;-webkit-backdrop-filter:none;backdrop-filter:none}
+html body .nav.solid,html body.v5plain .nav{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+html body .nav.solid{background:color-mix(in srgb,var(--paper) 92%,transparent);border-bottom:1px solid var(--line)}
+html body .nav b{font-weight:600;letter-spacing:.02em}
+html body .nav a{font-weight:500;color:var(--ink);opacity:.8}
+html body .nav a[aria-current="page"]{opacity:1;font-weight:600}
+html body .nav:not(.solid) b,html body .nav:not(.solid) a{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+
+/* 사진 첫 화면 */
+.v5hero{position:relative;height:52vh;min-height:340px;max-height:600px;width:100vw;margin:0 calc(50% - 50vw);overflow:hidden;
+  background:#9db8d8 url(hero.jpg) center 35%/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:0 22px 26px}
+.v5hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
+.v5hero>*{position:relative}
+.v5hero h1{color:#fff!important;font-size:clamp(30px,8vw,44px);font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:0;text-shadow:0 2px 18px rgba(0,0,0,.3)}
+.v5hero h1 em{font-style:normal;color:#fff}
+.v5hero p{color:rgba(255,255,255,.9)!important;font-size:15px;margin:8px 0 0}
+.v5btns{display:flex;gap:10px;margin-top:18px;width:100%;max-width:440px}
+.v5btns a{flex:1;display:inline-flex;align-items:center;justify-content:center;height:44px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none!important}
+.v5btns a.p{background:#fff;color:#171a20!important}
+.v5btns a.s{background:rgba(23,26,32,.65);color:#fff!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+/* 큰 숫자 세 개 */
+.v5stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center;padding:22px 0 10px;border-bottom:1px solid var(--line)}
+.v5stats strong{display:block;font-size:clamp(26px,7vw,34px);font-weight:500;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink)}
+.v5stats span{display:block;font-size:12.5px;color:var(--sub);margin-top:6px}
+
+/* 기존 머리 영역은 사진으로 대체 */
+html body .top{display:none}
+
+/* 질문 카드: 선 없이 넓게, 섹션 구분선만 */
+html body .q,html body .card,html body .box{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:22px 2px 24px!important;border-bottom:1px solid var(--line)!important}
+html body .q h2{font-size:20px;font-weight:600;letter-spacing:-.015em;display:flex;align-items:baseline;gap:10px}
+html body .q h2 b{font-size:13px;font-weight:500;color:var(--sub);min-width:18px}
+html body .q .hint{color:var(--btn)!important;font-weight:500;font-size:14.5px}
+html body .opts{gap:8px}
+html body .opts button{border-radius:4px!important;border:1px solid var(--line)!important;background:var(--card)!important;color:var(--ink)!important;font-weight:500;min-height:46px;padding:10px 16px;transition:border-color .15s,background .15s}
+html body .opts button:hover{border-color:var(--ink)!important}
+html body .opts button[aria-pressed="true"]{background:var(--ink)!important;border-color:var(--ink)!important;color:var(--paper)!important}
+html body #region{border-radius:4px!important;border:1px solid var(--line)!important;background:var(--card)!important}
+
+/* 결과 */
+html body .result{border-radius:4px!important;border:1px solid var(--line)!important;box-shadow:none!important;padding:22px}
+html body .result h2{font-weight:600;letter-spacing:-.02em}
+html body .result .tag{border-radius:4px!important;font-weight:600}
+
+/* 문의 */
+html body .ask{border-radius:4px!important;background:#171a20!important;color:#eee!important;border:0!important;padding:28px 22px!important}
+html body .ask h2{color:#fff!important;font-weight:600}
+html body .ask p{color:#bdbdbd!important}
+html body .contact a,html body .contact button{border-radius:4px!important}
+
+/* 단계 그림 */
+html body .flowtitle{font-weight:600}
+html body .flow{border-radius:4px!important;border:1px solid var(--line)!important;background:var(--card)!important}
+html body .flow .fn{border-radius:50%!important;background:var(--ink)!important;color:var(--paper)!important;font-weight:500;width:30px;height:30px;font-size:14px}
+html body .flow li{grid-template-columns:30px 1fr auto}
+html body .flow li.f0 .fn{background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink)}
+html body .flow li:not(.sep):not(:last-child)::after{left:14.5px;width:1px;top:calc(50% + 17px);height:calc(100% - 34px)}
+html body .flow em{color:var(--ink)!important;font-weight:600}
+html body .flow li.f0 em{color:var(--ok)!important}
+
+/* 다른 페이지 공통 */
+html body details.more,html body .plan,html body .zone,html body .calc,html body .out,html body .test,html body .disc div{border-radius:4px!important}
+html body h1,html body h2{font-weight:600}
+
+/* 사진 없는 페이지(비용·조례)는 메뉴를 처음부터 불투명 */
+html body.v5plain .nav{background:color-mix(in srgb,var(--paper) 92%,transparent);border-bottom:1px solid var(--line)}
+html body.v5plain .nav b,html body.v5plain .nav a{color:var(--ink);text-shadow:none}
+html body.v5plain main{padding-top:64px}
+html body.v5plain .top{display:block}
+html body.v5plain .top h1{font-weight:600;letter-spacing:-.02em}
+html body.v5plain .top h1 em{color:var(--ink);font-style:normal}

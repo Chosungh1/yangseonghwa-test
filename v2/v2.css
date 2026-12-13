@@ -12,6 +12,12 @@ html:root:root:root{
   --ok:#30d158;--okbg:#0f2a19;--warn:#ffb340;--warnbg:#2e2105;--no:#ff453a;--nobg:#330d0b;
   --shadow:0 0 0 1px rgba(255,255,255,.06);
 }}
+html:root:root:root[data-theme="dark"]{
+  color-scheme:dark;--ink:#f5f5f7;--sub:#9a9aa0;--paper:#000;--card:#161617;--line:#2a2a2d;
+  --accent:#2997ff;--navy:#f5f5f7;
+  --ok:#30d158;--okbg:#0f2a19;--warn:#ffb340;--warnbg:#2e2105;--no:#ff453a;--nobg:#330d0b;
+  --shadow:0 0 0 1px rgba(255,255,255,.06);
+}
 html body{font-family:var(--body);letter-spacing:-.011em;-webkit-font-smoothing:antialiased;padding-top:52px}
 html body main{gap:16px;padding-top:6px}
 
@@ -60,7 +66,8 @@ html body .result.ok{background:var(--okbg)}html body .result.warn{background:va
 
 /* 문의 */
 html body .ask{background:#000;color:#f5f5f7;border-radius:28px;padding:34px 24px}
-@media (prefers-color-scheme:dark){html body .ask{background:var(--card)}}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body .ask{background:var(--card)}}
+html[data-theme="dark"] body .ask{background:var(--card)}
 html body .ask h2{font-size:clamp(24px,6vw,30px);font-weight:800;letter-spacing:-.03em}
 html body .ask p{color:#a1a1a6}
 html body .ask p a{color:#2997ff}

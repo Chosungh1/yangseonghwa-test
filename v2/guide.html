@@ -74,7 +74,7 @@ td br{display:none}
 .plan p{margin:0;font-size:14px}
 .plan .pf{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
 .plan .pf::before{content:"이런 경우 ";font-weight:700;color:var(--navy)}
-.plans.two .plan .pf::before{content:""}
+.plans.two .plan .pf::before,.plans.three .plan .pf::before{content:""}
 .zone{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
 .zone>b{display:block;font-size:14px;margin-bottom:4px}
 .zr{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
@@ -82,10 +82,24 @@ td br{display:none}
 .disc{display:grid;gap:8px;margin-top:12px}
 .disc div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:var(--okbg);border-radius:10px;padding:10px 14px;font-size:14px}
 .disc b{color:var(--ok)}.disc span{flex:1;min-width:150px}.disc em{font-style:normal;font-weight:900;color:var(--ok);font-variant-numeric:tabular-nums}
-@media (max-width:600px){.plans,.plans.two{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr auto;column-gap:10px}.plan .pt{grid-column:1}.plan .pp{grid-column:2;grid-row:1;font-size:22px;text-align:right}.plan p,.plan .pf{grid-column:1/-1}}
+@media (max-width:600px){.plans,.plans.two,.plans.three{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr auto;column-gap:10px}.plan .pt{grid-column:1}.plan .pp{grid-column:2;grid-row:1;font-size:22px;text-align:right}.plan p,.plan .pf{grid-column:1/-1}}
 .calc{margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
 .cq{margin-bottom:12px}.cq>span{display:block;font-size:14px;font-weight:700;color:var(--sub);margin-bottom:6px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
+.tq4{margin:10px 0 4px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
+.tq4 summary{cursor:pointer;font-size:15px;font-weight:800;color:var(--navy);padding:4px 0}.tq4 summary small{font-weight:500;color:var(--sub);font-size:12.5px;margin-left:4px}
+.tq4 .q{padding:10px 0;border-top:1px solid var(--line)}.tq4 .q>b{font-size:14.5px}.tq4 .q>small{color:var(--sub);font-size:12.5px}
+.tq4 .ch{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:14px;align-items:center}.tq4 .ch>span{width:100%;font-size:13.5px;color:var(--sub)}
+.tq4 .ch.sub1>span{width:auto}
+.tq4 .ck{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;margin-top:6px}
+@media (max-width:600px){.tq4 .ck{grid-template-columns:1fr}}
+.tq4 label{display:flex;gap:7px;align-items:flex-start;font-size:14px;line-height:1.45;padding:4px 0;cursor:pointer}
+.tq4 input{width:17px;height:17px;margin-top:2px;flex:none}
+.tres{margin-top:8px;padding:12px 14px;border-radius:10px;background:var(--paper);font-size:14.5px;line-height:1.6}
+.tres .lv{font-size:18px;font-weight:900}.tres ul{margin:6px 0 0;padding-left:18px;font-size:13.5px}.tres .nt{margin-top:6px;font-size:13px;color:var(--sub)}
+.tq4 .tn{margin:6px 0 0;font-size:12.5px;color:var(--sub)}
+.opts button[disabled]{opacity:.4;cursor:not-allowed}
+
 .tchk{margin:10px 0 2px;border:1px dashed var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
 .tchk summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--navy);padding:4px 0}
 .tchk .tq{font-size:13.5px;margin:6px 0 4px;color:var(--sub)}
@@ -171,23 +185,46 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <li class="sep">여기까지 무료 · 아래부터 유료</li>
   <li><span class="fn">3</span><div><b>사전 검토</b><small>건축물대장·토지 서류를 열람해 서면으로 정리</small></div><em>1건 10만 원</em></li>
   <li><span class="fn">4</span><div><b>2차 검토</b><small>화상 또는 현장에서 건물 확인, 견적</small></div><em>화상 15만 · 현장 50만 원</em></li>
-  <li><span class="fn">5</span><div><b>3차 신고 대행</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>400만 원~</em></li>
+  <li><span class="fn">5</span><div><b>3차 신고 대행</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>300만 원~</em></li>
 </ol>
 <p class="sub" style="margin:-10px 2px 0">앞 단계에서 내신 검토비는 다음 단계 금액에서 전액 공제됩니다. 사전 검토는 부가세 포함, 그 밖의 금액은 부가세 별도입니다.</p>
 <section class="card">
   <h2>내 경우 언제 얼마를 내나요</h2>
   <p class="sub" style="margin-top:2px">해당하는 것을 고르면 단계별 금액이 바로 계산됩니다.</p>
   <div class="calc">
-    <div class="cq"><span>유형</span><div class="opts" data-k="base"><button type="button" data-v="400" aria-pressed="true">일반 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
-    <details class="tchk"><summary>일반인지 복합인지 확인하기</summary>
-      <p class="tq">아래에 하나라도 해당하면 <b>복합</b>, 없으면 <b>일반</b>입니다.</p>
-      <label><input type="checkbox" class="tc"> 상가·사무실 등으로 허가받은 부분을 주택으로 쓰고 있다</label>
-      <label><input type="checkbox" class="tc"> 방을 나눠 가구·세대 수가 대장보다 늘었다</label>
-      <label><input type="checkbox" class="tc"> 건축물대장이 아예 없는 건물(무허가)이다</label>
-      <p class="tr" id="tres">해당 없음 → <b>일반</b> (옥탑·베란다·1층 확장처럼 면적만 늘린 경우)</p>
-      <p class="tn">최종 유형은 2차 검토에서 확정합니다.</p>
+    <div class="cq"><span>유형 <small style="font-weight:500;color:var(--sub)">(모르시면 아래 '내 건물 유형 확인하기')</small></span><div class="opts" data-k="base"><button type="button" data-v="300" aria-pressed="false">간편 300만 원</button><button type="button" data-v="400" aria-pressed="true">표준 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
+    <details class="tq4" open><summary>내 건물 유형 확인하기 <small>질문 4개</small></summary>
+      <div class="q"><b>① 건물 종류</b> <small>건축물대장 맨 위 '주용도'</small>
+        <div class="ch" data-q="type"><label><input type="radio" name="q1" value="d"><span>단독주택</span></label><label><input type="radio" name="q1" value="g"><span>다가구주택</span></label><label><input type="radio" name="q1" value="s"><span>다세대주택</span></label><label><input type="radio" name="q1" value="e"><span>그 밖(상가주택 등)</span></label></div>
+        <div class="ch sub1" data-q="unit" hidden><span>다세대라면 →</span><label><input type="radio" name="q1b" value="one"><span>우리 세대만 바꿈</span></label><label><input type="radio" name="q1b" value="many"><span>여러 세대가 함께 바꿈</span></label></div>
+      </div>
+      <div class="q"><b>② 무엇을 늘리거나 바꾸셨나요?</b> <small>해당하는 것 모두</small>
+        <div class="ck">
+          <label><input type="checkbox" data-g="s" data-n="옥상 창고·계단실"><span>옥상에 창고·계단실을 올림</span></label>
+          <label><input type="checkbox" data-g="s" data-n="베란다 막음"><span>아래층 지붕 위(베란다)를 새시로 막음</span></label>
+          <label><input type="checkbox" data-g="s" data-n="발코니 막음" data-x="balc"><span>건물 밖으로 튀어나온 발코니를 막음</span></label>
+          <label><input type="checkbox" data-g="s" data-n="처마·캐노피"><span>처마·캐노피·차양을 냄</span></label>
+          <label><input type="checkbox" data-g="s" data-n="마당 창고"><span>마당에 작은 창고를 지음</span></label>
+          <label><input type="checkbox" data-g="s" data-n="1층 확장"><span>1층을 앞이나 옆으로 늘림</span></label>
+          <label><input type="checkbox" data-g="n" data-n="사람이 지내는 옥탑방"><span>옥상에 <b>사람이 지내는 방</b>을 올림</span></label>
+          <label><input type="checkbox" data-g="n" data-n="일조 때문에 비워 둔 테라스·옥상" data-x="sun"><span>일조 때문에 물러난 층의 테라스·옥상을 막음</span></label>
+          <label><input type="checkbox" data-g="n" data-n="주택 일부를 가게로 씀"><span>주택 일부를 <b>가게·사무실로</b> 씀</span></label>
+          <label><input type="checkbox" data-g="c" data-n="가게·사무실을 주택으로 씀"><span>가게·사무실로 허가받은 곳을 <b>주택으로</b> 씀</span></label>
+          <label><input type="checkbox" data-g="c" data-n="방을 나눠 세대 수 늘림"><span>방을 나눠 <b>세대(가구) 수를 늘림</b></span></label>
+          <label><input type="checkbox" data-g="c" data-n="건축물대장 없음"><span>건축물대장이 <b>아예 없음</b></span></label>
+        </div>
+      </div>
+      <div class="q"><b>③ 늘린 면적은 모두 합쳐서?</b>
+        <div class="ch"><label><input type="radio" name="q3" value="s"><span>약 9평(30㎡) 이하</span></label><label><input type="radio" name="q3" value="b"><span>그보다 넓음</span></label><label><input type="radio" name="q3" value="u"><span>모르겠음</span></label></div>
+      </div>
+      <div class="q"><b>④ 땅과 소유</b>
+        <div class="ch"><span>늘린 부분이 도로·옆집 땅에 걸쳐 있을 수 있다</span><label><input type="radio" name="q4a" value="y"><span>예</span></label><label><input type="radio" name="q4a" value="n"><span>아니오</span></label><label><input type="radio" name="q4a" value="u"><span>모름</span></label></div>
+        <div class="ch"><span>건물 주인이 여러 명이다</span><label><input type="radio" name="q4b" value="y"><span>예</span></label><label><input type="radio" name="q4b" value="n"><span>아니오</span></label></div>
+      </div>
+      <div class="tres" id="tres" aria-live="polite">질문에 모두 답하시면 유형이 나오고, 아래 계산에 바로 반영됩니다.</div>
+      <p class="tn">특별법 신고 대행 기준의 예상 유형입니다. 최종 유형은 2차 검토에서 확정합니다.</p>
     </details>
-    <div class="cq"><span>얼리버드 (2027년 2월 28일까지 계약)</span><div class="opts" data-k="early"><button type="button" data-v="50" aria-pressed="true">적용 (50만 원 할인)</button><button type="button" data-v="0" aria-pressed="false">미적용</button></div></div>
+    <div class="cq" id="earlyq"><span>얼리버드 (2027년 2월 28일까지 계약 · 표준·복합만)</span><div class="opts" data-k="early"><button type="button" data-v="50" aria-pressed="true">적용 (50만 원 할인)</button><button type="button" data-v="0" aria-pressed="false">미적용</button></div></div>
     <div class="cq"><span>같은 동에서 2세대 이상 함께</span><div class="opts" data-k="bundle"><button type="button" data-v="0" aria-pressed="true">아니요</button><button type="button" data-v="50" aria-pressed="false">예 (50만 원 할인)</button></div></div>
     <div class="cq"><span>먼저 받은 검토 (사전 검토비는 2차 검토비에 포함되어 한 번만 공제됩니다)</span><div class="opts" data-k="pre"><button type="button" data-v="50" aria-pressed="true">2차 현장 50만 원</button><button type="button" data-v="15" aria-pressed="false">2차 화상 15만 원</button><button type="button" data-v="9.0909" aria-pressed="false">사전 검토만 10만 원</button><button type="button" data-v="0" aria-pressed="false">받지 않음</button></div></div>
     <div class="out" id="calcout" aria-live="polite"></div>
@@ -276,22 +313,29 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 
   <h3 class="ph" style="margin-top:26px"><span>3차</span> 신고 대행 비용</h3>
   <p class="sub">어느 유형인지는 2차 검토에서 확정합니다. 대행비는 건축물대장 1건(다세대는 1세대)마다 정합니다.</p>
-  <div class="plans two">
+  <div class="plans three">
     <div class="plan">
-      <div class="pt">일반</div>
+      <div class="pt">간편</div>
+      <div class="pp">300만 원</div>
+      <p>단순한 증축 하나, 9평(30㎡) 이하</p>
+      <div class="pf">옥상 창고·계단실, 베란다·발코니 새시, 처마·캐노피, 마당 창고, 1층 소규모 확장 · 단독·다가구, 다세대는 우리 세대만 · 땅 경계·소유 문제 없음</div>
+    </div>
+    <div class="plan">
+      <div class="pt">표준</div>
       <div class="pp">400만 원</div>
-      <p>옥탑, 베란다, 1층 확장처럼 <b>면적만 늘린 경우</b></p>
-      <div class="pf">단독·다가구·다세대 1세대</div>
+      <p>간편형 조건을 넘는 증축·용도 변경</p>
+      <div class="pf">사람이 지내는 옥탑방, 일조 때문에 비워 둔 테라스, 주택 일부를 가게로 씀, 9평 초과, 경계 확인 필요, 소유자 여럿, 여러 세대 함께</div>
     </div>
     <div class="plan">
       <div class="pt">복합</div>
       <div class="pp">500만 원</div>
       <p>아래 중 하나에 해당하는 경우</p>
-      <div class="pf">① 상가 등을 주택으로 쓰는 부분이 있음<br>② 가구·세대 수가 대장보다 늘어남<br>③ 대장이 없는 무허가 건물</div>
+      <div class="pf">① 가게·사무실을 주택으로 씀<br>② 가구·세대 수가 대장보다 늘어남<br>③ 대장이 없는 무허가 건물</div>
     </div>
   </div>
+  <p class="sub" style="margin-top:8px">계산기 위의 <b>내 건물 유형 확인하기</b>로 예상 유형을 볼 수 있습니다.</p>
   <div class="disc">
-    <div><b>얼리버드</b><span>2027년 2월 28일까지 계약</span><em>−50만 원</em></div>
+    <div><b>얼리버드</b><span>2027년 2월 28일까지 계약 · 표준·복합만 (간편형은 이미 낮춘 금액이라 제외)</span><em>−50만 원</em></div>
     <div><b>같은 동 묶음</b><span>한 동에서 2세대 이상 함께, 세대당</span><em>−50만 원</em></div>
   </div>
   <div class="zone">
@@ -405,8 +449,10 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   function w(n){return (Math.round(n*10)/10).toLocaleString("ko-KR")+"만 원"}
   function row(c,a,sub,n,neg){return '<div class="r '+c+'"><span>'+a+(sub?'<small>'+sub+'</small>':'')+'</span><b>'+(neg?'− ':'')+w(n)+'<small>부가세 포함 '+w(n*1.1)+'</small></b></div>'}
   function draw(){
-    var fee=st.base-st.early-st.bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';
-    h+=row('', '3차 대행비', [st.early?'얼리버드 50만 원':'',st.bundle?'묶음 할인 50만 원':''].filter(Boolean).join(' · ')+((st.early||st.bundle)?' 반영':''), fee);
+    var eb=document.querySelectorAll('.calc .opts[data-k="early"] button');eb.forEach(function(x){x.disabled=(st.base===300)});
+    var early=st.base===300?0:st.early;
+    var fee=st.base-early-st.bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';
+    h+=row('', '3차 대행비', [early?'얼리버드 50만 원':'',st.base===300?'간편형은 얼리버드 제외':'',st.bundle?'묶음 할인 50만 원':''].filter(Boolean).join(' · ')+((early||st.bundle)?' 반영':''), fee);
     if(st.pre)h+=row('minus','기납부 검토비','착수금에서 공제',st.pre,true);
     h+=row('', '① 계약 시 (착수금)', '대행비의 40%'+(st.pre?' − 기납부 검토비':''), first);
     h+=row('', '② 구청 접수 전', '대행비의 40%', p2);
@@ -419,12 +465,33 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
       g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
       st[g.dataset.k]=+b.dataset.v;draw()})});
-  document.querySelectorAll('.tchk .tc').forEach(function(c){c.addEventListener('change',function(){
-    var n=document.querySelectorAll('.tchk .tc:checked').length, v=n?500:400;
-    document.getElementById('tres').innerHTML=n?'해당 있음 → <b>복합</b> 500만 원':'해당 없음 → <b>일반</b> (옥탑·베란다·1층 확장처럼 면적만 늘린 경우)';
-    var g=document.querySelector('.calc .opts[data-k="base"]');
-    g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',+x.dataset.v===v?'true':'false')});
-    st.base=v;draw();})});
+  function setBase(v){var g=document.querySelector('.calc .opts[data-k="base"]');g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',+x.dataset.v===v?'true':'false')});st.base=v;draw();}
+  var box=document.querySelector('.tq4');
+  function val(n){var e=box.querySelector('input[name="'+n+'"]:checked');return e?e.value:null}
+  function judge(){
+    var t=val('q1'),u=val('q1b'),ar=val('q3'),bd=val('q4a'),ow=val('q4b');
+    box.querySelector('.sub1').hidden=(t!=='s');
+    var ck=[].slice.call(box.querySelectorAll('.ck input:checked')),out=document.getElementById('tres');
+    if(!t||(t==='s'&&!u)||!ck.length||!ar||!bd||!ow){out.innerHTML='질문에 모두 답하시면 유형이 나오고, 아래 계산에 바로 반영됩니다.';return;}
+    var cx=ck.filter(function(c){return c.dataset.g==='c'}),why=[],lv,v,notes=[];
+    if(cx.length){lv='복합';v=500;cx.forEach(function(c){why.push(c.dataset.n)});}
+    else{
+      if(t==='e')why.push('상가주택 등 단독·다가구·다세대가 아닌 건물');
+      if(t==='s'&&u==='many')why.push('여러 세대가 함께 바꾼 경우');
+      ck.filter(function(c){return c.dataset.g==='n'}).forEach(function(c){why.push(c.dataset.n)});
+      if(ar==='b')why.push('늘린 면적이 9평(30㎡)보다 넓음');
+      if(ar==='u')why.push('늘린 면적을 아직 모름 — 9평 이하로 확인되면 간편형이 될 수 있습니다');
+      if(bd!=='n')why.push(bd==='y'?'도로·옆집 땅에 걸쳐 있을 수 있음':'땅 경계를 아직 모름');
+      if(ow==='y')why.push('건물 주인이 여러 명');
+      if(why.length){lv='표준';v=400;}else{lv='간편';v=300;why.push('단순한 증축, 9평 이하, 땅·소유 문제 없음');}
+    }
+    if(ck.some(function(c){return c.dataset.x==='balc'}))notes.push('튀어나온 발코니를 기준에 맞게 확장한 경우는 위반이 아닐 수 있습니다. 사전 검토로 먼저 확인해 보세요.');
+    if(ck.some(function(c){return c.dataset.x==='sun'}))notes.push('일조 기준 때문에 비워 둔 공간이라, 특별법 심의에서 일조 영향을 판단받습니다. 공용부분이면 다른 세대 동의가 필요할 수 있습니다.');
+    if(t==='s')notes.push('다세대는 세대 전용면적 85㎡ 이하(늘린 면적 포함)가 특별법 대상입니다.');
+    out.innerHTML='<div class="lv">예상 유형: '+lv+' '+v+'만 원</div><ul>'+why.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+notes.map(function(x){return '<div class="nt">※ '+x+'</div>'}).join('');
+    setBase(v);
+  }
+  box.addEventListener('change',judge);
   draw();
 })();
 </script>

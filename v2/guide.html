@@ -88,6 +88,10 @@ td br{display:none}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
 
 .tdesc{margin:-2px 0 8px;padding:11px 14px;border-radius:10px;background:var(--paper);border-left:4px solid var(--accent);font-size:14px;line-height:1.6}
+.tdesc details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.tdesc details>summary::-webkit-details-marker{display:none}
+.tdesc details[open]>summary{margin-bottom:4px}
+.tdesc details{border:0;padding:0}
 .tdesc b.h{display:block;font-size:15px;margin-bottom:2px}.tdesc ul{margin:4px 0 0;padding-left:18px}.tdesc li{margin:1px 0}.tdesc .x{margin-top:5px;font-size:12.8px;color:var(--sub)}
 .tq4{margin:10px 0 4px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
 .tq4 summary{cursor:pointer;font-size:15px;font-weight:800;color:var(--navy);padding:4px 0}.tq4 summary small{font-weight:500;color:var(--sub);font-size:12.5px;margin-left:4px}
@@ -197,7 +201,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <div class="calc">
     <div class="cq"><span>유형</span><div class="opts" data-k="base"><button type="button" data-v="300" aria-pressed="false">간편 300만 원</button><button type="button" data-v="400" aria-pressed="true">표준 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
     <div class="tdesc" id="tdesc" aria-live="polite"></div>
-    <details class="tq4"><summary>어느 유형인지 잘 모르겠다면 <small>질문 4개로 확인</small></summary>
+    <details class="tq4"><summary>잘 모르겠다면 질문 4개로 확인</summary>
       <div class="q"><b>① 건물 종류</b> <small>건축물대장 맨 위 '주용도'</small>
         <div class="ch" data-q="type"><label><input type="radio" name="q1" value="d"><span>단독주택</span></label><label><input type="radio" name="q1" value="g"><span>다가구주택</span></label><label><input type="radio" name="q1" value="s"><span>다세대주택</span></label><label><input type="radio" name="q1" value="e"><span>그 밖(상가주택 등)</span></label></div>
         <div class="ch sub1" data-q="unit" hidden><span>다세대라면 → 건물(동) 전체의 주인이 한 명인가요?</span><label><input type="radio" name="q1b" value="solo"><span>예, 전 세대가 한 사람 소유</span></label><label><input type="radio" name="q1b" value="multi"><span>아니오, 세대마다 주인이 다름</span></label></div>
@@ -455,7 +459,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   var TD={300:['간편형에 해당하는 경우',['옥상 창고·계단실을 올림','베란다·발코니를 새시로 막음','처마·캐노피·차양을 냄','마당에 작은 창고를 지음','1층을 앞이나 옆으로 조금 늘림'],'위 항목 두 가지까지 · 늘린 면적 합계 9평(30㎡) 이하 · 단독·다가구(다세대는 우리 세대 베란다·발코니만) · 땅 경계·소유 문제 없음'],
     400:['표준형에 해당하는 경우',['옥상에 사람이 지내는 방을 올림','일조 때문에 비워 둔 테라스·옥상을 막음','주택 일부를 가게·사무실로 씀','늘린 면적이 9평(30㎡)을 넘음','땅 경계 확인이 필요하거나 소유자가 여럿','단순 증축이 3가지 이상','다세대 옥상(건물 전체 주인이 한 명인 경우)'],''],
     500:['복합형에 해당하는 경우',['가게·사무실로 허가받은 곳을 주택으로 씀','방을 나눠 세대(가구) 수를 늘림','건축물대장이 아예 없음','다세대 옥상을 막음(세대마다 주인이 다른 경우)'],'']};
-  function desc(){var d=TD[st.base];document.getElementById('tdesc').innerHTML='<b class="h">'+d[0]+'</b><ul>'+d[1].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(d[2]?'<div class="x">조건: '+d[2]+'</div>':'');}
+  function desc(){var d=TD[st.base];document.getElementById('tdesc').innerHTML='<details><summary><span>'+d[0]+' 보기</span></summary><ul>'+d[1].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(d[2]?'<div class="x">조건: '+d[2]+'</div>':'')+'</details>';}
   function draw(){
     desc();
     var eb=document.querySelectorAll('.calc .opts[data-k="early"] button');eb.forEach(function(x){x.disabled=(st.base===300)});document.querySelectorAll('.calc .opts[data-k="bundle"] button').forEach(function(x){x.disabled=(st.base===300)});

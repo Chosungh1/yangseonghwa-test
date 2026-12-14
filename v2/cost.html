@@ -76,7 +76,7 @@ h1 em{font-style:normal;color:var(--accent)}
 </section>
 
 <section class="res" id="res" hidden aria-live="polite">
-  <div class="t" id="rt">예상 신고 대행 비용</div>
+  <div class="t" id="rt">예상 설계·신고 비용</div>
   <div class="p" id="rp">300만 원<small>+ 부가세</small></div>
   <div class="v" id="rv">부가세 포함 330만 원</div>
   <div class="path" id="rpath"></div>
@@ -86,7 +86,7 @@ h1 em{font-style:normal;color:var(--accent)}
   <button class="again" id="again" type="button">처음부터 다시 고르기</button>
 </section>
 
-<p class="small">※ 측량비, 과태료(이행강제금 5회분에서 낸 금액을 뺀 금액), 세금·등기, 보완 공사비는 따로 듭니다. 최종 금액은 현장 확인 후 확정합니다. 금액은 특별법 신고 대행 기준입니다.</p>
+<p class="small">※ 측량비, 과태료(이행강제금 5회분에서 낸 금액을 뺀 금액), 세금·등기, 보완 공사비는 따로 듭니다. 최종 금액은 현장 확인 후 확정합니다. 금액은 특별법 설계·신고 기준입니다.</p>
 <a class="more" href="guide.html">자세한 비용과 계산기 보기 →</a>
 </main>
 <script>
@@ -101,13 +101,13 @@ h1 em{font-style:normal;color:var(--accent)}
     show('s2',st.kind==='s'); show('s3',st.kind==='s'&&st.area==='y');
     if(!lv){show('res',false);return;}
     var name={300:'간편형',400:'표준형',500:'복합형'}[lv];
-    document.getElementById('rt').textContent='예상 신고 대행 비용 · '+name;
+    document.getElementById('rt').textContent='예상 설계·신고 비용 · '+name;
     document.getElementById('rp').innerHTML=lv+'만 원<small>+ 부가세</small>';
     document.getElementById('rv').textContent='부가세 포함 '+(lv*1.1).toLocaleString('ko-KR')+'만 원';
     document.getElementById('rpath').innerHTML=
       '<div><span>① 사전 검토 (서류)</span><b>10만 원</b></div>'+
       '<div><span>② 현장 검토<br><small style="color:var(--sub);font-size:14px">50만 원에서 ①은 빠짐</small></span><b>40만 원</b></div>'+
-      '<div><span>③ 신고 대행<br><small style="color:var(--sub);font-size:14px">'+lv+'만 원에서 ①②는 빠짐</small></span><b>'+(lv-50)+'만 원</b></div>'+
+      '<div><span>③ 설계·신고<br><small style="color:var(--sub);font-size:14px">'+lv+'만 원에서 ①②는 빠짐</small></span><b>'+(lv-50)+'만 원</b></div>'+
       '<div class="tot"><span>모두 합쳐</span><b>약 '+lv+'만 원</b></div>';
     document.getElementById('rn').innerHTML=(lv===300?'간편형은 이미 낮춘 금액이라 할인이 없습니다.':'2027년 2월 28일까지 계약하시면 50만 원 할인됩니다.')+'<br>앞 단계에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. (②③은 부가세 별도)';
     show('res',true);

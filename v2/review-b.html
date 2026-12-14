@@ -136,12 +136,21 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="v2.css">
+<style>
+.pgtabs{display:flex;gap:6px;margin:14px 0 2px;padding:4px;background:#eef1f6;border-radius:12px}
+.pgtabs a{flex:1;text-align:center;padding:10px 6px;border-radius:9px;font-size:14.5px;font-weight:700;color:#51607a;text-decoration:none;line-height:1.3}
+.pgtabs a small{display:block;font-size:11.5px;font-weight:500;margin-top:2px;opacity:.85}
+.pgtabs a[aria-current]{background:#fff;color:#16305c;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.nextlink{display:block;margin:18px 0 6px;padding:16px 18px;border:1.5px solid #16305c;border-radius:12px;text-decoration:none;color:#16305c;font-weight:700;font-size:15.5px}
+.nextlink small{display:block;font-weight:500;color:#51607a;font-size:13px;margin-top:3px}
+</style>
 <script src="v2.js" defer></script>
 </head>
 <body>
 <header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
 
 <main>
+<nav class="pgtabs" aria-label="안내 페이지"><a href="review.html" aria-current="page">사전 검토 안내<small>서류 검토 · 샘플 결과표</small></a><a href="guide.html">진행·비용 안내<small>단계별 비용과 계산기</small></a></nav>
 <header class="top">
   <p style="margin:0;font-size:14px;font-weight:700;color:var(--sub);letter-spacing:.02em">양성화 · 특정건축물 정리에 관한 특별조치법</p>
   <h1><em>건축사</em><br>사전 검토</h1>
@@ -179,9 +188,10 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 </section>
 
 <section class="card">
-  <h2>샘플 결과서 <small style="font-weight:500;color:var(--sub);font-size:14px">가상 건물 · 7쪽</small></h2>
-  <div class="rv-thumbs"><a href="img/sample1.jpg" target="_blank" rel="noopener"><img src="img/sample1.jpg" alt="샘플 결과서 1쪽" loading="lazy"></a><a href="img/sample2.jpg" target="_blank" rel="noopener"><img src="img/sample2.jpg" alt="샘플 결과서 2쪽" loading="lazy"></a><a href="img/sample3.jpg" target="_blank" rel="noopener"><img src="img/sample3.jpg" alt="샘플 결과서 3쪽" loading="lazy"></a><a href="img/sample4.jpg" target="_blank" rel="noopener"><img src="img/sample4.jpg" alt="샘플 결과서 4쪽" loading="lazy"></a><a href="img/sample5.jpg" target="_blank" rel="noopener"><img src="img/sample5.jpg" alt="샘플 결과서 5쪽" loading="lazy"></a><a href="img/sample6.jpg" target="_blank" rel="noopener"><img src="img/sample6.jpg" alt="샘플 결과서 6쪽" loading="lazy"></a><a href="img/sample7.jpg" target="_blank" rel="noopener"><img src="img/sample7.jpg" alt="샘플 결과서 7쪽" loading="lazy"></a></div>
-  <p class="rv-small"><a href="img/sample.pdf" target="_blank" rel="noopener">샘플 PDF로 보기 →</a></p>
+  <h2>샘플 결과표 <small style="font-weight:500;color:var(--sub);font-size:14px">실제 건물 · 주소와 지번은 바꿨습니다 · 5쪽</small></h2>
+  <p class="sub" style="margin:2px 0 8px">건강검진 결과지처럼 첫 장에 종합 소견과 항목별 결과를, 다음 장부터 설명과 첨부 자료를 담습니다.</p>
+  <div class="rv-thumbs"><a href="img/sample1.jpg?v=2" target="_blank" rel="noopener"><img src="img/sample1.jpg?v=2" alt="샘플 결과표 1쪽" loading="lazy"></a><a href="img/sample2.jpg?v=2" target="_blank" rel="noopener"><img src="img/sample2.jpg?v=2" alt="샘플 결과표 2쪽" loading="lazy"></a><a href="img/sample3.jpg?v=2" target="_blank" rel="noopener"><img src="img/sample3.jpg?v=2" alt="샘플 결과표 3쪽" loading="lazy"></a><a href="img/sample4.jpg?v=2" target="_blank" rel="noopener"><img src="img/sample4.jpg?v=2" alt="샘플 결과표 4쪽" loading="lazy"></a><a href="img/sample5.jpg?v=2" target="_blank" rel="noopener"><img src="img/sample5.jpg?v=2" alt="샘플 결과표 5쪽" loading="lazy"></a></div>
+  <p class="rv-small"><a href="img/sample.pdf?v=2" target="_blank" rel="noopener">샘플 PDF로 보기 →</a></p>
 </section>
 
 <section class="card">
@@ -220,6 +230,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     <li>전국 어디든 진행 · 방문 없이 진행됩니다. <a href="guide.html">전체 진행·비용 안내 보기 →</a></li>
   </ul>
 </section>
+<a class="nextlink" href="guide.html">진행·비용 안내 보기 →<small>사전 검토 다음 단계(2차 검토·3차 신고 대행)의 비용과 계산기</small></a>
 <footer class="fine">
   <ul>
         <li>이 페이지는 일반 안내이며, 개별 건물의 판단은 검토 결과에 따릅니다. 계약과 환불의 세부 기준은 <a href="terms.html">이용약관</a>을 따릅니다.</li>

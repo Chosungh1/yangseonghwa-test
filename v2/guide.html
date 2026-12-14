@@ -200,18 +200,18 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     <details class="tq4"><summary>어느 유형인지 잘 모르겠다면 <small>질문 4개로 확인</small></summary>
       <div class="q"><b>① 건물 종류</b> <small>건축물대장 맨 위 '주용도'</small>
         <div class="ch" data-q="type"><label><input type="radio" name="q1" value="d"><span>단독주택</span></label><label><input type="radio" name="q1" value="g"><span>다가구주택</span></label><label><input type="radio" name="q1" value="s"><span>다세대주택</span></label><label><input type="radio" name="q1" value="e"><span>그 밖(상가주택 등)</span></label></div>
-        <div class="ch sub1" data-q="unit" hidden><span>다세대라면 →</span><label><input type="radio" name="q1b" value="one"><span>우리 세대만 바꿈</span></label><label><input type="radio" name="q1b" value="many"><span>여러 세대가 함께 바꿈</span></label></div>
+        <div class="ch sub1" data-q="unit" hidden><span>다세대라면 → 건물(동) 전체의 주인이 한 명인가요?</span><label><input type="radio" name="q1b" value="solo"><span>예, 전 세대가 한 사람 소유</span></label><label><input type="radio" name="q1b" value="multi"><span>아니오, 세대마다 주인이 다름</span></label></div>
       </div>
       <div class="q"><b>② 무엇을 늘리거나 바꾸셨나요?</b> <small>해당하는 것 모두</small>
         <div class="ck">
-          <label><input type="checkbox" data-g="s" data-n="옥상 창고·계단실"><span>옥상에 창고·계단실을 올림</span></label>
+          <label><input type="checkbox" data-g="s" data-n="옥상 창고·계단실" data-p="roof"><span>옥상에 창고·계단실을 올림</span></label>
           <label><input type="checkbox" data-g="s" data-n="베란다 막음"><span>아래층 지붕 위(베란다)를 새시로 막음</span></label>
           <label><input type="checkbox" data-g="s" data-n="발코니 막음" data-x="balc"><span>건물 밖으로 튀어나온 발코니를 막음</span></label>
-          <label><input type="checkbox" data-g="s" data-n="처마·캐노피"><span>처마·캐노피·차양을 냄</span></label>
-          <label><input type="checkbox" data-g="s" data-n="마당 창고"><span>마당에 작은 창고를 지음</span></label>
-          <label><input type="checkbox" data-g="s" data-n="1층 확장"><span>1층을 앞이나 옆으로 늘림</span></label>
-          <label><input type="checkbox" data-g="n" data-n="사람이 지내는 옥탑방"><span>옥상에 <b>사람이 지내는 방</b>을 올림</span></label>
-          <label><input type="checkbox" data-g="n" data-n="일조 때문에 비워 둔 테라스·옥상" data-x="sun"><span>일조 때문에 물러난 층의 테라스·옥상을 막음</span></label>
+          <label><input type="checkbox" data-g="s" data-n="처마·캐노피" data-p="pub"><span>처마·캐노피·차양을 냄</span></label>
+          <label><input type="checkbox" data-g="s" data-n="마당 창고" data-p="pub"><span>마당에 작은 창고를 지음</span></label>
+          <label><input type="checkbox" data-g="s" data-n="1층 확장" data-p="pub"><span>1층을 앞이나 옆으로 늘림</span></label>
+          <label><input type="checkbox" data-g="n" data-n="사람이 지내는 옥탑방" data-p="roof"><span>옥상에 <b>사람이 지내는 방</b>을 올림</span></label>
+          <label><input type="checkbox" data-g="n" data-n="일조 때문에 비워 둔 테라스·옥상" data-x="sun" data-p="pub"><span>일조 때문에 물러난 층의 테라스·옥상을 막음</span></label>
           <label><input type="checkbox" data-g="n" data-n="주택 일부를 가게로 씀"><span>주택 일부를 <b>가게·사무실로</b> 씀</span></label>
           <label><input type="checkbox" data-g="c" data-n="가게·사무실을 주택으로 씀"><span>가게·사무실로 허가받은 곳을 <b>주택으로</b> 씀</span></label>
           <label><input type="checkbox" data-g="c" data-n="방을 나눠 세대 수 늘림"><span>방을 나눠 <b>세대(가구) 수를 늘림</b></span></label>
@@ -321,26 +321,26 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     <div class="plan">
       <div class="pt">간편</div>
       <div class="pp">300만 원</div>
-      <p>단순한 증축 하나, 9평(30㎡) 이하</p>
-      <div class="pf">옥상 창고·계단실, 베란다·발코니 새시, 처마·캐노피, 마당 창고, 1층 소규모 확장 · 단독·다가구, 다세대는 우리 세대만 · 땅 경계·소유 문제 없음</div>
+      <p>단순한 증축 두 가지까지, 합계 9평(30㎡) 이하</p>
+      <div class="pf">옥상 창고·계단실, 베란다·발코니 새시, 처마·캐노피, 마당 창고, 1층 소규모 확장 · 단독·다가구, 다세대는 우리 세대 베란다·발코니만 · 땅 경계·소유 문제 없음</div>
     </div>
     <div class="plan">
       <div class="pt">표준</div>
       <div class="pp">400만 원</div>
       <p>간편형 조건을 넘는 증축·용도 변경</p>
-      <div class="pf">사람이 지내는 옥탑방, 일조 때문에 비워 둔 테라스, 주택 일부를 가게로 씀, 9평 초과, 경계 확인 필요, 소유자 여럿, 여러 세대 함께</div>
+      <div class="pf">사람이 지내는 옥탑방, 일조 때문에 비워 둔 테라스, 주택 일부를 가게로 씀, 9평 초과, 경계 확인 필요, 소유자 여럿, 단순 증축 3가지 이상, 다세대 옥상(건물 전체 주인 한 명)</div>
     </div>
     <div class="plan">
       <div class="pt">복합</div>
       <div class="pp">500만 원</div>
       <p>아래 중 하나에 해당하는 경우</p>
-      <div class="pf">① 가게·사무실을 주택으로 씀<br>② 가구·세대 수가 대장보다 늘어남<br>③ 대장이 없는 무허가 건물</div>
+      <div class="pf">① 가게·사무실을 주택으로 씀<br>② 가구·세대 수가 대장보다 늘어남<br>③ 대장이 없는 무허가 건물<br>④ 다세대 옥상을 막음(세대마다 주인이 다름)</div>
     </div>
   </div>
   <p class="sub" style="margin-top:8px">계산기 위의 <b>내 건물 유형 확인하기</b>로 예상 유형을 볼 수 있습니다.</p>
   <div class="disc">
     <div><b>얼리버드</b><span>2027년 2월 28일까지 계약 · 표준·복합만 (간편형은 이미 낮춘 금액이라 제외)</span><em>−50만 원</em></div>
-    <div><b>같은 동 묶음</b><span>한 동에서 2세대 이상 함께, 세대당</span><em>−50만 원</em></div>
+    <div><b>같은 동 묶음</b><span>한 동에서 2세대 이상 함께, 세대당 · 표준·복합만</span><em>−50만 원</em></div>
   </div>
   <div class="zone">
     <b>추가 금액이 붙는 경우</b>
@@ -452,16 +452,17 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   var st={base:400,early:50,bundle:0,pre:50};
   function w(n){return (Math.round(n*10)/10).toLocaleString("ko-KR")+"만 원"}
   function row(c,a,sub,n,neg){return '<div class="r '+c+'"><span>'+a+(sub?'<small>'+sub+'</small>':'')+'</span><b>'+(neg?'− ':'')+w(n)+'<small>부가세 포함 '+w(n*1.1)+'</small></b></div>'}
-  var TD={300:['간편형에 해당하는 경우',['옥상 창고·계단실을 올림','베란다·발코니를 새시로 막음','처마·캐노피·차양을 냄','마당에 작은 창고를 지음','1층을 앞이나 옆으로 조금 늘림'],'늘린 면적 9평(30㎡) 이하 · 단독·다가구(다세대는 우리 세대만) · 땅 경계·소유 문제 없음'],
-    400:['표준형에 해당하는 경우',['옥상에 사람이 지내는 방을 올림','일조 때문에 비워 둔 테라스·옥상을 막음','주택 일부를 가게·사무실로 씀','늘린 면적이 9평(30㎡)을 넘음','땅 경계 확인이 필요하거나 소유자가 여럿'],''],
-    500:['복합형에 해당하는 경우',['가게·사무실로 허가받은 곳을 주택으로 씀','방을 나눠 세대(가구) 수를 늘림','건축물대장이 아예 없음'],'']};
+  var TD={300:['간편형에 해당하는 경우',['옥상 창고·계단실을 올림','베란다·발코니를 새시로 막음','처마·캐노피·차양을 냄','마당에 작은 창고를 지음','1층을 앞이나 옆으로 조금 늘림'],'위 항목 두 가지까지 · 늘린 면적 합계 9평(30㎡) 이하 · 단독·다가구(다세대는 우리 세대 베란다·발코니만) · 땅 경계·소유 문제 없음'],
+    400:['표준형에 해당하는 경우',['옥상에 사람이 지내는 방을 올림','일조 때문에 비워 둔 테라스·옥상을 막음','주택 일부를 가게·사무실로 씀','늘린 면적이 9평(30㎡)을 넘음','땅 경계 확인이 필요하거나 소유자가 여럿','단순 증축이 3가지 이상','다세대 옥상(건물 전체 주인이 한 명인 경우)'],''],
+    500:['복합형에 해당하는 경우',['가게·사무실로 허가받은 곳을 주택으로 씀','방을 나눠 세대(가구) 수를 늘림','건축물대장이 아예 없음','다세대 옥상을 막음(세대마다 주인이 다른 경우)'],'']};
   function desc(){var d=TD[st.base];document.getElementById('tdesc').innerHTML='<b class="h">'+d[0]+'</b><ul>'+d[1].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(d[2]?'<div class="x">조건: '+d[2]+'</div>':'');}
   function draw(){
     desc();
-    var eb=document.querySelectorAll('.calc .opts[data-k="early"] button');eb.forEach(function(x){x.disabled=(st.base===300)});
+    var eb=document.querySelectorAll('.calc .opts[data-k="early"] button');eb.forEach(function(x){x.disabled=(st.base===300)});document.querySelectorAll('.calc .opts[data-k="bundle"] button').forEach(function(x){x.disabled=(st.base===300)});
+    var bundle=st.base===300?0:st.bundle;
     var early=st.base===300?0:st.early;
-    var fee=st.base-early-st.bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';
-    h+=row('', '3차 대행비', [early?'얼리버드 50만 원':'',st.base===300?'간편형은 얼리버드 제외':'',st.bundle?'묶음 할인 50만 원':''].filter(Boolean).join(' · ')+((early||st.bundle)?' 반영':''), fee);
+    var fee=st.base-early-bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';
+    h+=row('', '3차 대행비', [early?'얼리버드 50만 원':'',st.base===300?'간편형은 할인 제외':'',bundle?'묶음 할인 50만 원':''].filter(Boolean).join(' · ')+((early||bundle)?' 반영':''), fee);
     if(st.pre)h+=row('minus','기납부 검토비','착수금에서 공제',st.pre,true);
     h+=row('', '① 계약 시 (착수금)', '대행비의 40%'+(st.pre?' − 기납부 검토비':''), first);
     h+=row('', '② 구청 접수 전', '대행비의 40%', p2);
@@ -482,21 +483,28 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     box.querySelector('.sub1').hidden=(t!=='s');
     var ck=[].slice.call(box.querySelectorAll('.ck input:checked')),out=document.getElementById('tres');
     if(!t||(t==='s'&&!u)||!ck.length||!ar||!bd||!ow){out.innerHTML='질문에 모두 답하시면 유형이 나오고, 아래 계산에 바로 반영됩니다.';return;}
-    var cx=ck.filter(function(c){return c.dataset.g==='c'}),why=[],lv,v,notes=[];
-    if(cx.length){lv='복합';v=500;cx.forEach(function(c){why.push(c.dataset.n)});}
+    var why=[],notes=[],lv,v,ms=(t==='s');
+    var roof=ck.filter(function(c){return c.dataset.p==='roof'}),pub=ck.filter(function(c){return c.dataset.p==='pub'});
+    var cx=ck.filter(function(c){return c.dataset.g==='c'}).map(function(c){return c.dataset.n});
+    if(ms&&u==='multi'&&roof.length)cx.push('다세대 옥상을 막음 — 옥상은 모든 세대의 공용부분이라 공용부분 변경 결의(구분소유자·의결권 각 3분의 2 이상)와 세대별 면적 정리가 필요');
+    if(cx.length){lv='복합';v=500;why=cx;}
     else{
       if(t==='e')why.push('상가주택 등 단독·다가구·다세대가 아닌 건물');
-      if(t==='s'&&u==='many')why.push('여러 세대가 함께 바꾼 경우');
-      ck.filter(function(c){return c.dataset.g==='n'}).forEach(function(c){why.push(c.dataset.n)});
+      if(ms&&u==='solo'&&roof.length)why.push('다세대 옥상(동 전체 한 사람 소유) — 결의 대신 전 세대 소유 증빙, 어느 세대에 넣을지 정리 필요');
+      if(ms&&u==='multi'&&pub.length)pub.forEach(function(c){why.push(c.dataset.n+' — 외벽·대지는 공용부분이라 다른 세대 동의가 필요할 수 있음')});
+      ck.filter(function(c){return c.dataset.g==='n'&&!(ms&&c.dataset.p==='roof')}).forEach(function(c){if(why.indexOf(c.dataset.n)<0)why.push(c.dataset.n)});
+      var sc=ck.filter(function(c){return c.dataset.g==='s'}).length;
+      if(sc>=3)why.push('단순 증축이 3가지 이상');
       if(ar==='b')why.push('늘린 면적이 9평(30㎡)보다 넓음');
       if(ar==='u')why.push('늘린 면적을 아직 모름 — 9평 이하로 확인되면 간편형이 될 수 있습니다');
       if(bd!=='n')why.push(bd==='y'?'도로·옆집 땅에 걸쳐 있을 수 있음':'땅 경계를 아직 모름');
-      if(ow==='y')why.push('건물 주인이 여러 명');
-      if(why.length){lv='표준';v=400;}else{lv='간편';v=300;why.push('단순한 증축, 9평 이하, 땅·소유 문제 없음');}
+      if(ow==='y'&&!ms)why.push('건물 주인이 여러 명');
+      if(ow==='y'&&ms)why.push('우리 세대 주인이 여러 명');
+      if(why.length){lv='표준';v=400;}else{lv='간편';v=300;why.push('단순한 증축 두 가지까지, 9평 이하, 땅·소유 문제 없음');}
     }
     if(ck.some(function(c){return c.dataset.x==='balc'}))notes.push('튀어나온 발코니를 기준에 맞게 확장한 경우는 위반이 아닐 수 있습니다. 사전 검토로 먼저 확인해 보세요.');
-    if(ck.some(function(c){return c.dataset.x==='sun'}))notes.push('일조 기준 때문에 비워 둔 공간이라, 특별법 심의에서 일조 영향을 판단받습니다. 공용부분이면 다른 세대 동의가 필요할 수 있습니다.');
-    if(t==='s')notes.push('다세대는 세대 전용면적 85㎡ 이하(늘린 면적 포함)가 특별법 대상입니다.');
+    if(ck.some(function(c){return c.dataset.x==='sun'}))notes.push('일조 기준 때문에 비워 둔 공간이라, 특별법 심의에서 일조 영향을 판단받습니다.');
+    if(ms)notes.push('다세대는 세대 전용면적 85㎡ 이하가 대상이며, 사용승인을 받지 못한 증축 부분도 그 세대 면적에 포함해 따집니다.');
     out.innerHTML='<div class="lv">예상 유형: '+lv+' '+v+'만 원</div><ul>'+why.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+notes.map(function(x){return '<div class="nt">※ '+x+'</div>'}).join('');
     setBase(v);
   }

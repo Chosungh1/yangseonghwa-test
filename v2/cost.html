@@ -109,7 +109,7 @@ h1 em{font-style:normal;color:var(--accent)}
       '<div><span>② 현장 검토<br><small style="color:var(--sub);font-size:14px">50만 원에서 ①은 빠짐</small></span><b>40만 원</b></div>'+
       '<div><span>③ 설계·신고<br><small style="color:var(--sub);font-size:14px">'+lv+'만 원에서 ①②는 빠짐</small></span><b>'+(lv-50)+'만 원</b></div>'+
       '<div class="tot"><span>모두 합쳐</span><b>약 '+lv+'만 원</b></div>';
-    document.getElementById('rn').innerHTML=(lv===300?'간편형은 이미 낮춘 금액이라 할인이 없습니다.':'2027년 2월 28일까지 계약하시면 50만 원 할인됩니다.')+'<br>앞 단계에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. (②③은 부가세 별도)';
+    document.getElementById('rn').innerHTML=(lv===300?'간편형은 이미 낮춘 금액이라 할인이 없습니다.':'얼리버드: 2027년 2월 28일까지 계약 시 50만 원 할인 (같은 동 묶음 할인과 중복되지 않습니다)')+'<br>앞 단계에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. (②③은 부가세 별도)';
     show('res',true);
     document.getElementById('res').scrollIntoView({behavior:'smooth',block:'start'});
   }

@@ -163,7 +163,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <li class="f0"><span class="fn">2</span><div><b>1차 안내</b><small>보내 주신 내용으로 대상 가능성과 절차를 안내</small></div><em>무료</em></li>
   <li class="sep">여기까지 무료 · 아래부터 유료</li>
   <li><span class="fn">3</span><div><b>사전 검토</b><small>건축물대장·토지 서류를 열람해 서면으로 정리</small></div><em>1건 10만 원</em></li>
-  <li><span class="fn">4</span><div><b>2차 검토</b><small>화상 또는 현장에서 건물 확인, 견적</small></div><em>화상 15만 · 현장 55만 원</em></li>
+  <li><span class="fn">4</span><div><b>2차 검토</b><small>화상 또는 현장에서 건물 확인, 견적</small></div><em>화상 15만 · 현장 50만 원</em></li>
   <li><span class="fn">5</span><div><b>3차 신고 대행</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>400만 원~</em></li>
 </ol>
 <p class="sub" style="margin:-10px 2px 0">앞 단계에서 내신 검토비는 다음 단계 금액에서 전액 공제됩니다. 사전 검토는 부가세 포함, 그 밖의 금액은 부가세 별도입니다.</p>
@@ -174,7 +174,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
     <div class="cq"><span>유형</span><div class="opts" data-k="base"><button type="button" data-v="400" aria-pressed="true">일반 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
     <div class="cq"><span>얼리버드 (2027년 2월 28일까지 계약)</span><div class="opts" data-k="early"><button type="button" data-v="50" aria-pressed="true">적용 (50만 원 할인)</button><button type="button" data-v="0" aria-pressed="false">미적용</button></div></div>
     <div class="cq"><span>같은 동에서 2세대 이상 함께</span><div class="opts" data-k="bundle"><button type="button" data-v="0" aria-pressed="true">아니요</button><button type="button" data-v="50" aria-pressed="false">예 (50만 원 할인)</button></div></div>
-    <div class="cq"><span>먼저 받은 검토 (사전 검토비는 2차 검토비에 포함되어 한 번만 공제됩니다)</span><div class="opts" data-k="pre"><button type="button" data-v="55" aria-pressed="true">2차 현장 55만 원</button><button type="button" data-v="15" aria-pressed="false">2차 화상 15만 원</button><button type="button" data-v="9.0909" aria-pressed="false">사전 검토만 10만 원</button><button type="button" data-v="0" aria-pressed="false">받지 않음</button></div></div>
+    <div class="cq"><span>먼저 받은 검토 (사전 검토비는 2차 검토비에 포함되어 한 번만 공제됩니다)</span><div class="opts" data-k="pre"><button type="button" data-v="50" aria-pressed="true">2차 현장 50만 원</button><button type="button" data-v="15" aria-pressed="false">2차 화상 15만 원</button><button type="button" data-v="9.0909" aria-pressed="false">사전 검토만 10만 원</button><button type="button" data-v="0" aria-pressed="false">받지 않음</button></div></div>
     <div class="out" id="calcout" aria-live="polite"></div>
   </div>
 </section>
@@ -221,19 +221,19 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <div class="plans">
     <div class="plan">
       <div class="pt">화상 검토</div>
-      <div class="pp">15만 원</div>
+      <div class="pp">15만 원<small>+ 부가세 (합계 16.5만 원)</small></div>
       <p>영상 통화로 건축사가 건물을 확인합니다.</p>
       <div class="pf">옥탑·베란다처럼 건물 안쪽을 늘린 경우, 먼 지역</div>
     </div>
     <div class="plan best">
       <div class="pt">현장 검토 <small>정기 방문</small></div>
-      <div class="pp">55만 원</div>
+      <div class="pp">50만 원<small>+ 부가세 (합계 55만 원)</small></div>
       <p>사무소가 정한 지역별 방문일에 갑니다. 전국 같은 금액입니다.</p>
       <div class="pf">대지 경계·도로가 걸린 경우, 무허가 건물</div>
     </div>
     <div class="plan">
       <div class="pt">현장 검토 <small>날짜 지정</small></div>
-      <div class="pp">55만 원<small>부터</small></div>
+      <div class="pp">50만 원<small>부터 + 부가세</small></div>
       <p>원하는 날짜에 따로 방문합니다. 서울·경기는 추가 금액이 없습니다.</p>
       <div class="pf">일정이 급한 경우</div>
     </div>
@@ -386,7 +386,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 </main>
 <script>
 (function(){
-  var st={base:400,early:50,bundle:0,pre:55};
+  var st={base:400,early:50,bundle:0,pre:50};
   function w(n){return (Math.round(n*10)/10).toLocaleString("ko-KR")+"만 원"}
   function row(c,a,sub,n,neg){return '<div class="r '+c+'"><span>'+a+(sub?'<small>'+sub+'</small>':'')+'</span><b>'+(neg?'− ':'')+w(n)+'<small>부가세 포함 '+w(n*1.1)+'</small></b></div>'}
   function draw(){

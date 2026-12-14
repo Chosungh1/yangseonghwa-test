@@ -86,6 +86,9 @@ td br{display:none}
 .calc{margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
 .cq{margin-bottom:12px}.cq>span{display:block;font-size:14px;font-weight:700;color:var(--sub);margin-bottom:6px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
+
+.tdesc{margin:-2px 0 8px;padding:11px 14px;border-radius:10px;background:var(--paper);border-left:4px solid var(--accent);font-size:14px;line-height:1.6}
+.tdesc b.h{display:block;font-size:15px;margin-bottom:2px}.tdesc ul{margin:4px 0 0;padding-left:18px}.tdesc li{margin:1px 0}.tdesc .x{margin-top:5px;font-size:12.8px;color:var(--sub)}
 .tq4{margin:10px 0 4px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
 .tq4 summary{cursor:pointer;font-size:15px;font-weight:800;color:var(--navy);padding:4px 0}.tq4 summary small{font-weight:500;color:var(--sub);font-size:12.5px;margin-left:4px}
 .tq4 .q{padding:10px 0;border-top:1px solid var(--line)}.tq4 .q>b{font-size:14.5px}.tq4 .q>small{color:var(--sub);font-size:12.5px}
@@ -193,7 +196,8 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <p class="sub" style="margin-top:2px">해당하는 것을 고르면 단계별 금액이 바로 계산됩니다.</p>
   <div class="calc">
     <div class="cq"><span>유형 <small style="font-weight:500;color:var(--sub)">(모르시면 아래 '내 건물 유형 확인하기')</small></span><div class="opts" data-k="base"><button type="button" data-v="300" aria-pressed="false">간편 300만 원</button><button type="button" data-v="400" aria-pressed="true">표준 400만 원</button><button type="button" data-v="500" aria-pressed="false">복합 500만 원</button></div></div>
-    <details class="tq4" open><summary>내 건물 유형 확인하기 <small>질문 4개</small></summary>
+    <div class="tdesc" id="tdesc" aria-live="polite"></div>
+    <details class="tq4"><summary>내 건물 유형 확인하기 <small>질문 4개</small></summary>
       <div class="q"><b>① 건물 종류</b> <small>건축물대장 맨 위 '주용도'</small>
         <div class="ch" data-q="type"><label><input type="radio" name="q1" value="d"><span>단독주택</span></label><label><input type="radio" name="q1" value="g"><span>다가구주택</span></label><label><input type="radio" name="q1" value="s"><span>다세대주택</span></label><label><input type="radio" name="q1" value="e"><span>그 밖(상가주택 등)</span></label></div>
         <div class="ch sub1" data-q="unit" hidden><span>다세대라면 →</span><label><input type="radio" name="q1b" value="one"><span>우리 세대만 바꿈</span></label><label><input type="radio" name="q1b" value="many"><span>여러 세대가 함께 바꿈</span></label></div>
@@ -448,7 +452,12 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   var st={base:400,early:50,bundle:0,pre:50};
   function w(n){return (Math.round(n*10)/10).toLocaleString("ko-KR")+"만 원"}
   function row(c,a,sub,n,neg){return '<div class="r '+c+'"><span>'+a+(sub?'<small>'+sub+'</small>':'')+'</span><b>'+(neg?'− ':'')+w(n)+'<small>부가세 포함 '+w(n*1.1)+'</small></b></div>'}
+  var TD={300:['간편형 300만 원','단순한 증축 하나만 정리하는 경우',['옥상 창고·계단실, 베란다·발코니 새시, 처마·캐노피, 마당 창고, 1층 소규모 확장 중 하나','늘린 면적 합계 약 9평(30㎡) 이하','단독·다가구주택, 다세대는 우리 세대만 바꾼 경우','땅 경계 문제 없음, 소유자 1명(또는 공유자 모두 동의)'],'얼리버드 할인은 적용되지 않습니다.'],
+    400:['표준형 400만 원','간편형 조건을 넘는 증축·용도 변경',['사람이 지내는 옥탑방, 일조 때문에 비워 둔 테라스·옥상을 막은 경우','주택 일부를 가게·사무실로 쓰는 경우','늘린 면적이 9평(30㎡)을 넘거나 아직 모르는 경우','땅 경계 확인이 필요하거나 소유자가 여럿인 경우, 다세대 여러 세대가 함께 바꾼 경우'],''],
+    500:['복합형 500만 원','아래 중 하나라도 해당하는 경우',['가게·사무실로 허가받은 곳을 주택으로 쓰는 경우','방을 나눠 세대(가구) 수가 대장보다 늘어난 경우','건축물대장이 아예 없는 무허가 건물'],'']};
+  function desc(){var d=TD[st.base];document.getElementById('tdesc').innerHTML='<b class="h">'+d[0]+' · '+d[1]+'</b><ul>'+d[2].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(d[3]?'<div class="x">'+d[3]+'</div>':'')+'<div class="x">잘 모르시면 아래 <b>내 건물 유형 확인하기</b>로 확인해 보세요. 최종 유형은 2차 검토에서 확정합니다.</div>';}
   function draw(){
+    desc();
     var eb=document.querySelectorAll('.calc .opts[data-k="early"] button');eb.forEach(function(x){x.disabled=(st.base===300)});
     var early=st.base===300?0:st.early;
     var fee=st.base-early-st.bundle,p1=fee*0.4,p2=fee*0.4,p3=fee*0.2,first=p1-st.pre,h='';

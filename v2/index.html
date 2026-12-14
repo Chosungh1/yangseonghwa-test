@@ -54,7 +54,7 @@ button{font:inherit}
 <script src="v2.js" defer></script>
 </head>
 <body>
-<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./" aria-current="page">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./" aria-current="page">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
 
 <main>
 
@@ -142,7 +142,12 @@ button{font:inherit}
   <h2 id="rtitle">질문에 답하면 결과가 여기에 나옵니다.</h2>
   <ul id="rlist"><li>1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다.</li></ul>
   <p class="note" id="rnote"></p>
+  <div class="ract" id="ract" hidden>
+    <a class="ra1" href="review.html">사전 검토 신청하기<small>서류로 먼저 확인 · 10만 원</small></a>
+    <a class="ra2" href="cost.html">예상 비용 보기<small>버튼 세 번이면 내 경우 금액</small></a>
+  </div>
 </section>
+<style>.ract[hidden]{display:none}.ract{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.ract a{display:block;padding:13px 14px;border-radius:12px;text-decoration:none;font-weight:800;font-size:16px;line-height:1.35}.ract small{display:block;font-weight:500;font-size:13px;margin-top:2px;opacity:.85}.ra1{background:var(--navy,#1d1d1f);color:#fff}.ra2{background:#fff;color:var(--ink,#111);border:1px solid var(--line,#dde)}@media(max-width:420px){.ract{grid-template-columns:1fr}}</style>
 
 <style>
 .ask{background:var(--navy);color:var(--card);border-radius:16px;padding:22px 20px}
@@ -179,7 +184,7 @@ button{font:inherit}
     <li><span class="fn">4</span><div><b>2차 검토</b><small>현장에서 건물 확인, 견적</small></div><em>유료</em></li>
     <li><span class="fn">5</span><div><b>설계·신고</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>유료</em></li>
   </ol>
-  <p style="margin:10px 2px 0;font-size:14px;color:var(--sub)">앞 단계에서 내신 검토비는 다음 단계 금액에서 공제됩니다. 비용은 1차 안내 때 건물에 맞춰 알려 드립니다.</p>
+  <p style="margin:10px 2px 0;font-size:14px;color:var(--sub)">앞 단계에서 내신 검토비는 다음 단계 금액에서 공제됩니다. 단계별 비용은 <a href="cost.html">비용 안내</a>에서 미리 보실 수 있습니다.</p>
 </section>
 
 
@@ -324,7 +329,7 @@ button{font:inherit}
     else if(left){tag="남은 질문 "+left+"개";title="질문에 답하면 결과가 여기에 나옵니다.";items=j.ok.concat(j.chk,j.info);if(!items.length)items=["1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다."]}
     else if(j.chk.length){cls="warn";tag="추가 확인 필요";title="대상일 수 있습니다. 몇 가지를 더 확인해야 합니다.";items=j.chk.concat(j.info);note="아래 연락처로 고른 내용을 알려 주시면 건축사가 확인해 드립니다."}
     else{cls="ok";tag="대상 가능성 높음";title="양성화 대상일 가능성이 높습니다.";items=j.ok.concat(j.info);note="구조 안전, 제외 구역 등은 현장과 서류로 최종 확인합니다. 신고는 2026년 12월 17일부터 받습니다."}
-    r.className="result"+(cls?" "+cls:"");$("rtag").textContent=tag;$("rtitle").textContent=title;$("rnote").textContent=note;
+    r.className="result"+(cls?" "+cls:"");$("ract").hidden=!(cls==="ok"||cls==="warn");$("rtag").textContent=tag;$("rtitle").textContent=title;$("rnote").textContent=note;
     var ul=$("rlist");ul.innerHTML="";items.forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li)});
   }
   function summary(){

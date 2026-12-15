@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양성화 예상 과태료 계산기 - 건축사 조성현의 공간노트</title>
+
+<style>
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#fff;--line:#d5dbe6;--accent:#1f5fd1;--navy:#16305c;--ok:#1c7a4a;--okbg:#e4f4ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:18px;line-height:1.6;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:22px 18px 60px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(243,245,249,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav>div{max-width:640px;margin:0 auto;padding:0 18px;height:50px;display:flex;align-items:center;justify-content:space-between}
+.nav b{font-size:15px;white-space:nowrap}.nav nav{display:flex;gap:12px;white-space:nowrap}.nav a{font-size:13px;color:var(--sub);text-decoration:none}.nav a[aria-current="page"]{color:var(--ink);font-weight:700}@media(max-width:380px){.nav b{font-size:14px}.nav nav{gap:9px}.nav a{font-size:12px}}
+h1{font-size:30px;line-height:1.3;margin:6px 0 6px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{color:var(--sub);margin:0 0 18px;font-size:17px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;margin-top:14px}
+.step[hidden]{display:none}
+.sn{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;margin-bottom:12px}
+.sn i{font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+.big{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 16px;margin-top:10px;cursor:pointer;font:inherit;color:var(--ink)}
+.big b{display:block;font-size:20px;line-height:1.35}
+.big span{display:block;font-size:15.5px;color:var(--sub);margin-top:3px;line-height:1.5}
+.big[aria-pressed="true"]{border-color:var(--accent);background:#eef4ff;box-shadow:0 0 0 2px var(--accent) inset}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row2 .big{margin-top:0;text-align:center}
+.res{margin-top:16px;border-radius:20px;background:var(--navy);color:#fff;padding:22px 18px}
+.res[hidden]{display:none}
+.res .t{font-size:16px;opacity:.85}
+.res .p{font-size:44px;font-weight:900;line-height:1.15;margin:4px 0 2px;letter-spacing:-1px}
+.res .p small{font-size:18px;font-weight:700;margin-left:4px}
+.res .v{font-size:15.5px;opacity:.85}
+.path{background:#fff;color:var(--ink);border-radius:14px;margin-top:16px;padding:6px 14px}
+.path div{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:17px}
+.path div:last-child{border:0}.path b{white-space:nowrap}
+.path .tot{font-weight:800;font-size:18px}
+.res .note{font-size:15px;line-height:1.6;margin-top:12px;opacity:.92}
+.cta{display:block;text-align:center;margin-top:16px;padding:18px;border-radius:14px;background:#fee500;color:#191600;font-weight:900;font-size:20px;text-decoration:none}
+.cta small{display:block;font-size:14px;font-weight:600;margin-top:2px}
+.cta2{display:block;text-align:center;margin-top:10px;padding:15px;border-radius:14px;background:#fff;color:var(--navy);font-weight:800;font-size:18px;text-decoration:none;border:2px solid #fff}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:#cfe0ff;font:inherit;font-size:16px;text-decoration:underline;cursor:pointer}
+.more{display:block;text-align:center;margin-top:22px;color:var(--sub);font-size:16px}
+.small{font-size:14.5px;color:var(--sub);margin-top:14px;line-height:1.6}
+
+.fld{margin-top:12px}.fld label{display:block;font-size:16px;font-weight:700;margin-bottom:6px}
+.fld input,.fld select{width:100%;font:inherit;font-size:18px;padding:12px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.fld .h{font-size:14px;color:var(--sub);margin-top:5px;line-height:1.55}
+.vrow{display:grid;grid-template-columns:1.6fr 1fr auto;gap:8px;align-items:end;margin-top:10px}
+.vrow select,.vrow input{width:100%;font:inherit;font-size:16px;padding:11px 10px;border:2px solid var(--line);border-radius:12px;background:#fff}
+.vrow button{border:0;background:none;color:var(--sub);font-size:22px;cursor:pointer;padding:8px}
+.add{margin-top:10px;width:100%;padding:12px;border:2px dashed var(--line);border-radius:12px;background:#fff;font:inherit;font-size:16px;color:var(--accent);cursor:pointer}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:16px}.chk input{width:22px;height:22px;margin-top:3px}
+</style>
+</head>
+<body>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+<main>
+<h1>양성화 <em>예상 과태료</em><br>미리 계산해 보기</h1>
+<p class="lead">특별법으로 신고하면 「건축법」 제80조로 계산한 이행강제금 <b>5회분</b>을 과태료로 냅니다. 이미 낸 이행강제금이 있으면 그만큼 빠지고, 5회 이상 냈다면 과태료가 없습니다.</p>
+
+<section class="step">
+  <div class="sn"><i>1</i>무엇으로 계산할까요?</div>
+  <div class="row2">
+    <button class="big" data-m="bill" aria-pressed="true" type="button"><b>고지서 금액으로</b><span>이행강제금 고지서가 있어요</span></button>
+    <button class="big" data-m="calc" aria-pressed="false" type="button"><b>직접 계산</b><span>시가표준액·면적으로</span></button>
+  </div>
+</section>
+
+<section class="step" id="mBill">
+  <div class="sn"><i>2</i>고지서 금액</div>
+  <div class="fld"><label for="b1">이행강제금 1회 금액</label><input id="b1" inputmode="numeric" placeholder="예: 3,200,000"><div class="h">가장 최근 고지서의 1회 부과 금액(원)</div></div>
+</section>
+
+<section class="step" id="mCalc" hidden>
+  <div class="sn"><i>2</i>건물과 위반 내용</div>
+  <div class="fld"><label for="sp">1㎡당 건물 시가표준액</label><input id="sp" inputmode="numeric" placeholder="예: 600,000"><div class="h">이전 이행강제금 고지서에 적혀 있습니다. 상가·오피스텔 등은 위택스 '시가표준액 조회'에서 볼 수 있지만, <b>주택은 위택스에서 건물분만 따로 나오지 않습니다.</b> 모르시면 상세 사전 검토에서 건축사가 추정해 드립니다.</div></div>
+  <div id="rows"></div>
+  <button class="add" id="addRow" type="button">+ 위반 내용 추가</button>
+  <label class="chk"><input type="checkbox" id="small"><span>연면적 60㎡ 이하 주거용 건물이에요<br><small style="color:var(--sub)">조례에 따라 최대 1/2까지 줄어들 수 있어 절반으로 계산해 봅니다(공동주택은 세대 면적 기준)</small></span></label>
+</section>
+
+<section class="step">
+  <div class="sn"><i>3</i>이미 낸 이행강제금</div>
+  <div class="fld"><label for="paid">지금까지 낸 금액 합계</label><input id="paid" inputmode="numeric" placeholder="없으면 0"><div class="h">부과받은 적이 없으면 비워 두세요.</div></div>
+</section>
+
+<section class="res" id="res" hidden aria-live="polite">
+  <div class="t">예상 과태료 (참고용 추정)</div>
+  <div class="p" id="rp">0원</div>
+  <div class="path" id="rpath"></div>
+  <div class="note">실제 금액은 해당 연도 시가표준액과 시·군·구 조례의 감경·가중 기준에 따라 달라지며, 신고 후 시·군·구가 정합니다. 위반 면적은 현장 실측으로 바뀔 수 있습니다.</div>
+  <a class="cta" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">카카오톡으로 문의하기<small>건축사가 위반 내용과 면적부터 확인해 드립니다</small></a>
+  <a class="cta2" href="review.html">서류로 먼저 확인받기 (간단 결과표 무료 · 상세 5만 원)</a>
+</section>
+
+<p class="small">※ 계산 기준: 「건축법」 제80조, 같은 법 시행령 제115조의3. 1회분 = 1㎡당 시가표준액 × 50% × 위반면적 × 위반 종류별 비율(무허가 100%, 무신고 70%, 건폐율 초과 80%, 용적률 초과 90%). 무단 용도변경은 위반 부분 시가표준액의 10%로 계산했습니다. 영리 목적·상습 위반은 가중될 수 있습니다. 이 계산은 참고용이며 법적 효력이 없습니다.</p>
+<a class="more" href="guide.html">진행·비용 안내 보기 →</a>
+</main>
+<script>
+(function(){
+  var KIND=[["nopermit","무허가 신축·증축 (허가 대상) · 100%",0.5],["noreport","무신고 신축·증축 (신고 대상) · 70%",0.35],["bcr","건폐율 초과 · 80%",0.4],["far","용적률 초과 · 90%",0.45],["use","무단 용도변경 · 10%",0.1]];
+  var mode='bill';
+  function num(v){return Number(String(v||'').replace(/[^0-9.]/g,''))||0}
+  function won(n){n=Math.round(n/1000)*1000;if(n>=1e8){var e=Math.floor(n/1e8),m=Math.round((n%1e8)/1e4);return e+'억'+(m?' '+m.toLocaleString('ko-KR')+'만':'')+' 원'}if(n>=1e4)return Math.round(n/1e4).toLocaleString('ko-KR')+'만 원';return n.toLocaleString('ko-KR')+'원'}
+  function addRow(){var d=document.createElement('div');d.className='vrow';d.innerHTML='<div><label style="font-size:14px;color:var(--sub)">위반 내용</label><select>'+KIND.map(function(k){return '<option value="'+k[0]+'">'+k[1]+'</option>'}).join('')+'</select></div><div><label style="font-size:14px;color:var(--sub)">면적(㎡)</label><input inputmode="decimal" placeholder="예: 15"></div><button type="button" aria-label="삭제">×</button>';d.querySelector('button').onclick=function(){d.remove();calc()};d.querySelectorAll('select,input').forEach(function(x){x.addEventListener('input',calc)});document.getElementById('rows').appendChild(d)}
+  function calc(){
+    var one=0,rows=[];
+    if(mode==='bill'){one=num(document.getElementById('b1').value)}
+    else{var sp=num(document.getElementById('sp').value);document.querySelectorAll('#rows .vrow').forEach(function(r){var k=r.querySelector('select').value,a=num(r.querySelector('input').value);var f=KIND.filter(function(x){return x[0]===k})[0][2];if(sp&&a){var v=sp*a*f;rows.push([k,a,v]);one+=v}});if(document.getElementById('small').checked)one/=2}
+    var paid=num(document.getElementById('paid').value);
+    var res=document.getElementById('res');
+    if(!one){res.hidden=true;return}
+    var five=one*5,fine=Math.max(0,five-paid);
+    document.getElementById('rp').textContent=fine?('약 '+won(fine)):'과태료 없음';
+    document.getElementById('rpath').innerHTML='<div><span>이행강제금 1회분</span><b>'+won(one)+'</b></div><div><span>× 5회분</span><b>'+won(five)+'</b></div><div><span>이미 낸 금액</span><b>− '+won(paid)+'</b></div><div class="tot"><span>예상 과태료</span><b>'+(fine?won(fine):'없음')+'</b></div>';
+    res.hidden=false;
+  }
+  document.querySelectorAll('[data-m]').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.m;document.querySelectorAll('[data-m]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});document.getElementById('mBill').hidden=mode!=='bill';document.getElementById('mCalc').hidden=mode!=='calc';if(mode==='calc'&&!document.querySelector('#rows .vrow'))addRow();calc()})});
+  document.getElementById('addRow').onclick=function(){addRow()};
+  ['b1','sp','paid','small'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);document.getElementById(id).addEventListener('change',calc)});
+})();
+</script>
+</body>
+</html>

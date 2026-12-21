@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script>(function(){var q=location.search,t=/(^|[?&])dark\b/.test(q)?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(t==='dark'&&/^(\.\/|[a-z-]+\.html)/.test(h)&&h.indexOf('?')<0)a.setAttribute('href',h.replace(/(#.*)?$/,'?'+t+'$1'));});});})();</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>건축사 사전 검토 - 건축사 조성현의 공간노트</title>
+<meta name="description" content="건축사가 건축물대장·토지 서류를 먼저 열람해 서면으로 정리해 드립니다. 10만 원(부가세 포함), 다음 단계 진행 시 공제.">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow column — test banner, title, 4-step flow, then stacked cards (scope, price, payment, refund, documents, FAQ), contact buttons last */
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#ffffff;--line:#d5dbe6;--accent:#d35f1a;--navy:#16305c;
+--ok:#1c7a4a;--okbg:#e4f4ea;--warn:#96610a;--warnbg:#fbf0d6;--no:#a8322c;--nobg:#fbe6e3;
+--body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;word-break:keep-all}
+main{max-width:680px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.test{background:var(--warnbg);color:var(--warn);border:1px solid var(--warn);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700}
+.top .brand{font-size:14px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.top h1{font-size:clamp(28px,7vw,38px);font-weight:900;line-height:1.25;margin-top:6px}
+.top h1 em{font-style:normal;color:var(--accent)}
+.top p{margin:10px 0 0;color:var(--sub)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px}
+.card>h2{font-size:20px;font-weight:900;margin-bottom:10px}
+.card p{margin:8px 0 0}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:3px 0}
+.sub{color:var(--sub);font-size:15px}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.steps .n{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--card);font-weight:900;display:grid;place-items:center;font-size:18px}
+.steps h3{font-size:18px;font-weight:700}
+.steps h3 span{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:2px}
+.free{background:var(--okbg);color:var(--ok)}.paid{background:var(--warnbg);color:var(--warn)}
+.steps p{margin:4px 0 0;font-size:15px;color:var(--sub)}
+/* tables */
+.tw{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:460px}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.won{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+th.won{text-align:right}
+@media (max-width:600px){
+table{min-width:0;display:block}tbody{display:block}
+tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+tr:first-child{display:none}
+td{display:block;border:0;padding:2px 0}
+td.won{text-align:left;color:var(--accent);font-size:17px}
+td[data-l]::before{content:attr(data-l) " ";font-size:13px;font-weight:700;color:var(--sub);display:block;margin-top:4px}
+td br{display:none}
+}
+.note{margin-top:10px;font-size:14px;color:var(--sub)}
+.tbd{background:var(--warnbg);color:var(--warn);border-radius:6px;padding:0 6px;font-size:13px;font-weight:700}
+.ph{font-size:18px;font-weight:900;margin-top:14px;display:flex;align-items:center;gap:8px}
+.ph span{background:var(--navy);color:var(--card);border-radius:8px;padding:2px 10px;font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.plans.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan{border:1.5px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;background:var(--paper)}
+.plan.best{border-color:var(--accent)}
+.plan .pt{font-weight:700;font-size:16px}
+.plan .pt small{display:inline-block;font-size:12px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:4px;background:var(--card)}
+.plan .pp{font-size:26px;font-weight:900;color:var(--accent);line-height:1.2;font-variant-numeric:tabular-nums}
+.plan .pp small{font-size:14px;font-weight:700;margin-left:2px}
+.plan p{margin:0;font-size:14px}
+.plan .pf{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
+.plan .pf::before{content:"이런 경우 ";font-weight:700;color:var(--navy)}
+.plans.two .plan .pf::before{content:""}
+.zone{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.zone>b{display:block;font-size:14px;margin-bottom:4px}
+.zr{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
+.zr span:last-child{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.disc{display:grid;gap:8px;margin-top:12px}
+.disc div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:var(--okbg);border-radius:10px;padding:10px 14px;font-size:14px}
+.disc b{color:var(--ok)}.disc span{flex:1;min-width:150px}.disc em{font-style:normal;font-weight:900;color:var(--ok);font-variant-numeric:tabular-nums}
+@media (max-width:600px){.plans,.plans.two{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr auto;column-gap:10px}.plan .pt{grid-column:1}.plan .pp{grid-column:2;grid-row:1;font-size:22px;text-align:right}.plan p,.plan .pf{grid-column:1/-1}}
+.calc{margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
+.cq{margin-bottom:12px}.cq>span{display:block;font-size:14px;font-weight:700;color:var(--sub);margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 13px;min-height:44px;cursor:pointer;font-weight:500}
+.opts button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--card);font-weight:700}
+.out{background:var(--card);border-radius:10px;padding:4px 14px 12px}
+.out .r{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.out .r span:first-child{font-size:15px}.out .r small{display:block;color:var(--sub);font-size:13px}
+.out .r b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.out .r b small{display:block;text-align:right;font-weight:500}
+.out .tot{border-bottom:0;font-weight:700}.out .tot b{color:var(--accent);font-size:19px}
+.out .minus b{color:var(--ok)}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:6px 0 0;color:var(--sub);font-size:15px}
+.contact{display:grid;gap:10px;margin-top:12px}
+.contact a{display:block;text-decoration:none;border-radius:12px;padding:13px 16px;background:var(--navy);color:var(--card);min-height:48px}
+.contact a small{display:block;font-size:13px;opacity:.85}
+.contact a strong{font-size:17px}
+.contact a.kakao{background:#fee500;color:#191600}
+.contact a.plain{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}
+.fine{font-size:14px;color:var(--sub)}
+.fine ul{margin:0;padding-left:18px}
+
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav>div{max-width:680px;margin:0 auto;padding:0 18px;height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nav b{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.nav nav{display:flex;gap:14px;white-space:nowrap}
+.nav a{font-size:13px;color:var(--sub);text-decoration:none;font-weight:500}
+.nav a[aria-current="page"]{color:var(--ink);font-weight:700}
+@media (max-width:380px){.nav b{font-size:14px}.nav nav{gap:10px}.nav a{font-size:12px}}
+.flow{list-style:none;margin:0;padding:4px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.flow li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:13px 0;position:relative}
+.flow li:not(.sep):not(:last-child)::after{content:"";position:absolute;left:16px;top:calc(50% + 19px);height:calc(100% - 38px);width:2px;background:var(--line)}
+.flow .fn{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--card);display:grid;place-items:center;font-weight:900;font-size:16px}
+.flow li.f0 .fn{background:var(--ok)}
+.flow b{display:block;font-size:17px;line-height:1.3}
+.flow small{display:block;color:var(--sub);font-size:14px;line-height:1.45;margin-top:2px}
+.flow em{font-style:normal;font-weight:900;font-size:16px;white-space:nowrap;color:var(--accent);font-variant-numeric:tabular-nums;text-align:right}
+.flow li.f0 em{color:var(--ok)}
+.flow li.sep{display:block;padding:7px 0;text-align:center;font-size:13px;font-weight:700;color:var(--sub);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.flowtitle{font-size:20px;font-weight:900;margin:0 0 10px}
+.more{border:1px solid var(--line)!important;padding:14px 18px!important}
+.more>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.more>summary::-webkit-details-marker{display:none}
+.more>summary h2{font-size:18px;font-weight:700;margin:0}
+.more>summary::after{content:"펼치기 ＋";font-size:13px;color:var(--sub);font-weight:500;white-space:nowrap}
+.more[open]>summary::after{content:"접기 －"}
+.more[open]>summary{margin-bottom:8px}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="v2.css">
+<style>
+.pgtabs{display:flex;gap:6px;margin:14px 0 2px;padding:4px;background:#eef1f6;border-radius:12px}
+.pgtabs a{flex:1;text-align:center;padding:10px 6px;border-radius:9px;font-size:14.5px;font-weight:700;color:#51607a;text-decoration:none;line-height:1.3}
+.pgtabs a small{display:block;font-size:11.5px;font-weight:500;margin-top:2px;opacity:.85}
+.pgtabs a[aria-current]{background:#fff;color:#16305c;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.nextlink{display:block;margin:18px 0 6px;padding:16px 18px;border:1.5px solid #16305c;border-radius:12px;text-decoration:none;color:#16305c;font-weight:700;font-size:15.5px}
+.nextlink small{display:block;font-weight:500;color:#51607a;font-size:13px;margin-top:3px}
+</style>
+<script src="v2.js" defer></script>
+</head>
+<body>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="../">1분 확인</a><a href="../ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+
+<main>
+<nav class="pgtabs" aria-label="안내 페이지"><a href="review.html" aria-current="page">사전 검토 안내<small>서류 검토 · 샘플 결과표</small></a><a href="guide.html">진행·비용 안내<small>단계별 비용과 계산기</small></a></nav>
+<header class="top">
+  <p style="margin:0;font-size:14px;font-weight:700;color:var(--sub);letter-spacing:.02em">건축사 사전 검토</p>
+  <h1>양성화,<br><em>서류 검토</em>부터 시작합니다</h1>
+  <p>건축사가 건축물대장·토지이용계획·항공사진을 직접 확인해 서면 검토서를 드립니다.</p>
+</header>
+
+<section class="card rv-price">
+  <div class="rv-row"><div><b>사전 검토</b><small>주소(대지) 1곳 기준</small></div><strong>10만 원</strong></div>
+  <ul class="rv-sure">
+    <li>같은 대지 안의 건물은 동·세대 수와 관계없이 <b>함께 검토</b>합니다. 주소가 다른 대지는 따로 신청해 주세요.</li>
+    <li>다음 단계 진행 시 <b>전액 공제</b>됩니다(1회).</li>
+    <li>결과서는 <b>다른 건축사사무소에서 진행하셔도</b> 그대로 쓰실 수 있습니다.</li>
+    <li>결제 확인 후 <b>5영업일 이내</b> 발송, 기한을 넘기면 검토비를 환불합니다.</li>
+  </ul>
+  <p class="rv-pre" style="margin:0 0 8px;font-size:14px;color:var(--sub,#666)">사전 검토 10만 원(부가세 포함) · 이후 단계 비용은 <a href="cost.html">여기서 확인</a></p>
+  <a class="rv-btn" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">카카오톡으로 사전 검토 신청</a>
+  <p class="rv-small">부가세 포함 · 계좌이체</p>
+</section>
+
+<section class="card">
+  <h2>받으시는 것</h2>
+  <ol class="rv-list">
+    <li><b>한눈에 보는 결과</b> — 항목별 신호등과 검토 의견 요약</li>
+    <li><b>건축물대장 전체 확인</b> — 층별 현황, 위반 표시, 변동사항</li>
+    <li><b>소유자 확인</b> — 대장상 소유자와 의뢰인 일치 여부</li>
+    <li><b>대지와 면적 여유</b> — 건폐율·용적률·연면적 기준 계산</li>
+    <li><b>대지 경계</b> — 지적도·항공사진으로 본 경계 상황과 측량 필요 여부</li>
+    <li><b>지은 시기</b> — 2023년 12월 31일 이전임을 보여 줄 근거와 연도별 항공사진</li>
+    <li><b>우리 동네 조례</b> — 지자체 조례 공포 여부와 해당 내용</li>
+    <li><b>필요 서류 목록</b> — 이 건물에 맞춘 서류와 준비 방법</li>
+    <li><b>진행 경로 판단</b> — 특별법 신고 대상인지, 대상이 아니라면 남는 방법(철거 등)</li>
+    <li><b>예상 과태료</b> — 이행강제금 고지서를 보내 주신 경우, 고지서 금액 기준</li>
+    <li><b>사진 검토</b> — 사진마다 보이는 내용, 건축물대장과 대조한 결과, 현장에서 확인할 사항</li>
+    <li><b>첨부</b> — 건축물대장 사본, 토지이용계획확인원, 항공사진·지적도, 준비 체크리스트</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>샘플 결과표 <small style="font-weight:500;color:var(--sub);font-size:14px">실제 건물 · 주소와 지번은 바꿨습니다 · 5쪽</small></h2>
+  <p class="sub" style="margin:2px 0 8px">건강검진 결과지처럼 첫 장에 종합 소견과 항목별 결과를, 다음 장부터 설명과 첨부 자료를 담습니다.</p>
+  <div class="rv-thumbs"><a href="img/sample1.jpg?v=4" target="_blank" rel="noopener"><img src="img/sample1.jpg?v=4" alt="샘플 결과표 1쪽" loading="lazy"></a><a href="img/sample2.jpg?v=4" target="_blank" rel="noopener"><img src="img/sample2.jpg?v=4" alt="샘플 결과표 2쪽" loading="lazy"></a><a href="img/sample3.jpg?v=4" target="_blank" rel="noopener"><img src="img/sample3.jpg?v=4" alt="샘플 결과표 3쪽" loading="lazy"></a><a href="img/sample4.jpg?v=4" target="_blank" rel="noopener"><img src="img/sample4.jpg?v=4" alt="샘플 결과표 4쪽" loading="lazy"></a><a href="img/sample5.jpg?v=4" target="_blank" rel="noopener"><img src="img/sample5.jpg?v=4" alt="샘플 결과표 5쪽" loading="lazy"></a></div>
+  <p class="rv-small"><a href="img/sample.pdf?v=4" target="_blank" rel="noopener">샘플 PDF로 보기 →</a></p>
+</section>
+
+<section class="card">
+  <h2>신청 방법</h2>
+  <ol class="rv-steps">
+    <li><b>카카오톡으로 다섯 가지를 보내 주세요</b><small>건물 주소 · 늘리거나 바꾼 부분 · 지은 시기 · 건물 사진 · 이행강제금 고지서(있다면)</small></li>
+    <li><b>입금하고 알려 주세요</b><small>채팅방 아래 ‘사전 검토 입금 안내’를 누르면 계좌가 안내됩니다. 주소 1곳당 10만 원(부가세 포함)입니다.</small></li>
+    <li><b>5영업일 이내에 결과서를 받으세요</b><small>PDF로 보내 드립니다.</small></li>
+  </ol>
+  <p class="rv-pre" style="margin:0 0 8px;font-size:14px;color:var(--sub,#666)">사전 검토 10만 원(부가세 포함) · 이후 단계 비용은 <a href="cost.html">여기서 확인</a></p>
+  <a class="rv-btn" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">카카오톡으로 사전 검토 신청</a>
+</section>
+
+<section class="card">
+  <h2>이렇게 찍어 보내 주세요</h2>
+  <ol class="rv-list">
+    <li><b>건물 전체</b> — 정면과 측면이 보이게</li>
+    <li><b>늘리거나 바꾼 부분의 바깥</b> — 보이는 모든 면</li>
+    <li><b>그 부분의 안쪽</b> — 바닥과 천장까지</li>
+    <li><b>옥상 또는 마당 전체</b></li>
+    <li><b>지은 시기를 짐작할 단서</b> — 공사 사진, 오래된 사진 등 (있다면)</li>
+    <li><b>치수</b> — 줄자로 잰 가로·세로 (가능하면)</li>
+  </ol>
+  <p class="rv-small">사진이 선명하고 빠짐없을수록 검토 결과가 구체적입니다.</p>
+</section>
+
+<section class="card">
+  <h2>알아 두실 점</h2>
+  <ul>
+    <li>현장 확인 전 공부서류를 기준으로 한 검토이며, 신고 수리와 사용승인 여부를 확정하는 것은 아닙니다.</li>
+    <li>대지 경계는 지적도·항공사진의 위치 오차가 있어 거리 수치를 판단하지 않습니다. 필요하면 경계복원측량을 권해 드립니다.</li>
+    <li>사진 검토는 보내 주신 사진에 보이는 범위에서만 판단합니다. 면적·건축 시기·구조 안전성은 현장 확인과 측량으로 확정됩니다.</li>
+    <li>과태료는 고지서가 있을 때만 고지서 금액으로 계산해 드립니다. 고지서가 없으면 금액은 구청이 정하며, 산정 기준만 안내해 드립니다.</li>
+    <li>위반 면적 확인과 설계·신고비 견적은 2차 검토에서 진행합니다.</li>
+    <li>입금 계좌는 카카오톡 채널 채팅방 아래 <b>‘사전 검토 입금 안내’</b> 버튼을 누르면 바로 안내됩니다. 예금주는 조성현(조성현 건축사사무소)이며, 다른 명의의 계좌로 안내받으시면 입금하지 마세요. 입금하신 뒤 채팅방에 “입금했습니다”와 입금자명을 남겨 주세요.</li>
+    <li>결과표에는 건축물대장에 적힌 소유 관계(공유 여부·지분)가 들어갑니다. 소유자의 성명·주민등록번호·주소는 가려서 드립니다.</li>
+    <li>전국 어디든 진행 · 방문 없이 진행됩니다. <a href="guide.html">전체 진행·비용 안내 보기 →</a></li>
+  </ul>
+</section>
+<a class="nextlink" href="guide.html">진행·비용 안내 보기 →<small>사전 검토 다음 단계(2차 검토·3차 설계·신고)의 비용과 계산기</small></a>
+<footer class="fine">
+  <ul>
+        <li>이 페이지는 일반 안내이며, 개별 건물의 판단은 검토 결과에 따릅니다. 계약과 환불의 세부 기준은 <a href="terms.html">이용약관</a>을 따릅니다.</li>
+    <li>건축사 조성현 · 조성현미디어랩&amp;건축사사무소 · 전화 031-773-3311</li>
+  </ul>
+<div class="biz">
+  <p><b>조성현미디어랩&amp;건축사사무소</b> · 대표 조성현 · <span class="nw">사업자등록번호 742-39-00268</span></p>
+  <p>경기도 양평군 용문면 다문북길 120, 1층 101호 · <span class="nw">전화 031-773-3311</span> · <span class="nw">이메일 cho-arc@daum.net</span></p>
+  <p>통신판매업 신고번호: 신고 진행 중 · 호스팅 제공자: GitHub, Inc.</p>
+  <p><a href="terms.html">이용약관</a> · <a href="privacy.html"><b>개인정보처리방침</b></a> · <a href="guide.html">진행·비용 안내</a></p>
+</div>
+</footer>
+
+</main>
+<dialog id="rvApply" aria-labelledby="rvApplyT" style="border:0;border-radius:20px;padding:0;max-width:420px;width:calc(100% - 32px);background:var(--card,#fff);color:var(--ink,#111)">
+<div style="padding:22px 20px 18px">
+<h2 id="rvApplyT" style="margin:0 0 4px;font-size:20px">사전 검토 신청 순서</h2>
+<p id="rvCopied" style="margin:0 0 12px;font-size:14px;color:var(--sub,#666)">신청 양식을 복사했습니다.</p>
+<ol style="margin:0 0 14px;padding-left:20px;line-height:1.7;font-size:15px">
+<li>아래 버튼으로 카카오톡 채널을 엽니다.</li>
+<li>채팅창에 <b>붙여넣기</b> 하고 빈칸을 채워 보내 주세요.</li>
+<li>건물 사진을 이어서 보내 주세요.</li>
+<li>채팅방 아래 ‘사전 검토 입금 안내’를 눌러 입금하신 뒤 “입금했습니다”와 입금자명을 남겨 주세요.</li>
+<li>결제 확인 후 <b>5영업일 안에</b> 결과서를 보내 드립니다.</li>
+</ol>
+<pre id="rvTpl" style="white-space:pre-wrap;background:var(--soft,#f4f5f7);border-radius:12px;padding:12px;font:14px/1.6 inherit;margin:0 0 12px">[사전 검토 신청]
+주소:
+늘리거나 바꾼 부분:
+지은 시기:
+이행강제금 고지서: 있음 / 없음
+(사진은 이어서 보내 주세요)</pre>
+<a class="rv-btn" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener" style="margin-top:0">카카오톡 열기</a>
+<button type="button" id="rvClose" style="display:block;width:100%;margin-top:8px;padding:12px;border:0;background:transparent;color:var(--sub,#666);font:inherit;cursor:pointer">닫기</button>
+</div></dialog>
+<script>
+(function(){
+  var d=document.getElementById('rvApply');if(!d||!d.showModal)return;
+  var tpl=document.getElementById('rvTpl').textContent;
+  document.querySelectorAll('main .rv-btn').forEach(function(a){
+    if(a.closest('#rvApply'))return;
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var msg=document.getElementById('rvCopied');
+      try{navigator.clipboard.writeText(tpl).then(function(){msg.textContent='신청 양식을 복사했습니다.'},function(){msg.textContent='아래 양식을 길게 눌러 복사해 주세요.'})}catch(_){msg.textContent='아래 양식을 길게 눌러 복사해 주세요.'}
+      d.showModal();
+    });
+  });
+  document.getElementById('rvClose').onclick=function(){d.close()};
+  d.addEventListener('click',function(e){if(e.target===d)d.close()});
+})();
+</script>
+</body>
+</html>

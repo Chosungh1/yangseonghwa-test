@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script>(function(){var q=location.search,t=/(^|[?&])dark\b/.test(q)?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(t==='dark'&&/^(\.\/|[a-z-]+\.html)/.test(h)&&h.indexOf('?')<0)a.setAttribute('href',h.replace(/(#.*)?$/,'?'+t+'$1'));});});})();</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>개인정보처리방침 - 건축사 조성현의 공간노트</title>
+<meta name="description" content="조성현미디어랩&amp;건축사사무소 양성화 안내·검토·설계·신고 서비스 이용약관">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow column — test banner, title, 4-step flow, then stacked cards (scope, price, payment, refund, documents, FAQ), contact buttons last */
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#ffffff;--line:#d5dbe6;--accent:#d35f1a;--navy:#16305c;
+--ok:#1c7a4a;--okbg:#e4f4ea;--warn:#96610a;--warnbg:#fbf0d6;--no:#a8322c;--nobg:#fbe6e3;
+--body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e8edf6;--sub:#a3b0c7;--paper:#0f1828;--card:#18243a;--line:#2e3d5a;--accent:#f08a45;--navy:#8fb2ee;--ok:#6fd39b;--okbg:#153324;--warn:#f0c264;--warnbg:#3a2e10;--no:#f29088;--nobg:#3d1b18}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;word-break:keep-all}
+main{max-width:680px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.test{background:var(--warnbg);color:var(--warn);border:1px solid var(--warn);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700}
+.top .brand{font-size:14px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.top h1{font-size:clamp(28px,7vw,38px);font-weight:900;line-height:1.25;margin-top:6px}
+.top h1 em{font-style:normal;color:var(--accent)}
+.top p{margin:10px 0 0;color:var(--sub)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px}
+.card>h2{font-size:20px;font-weight:900;margin-bottom:10px}
+.card p{margin:8px 0 0}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:3px 0}
+.sub{color:var(--sub);font-size:15px}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.steps .n{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--card);font-weight:900;display:grid;place-items:center;font-size:18px}
+.steps h3{font-size:18px;font-weight:700}
+.steps h3 span{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:2px}
+.free{background:var(--okbg);color:var(--ok)}.paid{background:var(--warnbg);color:var(--warn)}
+.steps p{margin:4px 0 0;font-size:15px;color:var(--sub)}
+/* tables */
+.tw{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:460px}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.won{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+th.won{text-align:right}
+@media (max-width:600px){
+table{min-width:0;display:block}tbody{display:block}
+tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+tr:first-child{display:none}
+td{display:block;border:0;padding:2px 0}
+td.won{text-align:left;color:var(--accent);font-size:17px}
+td[data-l]::before{content:attr(data-l) " ";font-size:13px;font-weight:700;color:var(--sub);display:block;margin-top:4px}
+td br{display:none}
+}
+.note{margin-top:10px;font-size:14px;color:var(--sub)}
+.tbd{background:var(--warnbg);color:var(--warn);border-radius:6px;padding:0 6px;font-size:13px;font-weight:700}
+.ph{font-size:18px;font-weight:900;margin-top:14px;display:flex;align-items:center;gap:8px}
+.ph span{background:var(--navy);color:var(--card);border-radius:8px;padding:2px 10px;font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.plans.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan{border:1.5px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;background:var(--paper)}
+.plan.best{border-color:var(--accent)}
+.plan .pt{font-weight:700;font-size:16px}
+.plan .pt small{display:inline-block;font-size:12px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:4px;background:var(--card)}
+.plan .pp{font-size:26px;font-weight:900;color:var(--accent);line-height:1.2;font-variant-numeric:tabular-nums}
+.plan .pp small{font-size:14px;font-weight:700;margin-left:2px}
+.plan p{margin:0;font-size:14px}
+.plan .pf{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
+.plan .pf::before{content:"이런 경우 ";font-weight:700;color:var(--navy)}
+.plans.two .plan .pf::before{content:""}
+.zone{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.zone>b{display:block;font-size:14px;margin-bottom:4px}
+.zr{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
+.zr span:last-child{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.disc{display:grid;gap:8px;margin-top:12px}
+.disc div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:var(--okbg);border-radius:10px;padding:10px 14px;font-size:14px}
+.disc b{color:var(--ok)}.disc span{flex:1;min-width:150px}.disc em{font-style:normal;font-weight:900;color:var(--ok);font-variant-numeric:tabular-nums}
+@media (max-width:600px){.plans,.plans.two{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr auto;column-gap:10px}.plan .pt{grid-column:1}.plan .pp{grid-column:2;grid-row:1;font-size:22px;text-align:right}.plan p,.plan .pf{grid-column:1/-1}}
+.calc{margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
+.cq{margin-bottom:12px}.cq>span{display:block;font-size:14px;font-weight:700;color:var(--sub);margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 13px;min-height:44px;cursor:pointer;font-weight:500}
+.opts button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--card);font-weight:700}
+.out{background:var(--card);border-radius:10px;padding:4px 14px 12px}
+.out .r{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.out .r span:first-child{font-size:15px}.out .r small{display:block;color:var(--sub);font-size:13px}
+.out .r b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.out .r b small{display:block;text-align:right;font-weight:500}
+.out .tot{border-bottom:0;font-weight:700}.out .tot b{color:var(--accent);font-size:19px}
+.out .minus b{color:var(--ok)}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:6px 0 0;color:var(--sub);font-size:15px}
+.contact{display:grid;gap:10px;margin-top:12px}
+.contact a{display:block;text-decoration:none;border-radius:12px;padding:13px 16px;background:var(--navy);color:var(--card);min-height:48px}
+.contact a small{display:block;font-size:13px;opacity:.85}
+.contact a strong{font-size:17px}
+.contact a.kakao{background:#fee500;color:#191600}
+.contact a.plain{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}
+.fine{font-size:14px;color:var(--sub)}
+.fine ul{margin:0;padding-left:18px}
+
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav>div{max-width:680px;margin:0 auto;padding:0 18px;height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nav b{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.nav nav{display:flex;gap:14px;white-space:nowrap}
+.nav a{font-size:13px;color:var(--sub);text-decoration:none;font-weight:500}
+.nav a[aria-current="page"]{color:var(--ink);font-weight:700}
+@media (max-width:380px){.nav b{font-size:14px}.nav nav{gap:10px}.nav a{font-size:12px}}
+.flow{list-style:none;margin:0;padding:4px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.flow li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:13px 0;position:relative}
+.flow li:not(.sep):not(:last-child)::after{content:"";position:absolute;left:16px;top:calc(50% + 19px);height:calc(100% - 38px);width:2px;background:var(--line)}
+.flow .fn{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--card);display:grid;place-items:center;font-weight:900;font-size:16px}
+.flow li.f0 .fn{background:var(--ok)}
+.flow b{display:block;font-size:17px;line-height:1.3}
+.flow small{display:block;color:var(--sub);font-size:14px;line-height:1.45;margin-top:2px}
+.flow em{font-style:normal;font-weight:900;font-size:16px;white-space:nowrap;color:var(--accent);font-variant-numeric:tabular-nums;text-align:right}
+.flow li.f0 em{color:var(--ok)}
+.flow li.sep{display:block;padding:7px 0;text-align:center;font-size:13px;font-weight:700;color:var(--sub);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.flowtitle{font-size:20px;font-weight:900;margin:0 0 10px}
+.more{border:1px solid var(--line)!important;padding:14px 18px!important}
+.more>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.more>summary::-webkit-details-marker{display:none}
+.more>summary h2{font-size:18px;font-weight:700;margin:0}
+.more>summary::after{content:"펼치기 ＋";font-size:13px;color:var(--sub);font-weight:500;white-space:nowrap}
+.more[open]>summary::after{content:"접기 －"}
+.more[open]>summary{margin-bottom:8px}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="v2.css">
+<script src="v2.js" defer></script>
+</head>
+<body>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="../">1분 확인</a><a href="../ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+
+<main>
+<header class="top"><h1>개인정보처리방침</h1><p>조성현미디어랩&amp;건축사사무소</p></header>
+<section class="card terms"><h2>1. 처리하는 개인정보 항목</h2><ol><li><b>상담(1분 확인 결과 문의, 1차 안내)</b>: 이름 또는 대화명, 연락 창구(카카오톡·인스타그램 계정), 건물 주소, 건물 사진, 문의 내용</li><li><b>유료 검토(사전 검토·2차 검토)</b>: 위 항목과 연락처, 입금자명, 이행강제금 고지서 등 의뢰인이 보낸 자료</li><li><b>위임 업무(2차 검토·3차 설계·신고)</b>: 위임인의 이름, 생년월일, 주민등록번호(제출 서식이 요구하는 경우), 주소, 연락처, 서명 또는 날인, 신분증 사본, (요구하는 지역에 한해) 인감증명서</li><li><b>세금계산서·현금영수증 발행</b>: 사업자등록번호 또는 휴대전화 번호</li><li>주민등록번호는 허가권자에 제출하는 위임장·신청서가 요구하는 경우에만 위임장에 적어 받으며, 암호화하거나 잠금 처리한 저장소에 따로 보관하고 위임 업무가 끝나면 파기합니다. 신분증 사본은 주민등록번호 뒷자리를 가리고 보내 주셔도 됩니다.</li></ol></section>
+<section class="card terms"><h2>2. 처리 목적</h2><ol><li>양성화 관련 상담과 검토, 설계·신고 업무 수행</li><li>건축물현황도 발급, 정보공개청구, 허가권자 협의 등 위임받은 업무 수행</li><li>비용 결제 확인과 세금계산서·현금영수증 발행, 환불</li></ol></section>
+<section class="card terms"><h2>3. 보유 기간과 파기</h2><ol><li>상담만 하고 의뢰하지 않은 경우: 마지막 연락일부터 1년 뒤 파기합니다.</li><li>위임장, 신분증 사본, 인감증명서: 위임 업무가 끝나면 지체 없이 파기합니다. 다만 허가권자에 제출한 서류는 그 기관의 기준에 따릅니다.</li><li>계약·결제 기록: 전자상거래 등에서의 소비자보호에 관한 법률 등 관계 법령이 정한 기간(계약·대금 결제 기록 5년, 소비자 불만·분쟁 처리 기록 3년) 동안 보관합니다.</li><li>전자 파일은 복구할 수 없는 방법으로 삭제하고, 종이 서류는 분쇄합니다.</li></ol></section>
+<section class="card terms"><h2>4. 제3자 제공</h2><ol><li>사무소는 의뢰인의 개인정보를 제3자에게 제공하지 않습니다.</li><li>다만 신고 접수, 건축물현황도 발급, 정보공개청구 등 위임받은 업무를 위해 허가권자(시·군·구청)에 제출하는 경우는 예외로 하며, 업무에 필요한 범위로 한정합니다.</li></ol></section>
+<section class="card terms"><h2>5. 처리 위탁과 이용하는 서비스</h2><ol><li>사무소는 개인정보 처리를 외부에 위탁하지 않습니다.</li><li>상담은 카카오톡 채널과 인스타그램 메시지로 받으며, 그 서비스에 남는 대화 기록은 각 서비스 제공자의 정책에 따릅니다.</li><li>누리집(check.cho-arc.com)은 GitHub, Inc.의 호스팅을 이용하며, 누리집에서는 개인정보를 입력받지 않습니다.</li></ol></section>
+<section class="card terms"><h2>6. 정보주체의 권리</h2><ol><li>의뢰인은 언제든지 자신의 개인정보 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다.</li><li>요청은 아래 연락처로 하시면 지체 없이 처리합니다. 다만 법령에 따라 보관해야 하는 정보는 그 기간 동안 삭제할 수 없습니다.</li></ol></section>
+<section class="card terms"><h2>7. 안전성 확보 조치</h2><ol><li>개인정보가 담긴 파일은 접근이 제한된 사무소 저장소에 보관합니다.</li><li>업무 담당자 외에는 열람할 수 없도록 관리합니다.</li></ol></section>
+<section class="card terms"><h2>8. 개인정보 보호책임자</h2><p>성명: 조성현(대표, 건축사) · 전화 031-773-3311 · 이메일 cho-arc@daum.net</p><p>개인정보 침해에 관한 신고나 상담은 개인정보침해신고센터(국번 없이 118), 개인정보분쟁조정위원회(1833-6972)에 하실 수 있습니다.</p></section>
+<section class="card terms"><h2>부칙</h2><p>이 방침은 2026년 12월 17일부터 적용합니다.</p></section>
+<footer class="fine">
+  <ul>
+            <li>건축사 조성현 · 조성현미디어랩&amp;건축사사무소 · 전화 031-773-3311</li>
+  </ul>
+<div class="biz">
+  <p><b>조성현미디어랩&amp;건축사사무소</b> · 대표 조성현 · <span class="nw">사업자등록번호 742-39-00268</span></p>
+  <p>경기도 양평군 용문면 다문북길 120, 1층 101호 · <span class="nw">전화 031-773-3311</span> · <span class="nw">이메일 cho-arc@daum.net</span></p>
+  <p>통신판매업 신고번호: 신고 진행 중 · 호스팅 제공자: GitHub, Inc.</p>
+  <p><a href="terms.html">이용약관</a> · <a href="privacy.html"><b>개인정보처리방침</b></a> · <a href="guide.html">진행·비용 안내</a></p>
+</div>
+</footer>
+
+</main>
+</body>
+</html>

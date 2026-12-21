@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양성화 비용, 세 번 누르면 나옵니다</title>
+
+<style>
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#fff;--line:#d5dbe6;--accent:#1f5fd1;--navy:#16305c;--ok:#1c7a4a;--okbg:#e4f4ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:18px;line-height:1.6;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:22px 18px 60px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(243,245,249,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav>div{max-width:640px;margin:0 auto;padding:0 18px;height:50px;display:flex;align-items:center;justify-content:space-between}
+.nav b{font-size:15px;white-space:nowrap}.nav nav{display:flex;gap:12px;white-space:nowrap}.nav a{font-size:13px;color:var(--sub);text-decoration:none}.nav a[aria-current="page"]{color:var(--ink);font-weight:700}@media(max-width:380px){.nav b{font-size:14px}.nav nav{gap:9px}.nav a{font-size:12px}}
+h1{font-size:30px;line-height:1.3;margin:6px 0 6px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{color:var(--sub);margin:0 0 18px;font-size:17px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;margin-top:14px}
+.step[hidden]{display:none}
+.sn{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;margin-bottom:12px}
+.sn i{font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+.big{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 16px;margin-top:10px;cursor:pointer;font:inherit;color:var(--ink)}
+.big b{display:block;font-size:20px;line-height:1.35}
+.big span{display:block;font-size:15.5px;color:var(--sub);margin-top:3px;line-height:1.5}
+.big[aria-pressed="true"]{border-color:var(--accent);background:#eef4ff;box-shadow:0 0 0 2px var(--accent) inset}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row2 .big{margin-top:0;text-align:center}
+.res{margin-top:16px;border-radius:20px;background:var(--navy);color:#fff;padding:22px 18px}
+.res[hidden]{display:none}
+.res .t{font-size:16px;opacity:.85}
+.res .p{font-size:44px;font-weight:900;line-height:1.15;margin:4px 0 2px;letter-spacing:-1px}
+.res .p small{font-size:18px;font-weight:700;margin-left:4px}
+.res .v{font-size:15.5px;opacity:.85}
+.path{background:#fff;color:var(--ink);border-radius:14px;margin-top:16px;padding:6px 14px}
+.path div{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:17px}
+.path div:last-child{border:0}.path b{white-space:nowrap}
+.path .tot{font-weight:800;font-size:18px}
+.res .note{font-size:15px;line-height:1.6;margin-top:12px;opacity:.92}
+.cta{display:block;text-align:center;margin-top:16px;padding:18px;border-radius:14px;background:#fee500;color:#191600;font-weight:900;font-size:20px;text-decoration:none}
+.cta small{display:block;font-size:14px;font-weight:600;margin-top:2px}
+.cta2{display:block;text-align:center;margin-top:10px;padding:15px;border-radius:14px;background:#fff;color:var(--navy);font-weight:800;font-size:18px;text-decoration:none;border:2px solid #fff}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:#cfe0ff;font:inherit;font-size:16px;text-decoration:underline;cursor:pointer}
+.more{display:block;text-align:center;margin-top:22px;color:var(--sub);font-size:16px}
+.small{font-size:14.5px;color:var(--sub);margin-top:14px;line-height:1.6}
+</style>
+</head>
+<body>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="../">1분 확인</a><a href="../ordinance.html">우리 동네 조례</a><a href="cost.html" aria-current="page">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+<main>
+<h1>양성화 비용,<br><em>세 번 누르면</em> 나옵니다</h1>
+<p class="lead">우리 집에 해당하는 것을 골라 주세요.</p>
+
+<section class="step" id="s1">
+  <div class="sn"><i>1</i>무엇을 하셨나요?</div>
+  <button class="big" data-k="kind" data-v="s" aria-pressed="false"><b>조금 늘렸어요</b><span>옥상 창고, 베란다·발코니 막음, 처마, 마당 창고, 1층 조금 늘림</span></button>
+  <button class="big" data-k="kind" data-v="n" aria-pressed="false"><b>방을 만들거나 쓰임을 바꿨어요</b><span>옥상에 사람이 지내는 방, 주택 일부를 가게로 씀, 9평보다 넓게 늘림</span></button>
+  <button class="big" data-k="kind" data-v="c" aria-pressed="false"><b>세대를 늘렸거나 대장이 없어요</b><span>방을 나눠 세대를 늘림, 가게를 집으로 씀, 건축물대장 없음, 다세대 옥상을 막음(세대마다 주인이 다름)</span></button>
+</section>
+
+<section class="step" id="s2" hidden>
+  <div class="sn"><i>2</i>늘린 넓이는 모두 합쳐서?</div>
+  <div class="row2">
+    <button class="big" data-k="area" data-v="y" aria-pressed="false"><b>9평 이하</b><span>약 30㎡</span></button>
+    <button class="big" data-k="area" data-v="n" aria-pressed="false"><b>더 넓거나 모름</b><span>&nbsp;</span></button>
+  </div>
+</section>
+
+<section class="step" id="s3" hidden>
+  <div class="sn"><i>3</i>아래가 모두 맞나요?</div>
+  <p style="margin:-4px 0 4px;font-size:16.5px;line-height:1.7">· 건물 주인이 한 분이다<br>· 땅 경계(도로·옆집)에 문제가 없다<br>· 다세대라면 우리 집 안만 바꿨다</p>
+  <div class="row2">
+    <button class="big" data-k="ok" data-v="y" aria-pressed="false"><b>네, 모두 맞아요</b><span>&nbsp;</span></button>
+    <button class="big" data-k="ok" data-v="n" aria-pressed="false"><b>아니오·모름</b><span>&nbsp;</span></button>
+  </div>
+</section>
+
+<section class="res" id="res" hidden aria-live="polite">
+  <div class="t" id="rt">예상 설계·신고 비용</div>
+  <div class="p" id="rp">300만 원<small>+ 부가세</small></div>
+  <div class="v" id="rv">부가세 포함 330만 원</div>
+  <div class="path" id="rpath"></div>
+  <div class="note" id="rn"></div>
+  <a class="cta" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">카카오톡으로 문의하기<small>건축사가 직접 확인해 드립니다</small></a>
+  <a class="cta2" href="review.html">먼저 서류로 확인받기 (사전 검토 10만 원)</a>
+  <button class="again" id="again" type="button">처음부터 다시 고르기</button>
+</section>
+
+<p class="small">※ 측량비, 과태료(이행강제금 5회분에서 낸 금액을 뺀 금액), 세금·등기, 보완 공사비는 따로 듭니다. 최종 금액은 현장 확인 후 확정합니다. 금액은 특별법 설계·신고 기준입니다.</p>
+<a class="more" href="guide.html">자세한 비용과 계산기 보기 →</a>
+</main>
+<script>
+(function(){
+  var st={};
+  function show(id,on){document.getElementById(id).hidden=!on}
+  function render(){
+    var lv=null;
+    if(st.kind==='c')lv=500;
+    else if(st.kind==='n')lv=400;
+    else if(st.kind==='s'){ if(st.area==='n')lv=400; else if(st.area==='y'){ if(st.ok==='y')lv=300; else if(st.ok==='n')lv=400; } }
+    show('s2',st.kind==='s'); show('s3',st.kind==='s'&&st.area==='y');
+    if(!lv){show('res',false);return;}
+    var name={300:'간편형',400:'표준형',500:'복합형'}[lv];
+    document.getElementById('rt').textContent='예상 설계·신고 비용 · '+name;
+    document.getElementById('rp').innerHTML=lv+'만 원<small>+ 부가세</small>';
+    document.getElementById('rv').textContent='부가세 포함 '+(lv*1.1).toLocaleString('ko-KR')+'만 원';
+    document.getElementById('rpath').innerHTML=
+      '<div><span>① 사전 검토 (서류)</span><b>10만 원</b></div>'+
+      '<div><span>② 현장 검토<br><small style="color:var(--sub);font-size:14px">50만 원에서 ①은 빠짐</small></span><b>40만 원</b></div>'+
+      '<div><span>③ 설계·신고<br><small style="color:var(--sub);font-size:14px">'+lv+'만 원에서 ①②는 빠짐</small></span><b>'+(lv-50)+'만 원</b></div>'+
+      '<div class="tot"><span>모두 합쳐</span><b>약 '+lv+'만 원</b></div>';
+    document.getElementById('rn').innerHTML=(lv===300?'간편형은 이미 낮춘 금액이라 할인이 없습니다.':'얼리버드: 2027년 2월 28일까지 계약 시 50만 원 할인 (같은 동 묶음 할인과 중복되지 않습니다)')+'<br>앞 단계에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. (②③은 부가세 별도)';
+    show('res',true);
+    document.getElementById('res').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.querySelectorAll('.big').forEach(function(b){b.addEventListener('click',function(){
+    var k=b.dataset.k; st[k]=b.dataset.v;
+    if(k==='kind'){delete st.area;delete st.ok;}
+    if(k==='area'){delete st.ok;}
+    document.querySelectorAll('.big[data-k="'+k+'"]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    if(k==='kind')document.querySelectorAll('.big[data-k="area"],.big[data-k="ok"]').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    if(k==='area')document.querySelectorAll('.big[data-k="ok"]').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    render();
+    if(k==='kind'&&st.kind==='s')document.getElementById('s2').scrollIntoView({behavior:'smooth',block:'center'});
+    if(k==='area'&&st.area==='y')document.getElementById('s3').scrollIntoView({behavior:'smooth',block:'center'});
+  })});
+  document.getElementById('again').addEventListener('click',function(){st={};document.querySelectorAll('.big').forEach(function(x){x.setAttribute('aria-pressed','false')});render();window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>

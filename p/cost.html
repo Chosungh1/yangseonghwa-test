@@ -97,9 +97,9 @@ h1 em{font-style:normal;color:var(--accent)}
   function show(id,on){document.getElementById(id).hidden=!on}
   function render(){
     var lv=null;
-    if(st.kind==='c')lv=595;
+    if(st.kind==='c')lv=555;
     else if(st.kind&&st.area){
-      if(st.area==='b')lv=595;
+      if(st.area==='b')lv=555;
       else if(st.kind==='n'||st.area!=='a')lv=353;
       else if(st.ok)lv=st.ok==='y'?151:353;
     }
@@ -115,7 +115,7 @@ h1 em{font-style:normal;color:var(--accent)}
       '<div><span>③ 3차 계약 시<br><small style="color:var(--sub);font-size:14px">남은 금액의 절반</small></span><b>'+half+'</b></div>'+
       '<div><span>④ 구청 접수 전<br><small style="color:var(--sub);font-size:14px">남은 금액의 절반</small></span><b>'+half+'</b></div>'+
       '<div class="tot"><span>모두 합쳐</span><b>'+lv+'만 원</b></div>';
-    document.getElementById('rn').innerHTML=(lv===353&&st.kind==='s'&&st.area!=='m'?'넓이가 9평 이하이고 3번 조건이 모두 맞는 것으로 확인되면 151만 원이 될 수 있습니다.<br>':'')+'앞에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. 2차 검토일부터 30일 이내(조례가 아직 공포되지 않은 지역은 공포일부터 30일 이내)에 계약하시는 경우입니다.';
+    document.getElementById('rn').innerHTML=(lv===555?'면적이 아주 큰 무허가 건물처럼 일이 크게 늘어나는 건은 2차 검토 후 별도 견적을 드립니다.<br>':'')+(lv===353&&st.kind==='s'&&st.area!=='m'?'넓이가 9평 이하이고 3번 조건이 모두 맞는 것으로 확인되면 151만 원이 될 수 있습니다.<br>':'')+'앞에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. 2차 검토일부터 30일 이내(조례가 아직 공포되지 않은 지역은 공포일부터 30일 이내)에 계약하시는 경우입니다.';
     show('res',true);
     document.getElementById('res').scrollIntoView({behavior:'smooth',block:'start'});
   }

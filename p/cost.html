@@ -79,7 +79,7 @@ h1 em{font-style:normal;color:var(--accent)}
 
 <section class="res" id="res" hidden aria-live="polite">
   <div class="t" id="rt">예상 설계·신고 비용</div>
-  <div class="p" id="rp">111만 원</div>
+  <div class="p" id="rp">151만 원</div>
   <div class="v" id="rv">부가세 포함</div>
   <div class="path" id="rpath"></div>
   <div class="note" id="rn"></div>
@@ -97,25 +97,25 @@ h1 em{font-style:normal;color:var(--accent)}
   function show(id,on){document.getElementById(id).hidden=!on}
   function render(){
     var lv=null;
-    if(st.kind==='c')lv=555;
+    if(st.kind==='c')lv=595;
     else if(st.kind&&st.area){
-      if(st.area==='b')lv=555;
-      else if(st.kind==='n'||st.area!=='a')lv=333;
-      else if(st.ok)lv=st.ok==='y'?111:333;
+      if(st.area==='b')lv=595;
+      else if(st.kind==='n'||st.area!=='a')lv=353;
+      else if(st.ok)lv=st.ok==='y'?151:353;
     }
     show('s2',st.kind==='s'||st.kind==='n'); show('s3',st.kind==='s'&&st.area==='a');
     if(!lv){show('res',false);return;}
-    var half=(lv-55)/2;
-    document.getElementById('rt').textContent='예상 설계·신고비';
+    var h=(lv-50)/2,half=Math.floor(h)+'만'+(h%1?' 5천':'')+' 원';
+    document.getElementById('rt').textContent='예상 설계·신고비 (총액)';
     document.getElementById('rp').textContent=lv+'만 원';
-    document.getElementById('rv').textContent='부가세 포함';
+    document.getElementById('rv').textContent='부가세·현장 검토비 50만 원 포함';
     document.getElementById('rpath').innerHTML=
       '<div><span>① 사전 검토 (서류)</span><b>10만 원</b></div>'+
-      '<div><span>② 2차 검토 (현장)<br><small style="color:var(--sub);font-size:14px">55만 원에서 ①은 빠짐</small></span><b>45만 원</b></div>'+
-      '<div><span>③ 3차 계약 시<br><small style="color:var(--sub);font-size:14px">남은 금액의 절반</small></span><b>'+half+'만 원</b></div>'+
-      '<div><span>④ 구청 접수 전<br><small style="color:var(--sub);font-size:14px">남은 금액의 절반</small></span><b>'+half+'만 원</b></div>'+
+      '<div><span>② 2차 검토 (현장)<br><small style="color:var(--sub);font-size:14px">50만 원에서 ①은 빠짐</small></span><b>40만 원</b></div>'+
+      '<div><span>③ 3차 계약 시<br><small style="color:var(--sub);font-size:14px">남은 금액의 절반</small></span><b>'+half+'</b></div>'+
+      '<div><span>④ 구청 접수 전<br><small style="color:var(--sub);font-size:14px">남은 금액의 절반</small></span><b>'+half+'</b></div>'+
       '<div class="tot"><span>모두 합쳐</span><b>'+lv+'만 원</b></div>';
-    document.getElementById('rn').innerHTML=(lv===333&&st.kind==='s'&&st.area!=='m'?'넓이가 9평 이하이고 3번 조건이 모두 맞는 것으로 확인되면 111만 원이 될 수 있습니다.<br>':'')+'앞에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. 2차 검토일부터 30일 이내(조례가 아직 공포되지 않은 지역은 공포일부터 30일 이내)에 계약하시는 경우입니다.';
+    document.getElementById('rn').innerHTML=(lv===353&&st.kind==='s'&&st.area!=='m'?'넓이가 9평 이하이고 3번 조건이 모두 맞는 것으로 확인되면 151만 원이 될 수 있습니다.<br>':'')+'앞에서 낸 검토비는 다음 단계에서 빠지므로 따로 더 내는 돈이 아닙니다. 2차 검토일부터 30일 이내(조례가 아직 공포되지 않은 지역은 공포일부터 30일 이내)에 계약하시는 경우입니다.';
     show('res',true);
     document.getElementById('res').scrollIntoView({behavior:'smooth',block:'start'});
   }

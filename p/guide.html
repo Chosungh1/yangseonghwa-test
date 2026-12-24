@@ -175,6 +175,13 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 .pgtabs a[aria-current]{background:#fff;color:#16305c;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .nextlink{display:block;margin:18px 0 6px;padding:16px 18px;border:1.5px solid #16305c;border-radius:12px;text-decoration:none;color:#16305c;font-weight:700;font-size:15.5px}
 .nextlink small{display:block;font-weight:500;color:#51607a;font-size:13px;margin-top:3px}
+.card .v2dday span{background:var(--paper);box-shadow:none}
+.g3{display:grid;gap:10px;margin:14px 0 4px}
+.g3>div{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card)}
+.g3>div.on{border:2px solid var(--accent)}
+.g3 b{font-size:21px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums}.g3 .on b{color:var(--accent)}
+.g3 span{font-size:14.5px;line-height:1.5;color:var(--sub)}
+html body .pcta{margin:14px 0 6px}
 </style>
 <script src="v2.js" defer></script>
 </head>
@@ -182,7 +189,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 <header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="../">1분 확인</a><a href="../ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
 
 <main>
-<nav class="pgtabs" aria-label="안내 페이지"><a href="review.html">사전 검토 안내<small>서류 검토 · 샘플 결과표</small></a><a href="guide.html" aria-current="page">진행·비용 안내<small>단계별 비용과 등급 확인</small></a></nav>
+<nav class="pgtabs" aria-label="안내 페이지"><a href="review.html">사전 검토 안내<small>서류 검토 · 샘플 결과표</small></a><a href="guide.html" aria-current="page">진행·비용 안내<small>단계별 비용과 준비 서류</small></a></nav>
 
 
 <header class="top">
@@ -196,58 +203,24 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <li class="sep">여기까지 무료 · 아래부터 유료</li>
   <li><span class="fn">3</span><div><b>사전 검토</b><small>건축물대장·토지 서류를 열람해 서면으로 정리</small></div><em>1건 10만 원</em></li>
   <li><span class="fn">4</span><div><b>2차 검토</b><small>도면 확보·검토 후 현장 확인, 견적</small></div><em>50만 원</em></li>
-  <li><span class="fn">5</span><div><b>3차 설계·신고</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>151만 원~</em></li>
+  <li><span class="fn">5</span><div><b>3차 설계·신고</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>150만 원~</em></li>
 </ol>
 <p class="sub" style="margin:-10px 2px 0">설계·신고비는 <b>사전 검토비와 현장 검토비 50만 원이 들어 있는 총액</b>입니다. 앞 단계에서 내신 검토비는 다음 단계 금액에서 공제됩니다. 금액은 모두 부가세 포함입니다.</p>
 <section class="card">
   <h2>내 경우 얼마인가요</h2>
-  <p class="sub" style="margin-top:2px">금액을 누르면 어떤 경우가 해당하는지 볼 수 있습니다.</p>
-  <div class="calc">
-    <div class="cq"><span>등급</span><div class="opts" data-k="base"><button type="button" data-v="151" aria-pressed="false">151만 원</button><button type="button" data-v="353" aria-pressed="true">353만 원</button><button type="button" data-v="555" aria-pressed="false">555만 원</button></div></div>
-    <div class="tdesc" id="tdesc" aria-live="polite"></div>
-    <details class="tq4"><summary>잘 모르겠다면 질문 4개로 확인</summary>
-      <div class="q"><b>① 건물 종류</b> <small>건축물대장 맨 위 '주용도'</small>
-        <div class="ch" data-q="type"><label><input type="radio" name="q1" value="d"><span>단독주택</span></label><label><input type="radio" name="q1" value="g"><span>다가구주택</span></label><label><input type="radio" name="q1" value="s"><span>다세대주택</span></label><label><input type="radio" name="q1" value="e"><span>그 밖(상가주택 등)</span></label></div>
-        <div class="ch sub1" data-q="unit" hidden><span>다세대라면 → 건물(동) 전체의 주인이 한 명인가요?</span><label><input type="radio" name="q1b" value="solo"><span>예, 전 세대가 한 사람 소유</span></label><label><input type="radio" name="q1b" value="multi"><span>아니오, 세대마다 주인이 다름</span></label></div>
-      </div>
-      <div class="q"><b>② 무엇을 늘리거나 바꾸셨나요?</b> <small>해당하는 것 모두</small>
-        <div class="ck">
-          <label><input type="checkbox" data-g="s" data-n="옥상 창고·계단실" data-p="roof"><span>옥상에 창고·계단실을 올림</span></label>
-          <label><input type="checkbox" data-g="s" data-n="베란다 막음"><span>아래층 지붕 위(베란다)를 새시로 막음</span></label>
-          <label><input type="checkbox" data-g="s" data-n="발코니 막음" data-x="balc"><span>건물 밖으로 튀어나온 발코니를 막음</span></label>
-          <label><input type="checkbox" data-g="s" data-n="처마·캐노피" data-p="pub"><span>처마·캐노피·차양을 냄</span></label>
-          <label><input type="checkbox" data-g="s" data-n="마당 창고" data-p="pub"><span>마당에 작은 창고를 지음</span></label>
-          <label><input type="checkbox" data-g="s" data-n="1층 확장" data-p="pub"><span>1층을 앞이나 옆으로 늘림</span></label>
-          <label><input type="checkbox" data-g="n" data-n="사람이 지내는 옥탑방" data-p="roof"><span>옥상에 <b>사람이 지내는 방</b>을 올림</span></label>
-          <label><input type="checkbox" data-g="n" data-n="일조 때문에 비워 둔 테라스·옥상" data-x="sun" data-p="pub"><span>일조 때문에 물러난 층의 테라스·옥상을 막음</span></label>
-          <label><input type="checkbox" data-g="n" data-n="주택 일부를 가게로 씀"><span>주택 일부를 <b>가게·사무실로</b> 씀</span></label>
-          <label><input type="checkbox" data-g="c" data-n="가게·사무실을 주택으로 씀"><span>가게·사무실로 허가받은 곳을 <b>주택으로</b> 씀</span></label>
-          <label><input type="checkbox" data-g="c" data-n="방을 나눠 세대 수 늘림" data-x="hh"><span>방을 나눠 <b>세대(가구) 수를 늘림</b></span></label>
-          <div class="ch sub2" hidden><span>대장보다 몇 세대 늘었나요?</span><label><input type="radio" name="q2h" value="1"><span>1세대</span></label><label><input type="radio" name="q2h" value="2"><span>2세대 이상</span></label></div>
-          <label><input type="checkbox" data-g="c" data-n="건축물대장 없음"><span>건축물대장이 <b>아예 없음</b></span></label>
-        </div>
-      </div>
-      <div class="q"><b>③ 늘린 면적은 모두 합쳐서?</b>
-        <div class="ch"><label><input type="radio" name="q3" value="s"><span>약 9평(30㎡) 이하</span></label><label><input type="radio" name="q3" value="m"><span>30㎡ 넘고 100㎡ 이하</span></label><label><input type="radio" name="q3" value="b"><span>100㎡ 넘음</span></label><label><input type="radio" name="q3" value="u"><span>모르겠음</span></label></div>
-      </div>
-      <div class="q"><b>④ 땅과 소유</b>
-        <div class="ch"><span>늘린 부분이 도로·옆집 땅에 걸쳐 있을 수 있다</span><label><input type="radio" name="q4a" value="y"><span>예</span></label><label><input type="radio" name="q4a" value="n"><span>아니오</span></label><label><input type="radio" name="q4a" value="u"><span>모름</span></label></div>
-        <div class="ch"><span>건물 주인이 여러 명이다</span><label><input type="radio" name="q4b" value="y"><span>예</span></label><label><input type="radio" name="q4b" value="n"><span>아니오</span></label></div>
-      </div>
-      <div class="tres" id="tres" aria-live="polite">질문에 모두 답하시면 예상 등급이 나오고, 아래 금액에 바로 반영됩니다.</div>
-      <p class="tn">특별법 설계·신고 기준의 예상 등급입니다. 허가도면이 남아 있는지 등은 여기서 확인할 수 없어, 최종 등급은 2차 검토에서 확정합니다.</p>
-    </details>
-    <div class="psum" id="psum" aria-live="polite"></div>
-    <ul class="pnote">
-      <li><b>적용 기한</b> 이 금액은 <b>2027년 2월 28일까지 3차 계약을 하시는 건</b>에 적용합니다. 이후 금액은 업무량을 보고 다시 정합니다. 그날까지 2차 검토비를 내신 경우에는 공제 기한 안에 계약하시면 같은 금액을 적용합니다.</li>
-      <li><b>할인·추가 금액 없음</b> 등급 금액 그대로입니다. 다만 면적이 아주 큰 무허가 건물처럼 일이 크게 늘어나는 건은 2차 검토 후 별도 견적을 드립니다. 같은 동에서 여러 세대가 함께 의뢰하시면 2차 검토 후 별도 견적을 드립니다.</li>
-      <li><b>나누어 내기</b> 내시는 금액은 모두 합쳐 설계·신고비 그대로입니다. 설계·신고비에서 앞서 내신 검토비를 뺀 나머지를 3차 계약 시 절반, 구청 접수 전 절반으로 나누어 내십니다.</li>
-      <li><b>불승인 시</b> 건축위원회 심의에서 승인되지 않으면 설계·신고비 총액의 20%를 돌려드립니다. 자료를 내지 않으신 경우, 보완 요청을 이행하지 않으신 경우, 의뢰인 사정으로 취하하신 경우는 환불 대상이 아닙니다.</li>
-      <li><b>앞서 낸 검토비</b> 사전 검토비는 2차 검토비에 포함되어 1회 공제되고, 2차 검토비는 기한 안에 3차를 계약하시면 설계·신고비에서 전액 공제됩니다.</li>
-      <li>등급은 2차 검토 후 확정해 견적서로 드립니다.</li>
-    </ul>
-    <a class="pcta" href="cost.html">내 경우 바로 계산해 보기 →</a>
+  <p class="sub" style="margin-top:2px">설계·신고비는 세 가지입니다. 부가세와 현장 검토비 50만 원이 들어 있는 총액입니다.</p>
+  <div class="v2dday" style="margin-top:10px"><span><b>2027.2.28까지</b>계약하시는 건의 금액</span></div>
+  <div class="g3">
+    <div><b>150만 원</b><span>한 곳만 작게(9평 이하) 늘렸고, 허가받을 때 도면이 남아 있는 단독·다가구주택</span></div>
+    <div class="on"><b>350만 원</b><span>두세 곳을 늘렸거나, 9평 넘게 늘렸거나, 땅 경계 확인이 필요하거나, 다세대주택인 경우</span></div>
+    <div><b>550만 원</b><span>네 곳 이상, 30평 넘게 늘림, 세대를 둘 이상 늘림, 건축물대장이 없는 무허가 건물</span></div>
   </div>
+  <a class="pcta" href="cost.html">내 경우 바로 계산해 보기 →</a>
+  <ul class="pnote">
+    <li><b>적용 기한</b> 이 금액은 <b>2027년 2월 28일까지 3차 계약을 하시는 건</b>에 적용합니다. 이후 금액은 업무량을 보고 다시 정합니다.</li>
+    <li><b>할인·추가 금액 없음</b> 등급 금액 그대로입니다. 다만 면적이 아주 큰 무허가 건물처럼 일이 크게 늘어나는 건은 2차 검토 후 별도 견적을 드립니다.</li>
+    <li>등급은 2차 검토 후 확정해 견적서로 드립니다. 자세한 조건과 나누어 내는 방법은 아래 <b>비용</b>, <b>결제와 환불</b>에 있습니다.</li>
+  </ul>
 </section>
 <h2 class="flowtitle" style="margin:6px 0 -8px">자세한 내용</h2>
 
@@ -263,7 +236,7 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <p class="note">사전 검토는 주소, 늘리거나 바꾼 부분, 지은 시기, 건물 사진, 이행강제금 고지서(있다면) 다섯 가지를 받고 결제를 확인한 뒤 시작합니다. 1차 안내에서는 건축물대장 기본 정보만 확인합니다.</p>
 </details>
 
-<details class="card more">
+<details class="card more" id="price">
   <summary><h2>비용</h2></summary>
   <p class="sub">아래 금액은 모두 부가세 포함입니다.</p>
 
@@ -329,28 +302,28 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   <div class="plans three">
     <div class="plan">
       <div class="pt">한 곳 · 소규모</div>
-      <div class="pp">151만 원<small>부가세 포함</small></div>
+      <div class="pp">150만 원<small>부가세 포함</small></div>
       <p>아래 조건을 모두 갖춘 경우</p>
       <div class="pf">위반 1곳 · 합계 30㎡ 이하 · 허가도면이 남아 있음 · 대지 경계·소유 문제 없음 · 세대(가구) 수 늘지 않음 · 주차·소방 보완이 필요 없음 · 다세대 등 집합건물이 아님<br>예: 단독·다가구의 옥탑 1곳, 베란다 1곳</div>
     </div>
     <div class="plan best">
       <div class="pt">여러 곳 · 경계 확인</div>
-      <div class="pp">353만 원<small>부가세 포함</small></div>
+      <div class="pp">350만 원<small>부가세 포함</small></div>
       <p>아래 중 하나에 해당하는 경우</p>
-      <div class="pf">① 위반 2~3곳<br>② 합계 30㎡ 초과~100㎡ 이하<br>③ 대지 경계 확인이 필요함<br>④ 세대(가구)가 1세대 늘어남<br>⑤ 주차·소방 보완이 필요함<br>⑥ 다세대 등 집합건물 — 세대 안 1곳이라도 353만 원부터<br>⑦ 집합건물 공용부분(옥상 등)을 막음 — 구분소유자 결의서는 의뢰인이 준비</div>
+      <div class="pf">① 위반 2~3곳<br>② 합계 30㎡ 초과~100㎡ 이하<br>③ 대지 경계 확인이 필요함<br>④ 세대(가구)가 1세대 늘어남<br>⑤ 주차·소방 보완이 필요함<br>⑥ 다세대 등 집합건물 — 세대 안 1곳이라도 350만 원부터<br>⑦ 집합건물 공용부분(옥상 등)을 막음 — 구분소유자 결의서는 의뢰인이 준비</div>
     </div>
     <div class="plan">
       <div class="pt">무허가 · 세대 증가 등</div>
-      <div class="pp">555만 원<small>부가세 포함</small></div>
+      <div class="pp">550만 원<small>부가세 포함</small></div>
       <p>아래 중 하나에 해당하는 경우</p>
       <div class="pf">① 위반 4곳 이상<br>② 합계 100㎡ 초과<br>③ 세대(가구)가 2세대 이상 늘어남<br>④ 도면이 없음(대장이 없는 무허가 건물)<br>⑤ 이웃 땅·도로 침범이 확인되어 해소가 필요함<br>※ 면적이 아주 큰 무허가 건물처럼 일이 크게 늘어나는 건은 2차 검토 후 별도 견적을 드립니다.</div>
     </div>
   </div>
-  <p class="sub" style="margin-top:8px">위의 <b>질문 4개로 확인</b>에서 예상 등급을 볼 수 있습니다.</p>
+  <p class="sub" style="margin-top:8px"><a href="cost.html" style="color:var(--accent);font-weight:600;text-decoration:none">비용 계산기</a>에서 예상 등급을 볼 수 있습니다.</p>
   <ul>
     <li>이 금액은 <b>2027년 2월 28일까지 3차 계약을 하시는 건</b>에 적용합니다. 이후 금액은 업무량을 보고 다시 정합니다. 그날까지 2차 검토비를 내신 경우에는 공제 기한 안에 계약하시면 같은 금액을 적용합니다.</li>
     <li><b>할인과 추가 금액은 없습니다.</b> 도면이 없는 경우, 면적이 넓은 경우, 방화·피난 보완이 필요한 경우도 등급 금액에 포함됩니다. 다만 면적이 아주 큰 무허가 건물처럼 일이 크게 늘어나는 건은 2차 검토 후 별도 견적을 드립니다.</li>
-    <li>가게·사무실로 허가받은 곳을 주택으로 쓰는 경우는 별도 등급 없이 일의 양으로 정합니다. 해당 지역 조례가 아직 공포되지 않았으면 주차 기준을 확정할 수 없어 353만 원 기준으로 안내드리고, 공포 후 보완이 필요 없는 것으로 확인되면 151만 원으로 조정합니다.</li>
+    <li>가게·사무실로 허가받은 곳을 주택으로 쓰는 경우는 별도 등급 없이 일의 양으로 정합니다. 해당 지역 조례가 아직 공포되지 않았으면 주차 기준을 확정할 수 없어 350만 원 기준으로 안내드리고, 공포 후 보완이 필요 없는 것으로 확인되면 150만 원으로 조정합니다.</li>
     <li>같은 동에서 여러 세대가 함께 의뢰하시면 2차 검토 후 별도 견적을 드립니다.</li>
     <li>심의·현장 확인에 따른 보완 대응은 2회까지 설계·신고비에 포함됩니다.</li>
     <li>소방·방화·피난 보완이 필요한지는 2차 검토에서 확인해 알려 드립니다.</li>
@@ -366,15 +339,15 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
   </ul>
 </details>
 
-<details class="card more">
+<details class="card more" id="pay">
   <summary><h2>결제와 환불</h2></summary>
   <div class="tw"><table>
-    <tr><th>단계</th><th>내용</th><th class="won">151만 원 건</th><th class="won">353만 원 건</th><th class="won">555만 원 건</th></tr>
-    <tr><td><b>① 사전 검토</b></td><td data-l="내용">서류 검토 결과표</td><td class="won" data-l="151만 원 건">10만</td><td class="won" data-l="353만 원 건">10만</td><td class="won" data-l="555만 원 건">10만</td></tr>
-    <tr><td><b>② 2차 검토</b></td><td data-l="내용">현장 검토 50만 원에서 사전 검토비를 뺀 금액</td><td class="won" data-l="151만 원 건">40만</td><td class="won" data-l="353만 원 건">40만</td><td class="won" data-l="555만 원 건">40만</td></tr>
-    <tr><td><b>③ 3차 계약 시</b></td><td data-l="내용">착수금. 입금 확인 후 실측과 도면 작업을 시작합니다. (남은 금액의 절반)</td><td class="won" data-l="151만 원 건">50만 5천</td><td class="won" data-l="353만 원 건">151만 5천</td><td class="won" data-l="555만 원 건">252만 5천</td></tr>
-    <tr><td><b>④ 구청 접수 전</b></td><td data-l="내용">도면과 서류를 확인하신 뒤 납부. 결제 확인 후 접수합니다. (남은 금액의 절반)</td><td class="won" data-l="151만 원 건">50만 5천</td><td class="won" data-l="353만 원 건">151만 5천</td><td class="won" data-l="555만 원 건">252만 5천</td></tr>
-    <tr><td><b>모두 합쳐</b></td><td data-l="내용">설계·신고비 그대로</td><td class="won" data-l="151만 원 건"><b>151만</b></td><td class="won" data-l="353만 원 건"><b>353만</b></td><td class="won" data-l="555만 원 건"><b>555만</b></td></tr>
+    <tr><th>단계</th><th>내용</th><th class="won">150만 원 건</th><th class="won">350만 원 건</th><th class="won">550만 원 건</th></tr>
+    <tr><td><b>① 사전 검토</b></td><td data-l="내용">서류 검토 결과표</td><td class="won" data-l="150만 원 건">10만</td><td class="won" data-l="350만 원 건">10만</td><td class="won" data-l="550만 원 건">10만</td></tr>
+    <tr><td><b>② 2차 검토</b></td><td data-l="내용">현장 검토 50만 원에서 사전 검토비를 뺀 금액</td><td class="won" data-l="150만 원 건">40만</td><td class="won" data-l="350만 원 건">40만</td><td class="won" data-l="550만 원 건">40만</td></tr>
+    <tr><td><b>③ 3차 계약 시</b></td><td data-l="내용">착수금. 입금 확인 후 실측과 도면 작업을 시작합니다. (남은 금액의 절반)</td><td class="won" data-l="150만 원 건">50만</td><td class="won" data-l="350만 원 건">150만</td><td class="won" data-l="550만 원 건">250만</td></tr>
+    <tr><td><b>④ 구청 접수 전</b></td><td data-l="내용">도면과 서류를 확인하신 뒤 납부. 결제 확인 후 접수합니다. (남은 금액의 절반)</td><td class="won" data-l="150만 원 건">50만</td><td class="won" data-l="350만 원 건">150만</td><td class="won" data-l="550만 원 건">250만</td></tr>
+    <tr><td><b>모두 합쳐</b></td><td data-l="내용">설계·신고비 그대로</td><td class="won" data-l="150만 원 건"><b>150만</b></td><td class="won" data-l="350만 원 건"><b>350만</b></td><td class="won" data-l="550만 원 건"><b>550만</b></td></tr>
   </table></div>
   <ul>
     <li>금액은 모두 부가세 포함이며, 사전 검토와 2차 검토를 거친 경우의 예입니다. 2차 검토비는 검토일로부터 30일 이내(조례가 공포되지 않은 지역은 공포일부터 30일 이내)에 3차를 계약하셔야 공제됩니다.</li>
@@ -457,59 +430,8 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 
 </main>
 <script>
-(function(){
-  var st={base:353};
-  var TD={151:['151만 원에 해당하는 경우',['위반(허가 없이 늘리거나 바꾼 곳)이 1곳','늘린 면적 합계 30㎡(약 9평) 이하','허가받을 때 도면이 남아 있음','대지 경계·소유 문제가 없음','세대(가구) 수가 늘지 않음','주차·소방 보완이 필요 없음','다세대 등 집합건물이 아님'],'위 조건을 모두 갖춰야 합니다. 예: 단독·다가구의 옥탑 1곳, 베란다 1곳'],
-    353:['353만 원에 해당하는 경우',['위반이 2~3곳','늘린 면적 합계 30㎡ 초과~100㎡ 이하','대지 경계 확인이 필요함','세대(가구)가 1세대 늘어남','주차·소방 보완이 필요함','다세대 등 집합건물(세대 안 1곳이라도)','집합건물 공용부분(옥상 등)을 막음 — 구분소유자 결의서는 의뢰인이 준비'],'하나라도 해당하면 353만 원입니다. 555만 원 조건에 걸리면 555만 원입니다.'],
-    555:['555만 원에 해당하는 경우',['위반이 4곳 이상','늘린 면적 합계 100㎡ 초과','세대(가구)가 2세대 이상 늘어남','도면이 없음(대장이 없는 무허가 건물)','이웃 땅·도로 침범이 확인되어 해소가 필요함'],'하나라도 해당하면 555만 원입니다. 면적이 아주 큰 무허가 건물처럼 일이 크게 늘어나는 건은 2차 검토 후 별도 견적을 드립니다.']};
-  function desc(){var d=TD[st.base];document.getElementById('tdesc').innerHTML='<details><summary><span>'+d[0]+' 보기</span></summary><ul>'+d[1].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(d[2]?'<div class="x">'+d[2]+'</div>':'')+'</details>';}
-  function draw(){
-    desc();
-    document.getElementById('psum').innerHTML='<span>설계·신고비</span><b>'+st.base+'만 원</b><small>부가세·현장 검토비 50만 원 포함 총액</small>';
-  }
-  document.querySelectorAll('.calc .opts').forEach(function(g){
-    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
-      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
-      st[g.dataset.k]=+b.dataset.v;draw()})});
-  function setBase(v){var g=document.querySelector('.calc .opts[data-k="base"]');g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',+x.dataset.v===v?'true':'false')});st.base=v;draw();}
-  var box=document.querySelector('.tq4');
-  function val(n){var e=box.querySelector('input[name="'+n+'"]:checked');return e?e.value:null}
-  function judge(){
-    var t=val('q1'),u=val('q1b'),ar=val('q3'),bd=val('q4a'),ow=val('q4b'),hh=val('q2h');
-    box.querySelector('.sub1').hidden=(t!=='s');
-    var ck=[].slice.call(box.querySelectorAll('.ck input[type="checkbox"]:checked')),out=document.getElementById('tres');
-    var hasHH=ck.some(function(c){return c.dataset.x==='hh'});
-    box.querySelector('.sub2').hidden=!hasHH;
-    if(!t||(t==='s'&&!u)||!ck.length||!ar||!bd||!ow||(hasHH&&!hh)){out.innerHTML='질문에 모두 답하시면 예상 등급이 나오고, 아래 금액에 바로 반영됩니다.';return;}
-    var hi=[],mid=[],notes=[],ms=(t==='s');
-    var roof=ck.filter(function(c){return c.dataset.p==='roof'}),pub=ck.filter(function(c){return c.dataset.p==='pub'});
-    var n=ck.filter(function(c){return c.dataset.x!=='hh'}).length+(hasHH?1:0);
-    if(ck.some(function(c){return c.dataset.n==='건축물대장 없음'}))hi.push('건축물대장이 없음 — 도면이 없는 무허가 건물');
-    if(ms&&u==='multi'&&roof.length)mid.push('다세대 옥상을 막음(세대마다 주인이 다름) — 공용부분 변경 결의서(구분소유자·의결권 각 3분의 2 이상)를 의뢰인이 준비하셔야 합니다');
-    if(hasHH&&hh==='2')hi.push('세대(가구)가 2세대 이상 늘어남');
-    if(n>=4)hi.push('위반이 4곳 이상');
-    if(ar==='b')hi.push('늘린 면적 합계가 100㎡ 넘음');
-    if(n>=2&&n<=3)mid.push('위반이 '+n+'곳');
-    if(ar==='m')mid.push('늘린 면적 합계 30㎡ 초과~100㎡ 이하');
-    if(ar==='u')mid.push('늘린 면적을 아직 모름 — 30㎡ 이하로 확인되면 151만 원이 될 수 있습니다');
-    if(hasHH&&hh==='1')mid.push('세대(가구)가 1세대 늘어남');
-    if(bd!=='n')mid.push(bd==='y'?'늘린 부분이 도로·옆집 땅에 걸쳐 있을 수 있음 — 경계 확인 필요(침범이 확인되면 555만 원)':'땅 경계를 아직 모름 — 경계 확인 필요');
-    if(pub.length)mid.push(pub.map(function(c){return c.dataset.n}).join('·')+' — 외벽·대지에 걸친 공사라 경계 확인이 필요');
-    if(ms&&u==='solo'&&roof.length)mid.push('다세대 옥상(동 전체 한 사람 소유) — 전 세대 소유 증빙, 어느 세대에 넣을지 정리 필요');
-    if(ms)mid.push('다세대(집합건물) — 대장 전유부·표제부 정리와 지분 확인이 따라붙어 353만 원부터입니다');
-    if(ow==='y')mid.push(ms?'우리 세대 주인이 여러 명':'건물 주인이 여러 명');
-    if(ck.some(function(c){return c.dataset.n==='가게·사무실을 주택으로 씀'})){mid.push('가게·사무실을 주택으로 씀 — 주차·소방 보완 여부에 따라 정하며, 보완이 필요 없으면 151만 원이 될 수 있습니다');}
-    var lv,why;
-    if(hi.length){lv=555;why=hi;}else if(mid.length){lv=353;why=mid;}else{lv=151;why=['위반 1곳, 30㎡ 이하, 땅·소유 문제 없음'];notes.push('허가받을 때 도면이 남아 있어야 151만 원입니다. 도면이 없으면 353만 원 이상이 됩니다.');}
-    if(ck.some(function(c){return c.dataset.x==='balc'}))notes.push('튀어나온 발코니를 기준에 맞게 확장한 경우는 위반이 아닐 수 있습니다. 사전 검토로 먼저 확인해 보세요.');
-    if(ck.some(function(c){return c.dataset.x==='sun'}))notes.push('일조 기준 때문에 비워 둔 공간이라, 특별법 심의에서 일조 영향을 판단받습니다.');
-    if(ms)notes.push('다세대는 세대 전용면적 85㎡ 이하가 대상이며, 사용승인을 받지 못한 증축 부분도 그 세대 면적에 포함해 따집니다.');
-    out.innerHTML='<div class="lv">예상 등급: '+lv+'만 원</div><ul>'+why.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+notes.map(function(x){return '<div class="nt">※ '+x+'</div>'}).join('');
-    setBase(lv);
-  }
-  box.addEventListener('change',judge);
-  draw();
-})();
+(function(){function op(){var e=location.hash&&document.querySelector(location.hash);if(e&&e.tagName==='DETAILS'){e.open=true;e.classList.add('v2show');setTimeout(function(){e.scrollIntoView({block:'start'})},60)}}
+addEventListener('hashchange',op);document.addEventListener('DOMContentLoaded',function(){op();var a=document.querySelector('.v2nav a[href="cost.html"]');if(a){a.href='cost.html';a.setAttribute('aria-current','page')}});})();
 </script>
 </body>
 </html>

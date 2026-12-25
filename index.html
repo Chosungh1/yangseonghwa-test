@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <script>(function(){var q=location.search,t=/(^|[?&])dark\b/.test(q)?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(t==='dark'&&/^(\.\/|[a-z-]+\.html)/.test(h)&&h.indexOf('?')<0)a.setAttribute('href',h.replace(/(#.*)?$/,'?'+t+'$1'));});});})();</script>
 
-<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>우리 집 양성화 대상 확인</title>
 <meta name="claude:search" content="위반건축물 양성화 특별법(특정건축물 정리에 관한 특별조치법) 대상 여부를 일곱 가지 질문으로 간이 확인하는 한국어 자가진단 페이지. 건물 유형, 완공 시점, 주거 비율, 면적, 위반 내용, 대지 권리, 대지 경계를 고르면 결과와 이유가 바로 나오고 건축사사무소 문의 연락처가 함께 표시된다. 남색과 주황색의 단정한 체크리스트 도구.">
 <meta name="description" content="옥탑·베란다 등 위반건축물이 양성화 특별법 대상인지 일곱 가지 질문으로 1분 만에 확인하세요. 무료, 연락처 입력 없음.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="우리 집, 양성화 대상일까요? 1분 무료 확인">
 <meta property="og:description" content="옥탑·베란다 등 위반건축물이 양성화 특별법 대상인지 일곱 가지 질문으로 확인하세요. 신고 2026.12.17 ~ 2028.6.16 | 건축사 조성현">
-<meta name="theme-color" content="#f3f5f9">
+<meta name="theme-color" content="#f5f5f7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -49,9 +49,12 @@ button{font:inherit}
 .flow li.sep{display:block;padding:7px 0;text-align:center;font-size:13px;font-weight:700;color:var(--sub);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
 .flowtitle{font-size:20px;font-weight:900;margin:0 0 10px}
 </style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="v2.css">
+<script src="v2.js" defer></script>
 </head>
 <body>
-<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./" aria-current="page">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
+<header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="./" aria-current="page">1분 확인</a><a href="ordinance.html">우리 동네 조례</a><a href="p/cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
 
 <main>
 
@@ -107,7 +110,7 @@ button{font:inherit}
 
 <section class="q" id="q5"><h2><b>5</b>어떤 위반인가요?</h2><p class="hint">해당하는 것을 모두 고르세요. 결과에는 영향이 없고, 문의할 때 함께 전달됩니다.</p>
 <div class="opts" data-k="viol" data-multi="1">
-<button type="button" data-v="옥탑 증축">옥탑 증축</button><button type="button" data-v="베란다·발코니 확장">베란다·발코니 확장</button><button type="button" data-v="방 쪼개기(가구 수 증가)">방 쪼개기</button><button type="button" data-v="용도 변경(상가를 집으로)">상가를 집으로 사용</button><button type="button" data-v="기타">기타</button></div></section>
+<button type="button" data-v="옥탑 증축">옥탑 증축</button><button type="button" data-v="베란다·발코니 확장">베란다·발코니 확장</button><button type="button" data-v="방 쪼개기(가구 수 증가)">방 쪼개기·가구 수 늘림</button><button type="button" data-v="용도 변경(상가를 집으로)">상가를 집으로 사용</button><button type="button" data-v="창고·데크 등 부속 건물">창고·데크 등 부속 건물</button><button type="button" data-v="기타">기타</button></div></section>
 
 <section class="q" id="q6"><h2><b>6</b>건물이 선 땅은 누구 것인가요?</h2><p class="hint">신고하려면 대지의 소유권이나 사용할 권리를 증명해야 합니다.</p>
 <div class="opts" data-k="land">
@@ -121,6 +124,14 @@ button{font:inherit}
 <input id="region" list="regions" type="text" placeholder="예: 양평군, 이천시, 구로구" autocomplete="off" aria-label="시군구" style="width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)">
 <datalist id="regions"></datalist>
 <p id="regionMsg" style="margin:8px 0 0;font-size:15px;color:var(--sub)"></p></section>
+
+<section class="q" id="q9"><h2><b>9</b>건물 소유자이신가요? <span style="font-size:14px;font-weight:500;color:var(--sub)">(선택)</span></h2><p class="hint">결과에는 영향이 없고, 문의할 때 함께 전달됩니다. 신고는 건축주 또는 소유자 명의로 합니다.</p>
+<div class="opts" data-k="who">
+<button type="button" data-v="소유자 본인">소유자 본인</button><button type="button" data-v="소유자의 가족">소유자의 가족</button><button type="button" data-v="세입자">세입자</button><button type="button" data-v="매수 예정">매수 예정</button></div></section>
+
+<section class="q" id="q10"><h2><b>10</b>위반건축물로 적발된 적이 있나요? <span style="font-size:14px;font-weight:500;color:var(--sub)">(선택)</span></h2><p class="hint">결과에는 영향이 없고, 문의할 때 함께 전달됩니다. 가장 가까운 것 하나를 고르세요.</p>
+<div class="opts" data-k="caught">
+<button type="button" data-v="건축물대장에 위반건축물로 표시됨">건축물대장에 위반건축물로 표시됨</button><button type="button" data-v="이행강제금을 낸 적 있음">이행강제금을 낸 적 있음</button><button type="button" data-v="적발된 적 없음">적발된 적 없음</button><button type="button" data-v="모름">모르겠어요</button></div></section>
 
 <style>
 .result{border-radius:16px;padding:20px 20px 22px;border:2px solid var(--line);background:var(--card)}
@@ -136,7 +147,7 @@ button{font:inherit}
 <section class="result" id="result" aria-live="polite">
   <span class="tag" id="rtag">결과</span>
   <h2 id="rtitle">질문에 답하면 결과가 여기에 나옵니다.</h2>
-  <ul id="rlist"><li>1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다.</li></ul>
+  <ul id="rlist"><li>1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다. 5번과 선택 질문은 문의할 때 함께 전달되는 안내용입니다.</li></ul>
   <p class="note" id="rnote"></p>
 </section>
 
@@ -154,7 +165,7 @@ button{font:inherit}
 </style>
 <section class="ask">
   <h2>더 궁금하거나 신고를 맡기려면</h2>
-  <p>건물마다 조건이 다릅니다. 위에서 고른 내용과 건물 상황을 알려 주시면 대상 가능성과 절차를 <strong>무료로 1차 안내</strong>해 드립니다. 건축물대장 전체와 토지 조건까지 열람하는 정밀 검토는 사전 검토(유료, 계약 시 차감)로 진행합니다.</p>
+  <p>건물마다 조건이 다릅니다. 위에서 고른 내용과 건물 상황을 알려 주시면 대상 가능성과 절차를 <strong>무료로 1차 안내</strong>해 드립니다. 건축물대장 전체와 토지 조건까지 열람하는 정밀 검토는 사전 검토(유료, 다음 단계 금액에서 공제)로 진행합니다.</p>
   <p>이 단계에서는 구청에 아무것도 제출하지 않습니다.</p>
   <div class="contact">
     <a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener" class="kakao" id="kakao"><small>고른 내용이 자동 복사됩니다 · 채팅창에 붙여 넣기</small><strong>카카오톡으로 문의하기</strong></a>
@@ -173,9 +184,9 @@ button{font:inherit}
     <li class="sep">여기까지 무료 · 구청에는 아무것도 제출하지 않습니다</li>
     <li><span class="fn">3</span><div><b>사전 검토</b><small>건축물대장·토지 서류를 열람해 서면으로 정리</small></div><em>유료</em></li>
     <li><span class="fn">4</span><div><b>2차 검토</b><small>화상 또는 현장에서 건물 확인, 견적</small></div><em>유료</em></li>
-    <li><span class="fn">5</span><div><b>신고 대행</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>유료</em></li>
+    <li><span class="fn">5</span><div><b>양성화 설계·신고</b><small>도면·현장조사서 작성, 접수, 사용승인까지</small></div><em>유료</em></li>
   </ol>
-  <p style="margin:10px 2px 0;font-size:14px;color:var(--sub)">앞 단계에서 내신 검토비는 다음 단계 금액에서 공제됩니다. 비용은 1차 안내 때 건물에 맞춰 알려 드립니다.</p>
+  <p style="margin:10px 2px 0;font-size:14px;color:var(--sub)">앞 단계에서 내신 검토비는 다음 단계 금액에서 공제됩니다. 비용은 <a href="p/guide.html">진행·비용 안내</a>에서 확인하실 수 있습니다.</p>
 </section>
 
 
@@ -206,6 +217,21 @@ button{font:inherit}
   <details><summary>우리 동네는 기준이 다른가요?</summary>
     <p>단독주택 면적(165㎡→최대 330㎡)과 주차장 비용은 시·군·구 조례로 달라질 수 있습니다. <a href="ordinance.html">우리 동네 조례 현황</a>에서 주소로 확인하세요.</p>
   </details>
+  <details><summary>2024년 이후에 늘린 부분도 되나요?</summary>
+    <p>이번 특별법은 2023년 12월 31일 당시 사실상 완공된 부분만 대상입니다. 그 뒤에 늘리거나 바꾼 부분은 이번 신고에 넣을 수 없고, 건축법에 따른 일반 절차로 따로 검토해야 합니다.</p>
+  </details>
+  <details><summary>언제 지었는지는 어떻게 증명하나요?</summary>
+    <p>연도별 항공사진, 재산세 부과 내역, 전기·수도 사용 기록, 공사 계약서와 영수증, 날짜가 남은 사진 등이 근거가 될 수 있습니다. 어떤 자료를 인정할지는 시·군·구가 판단하므로 여러 자료를 함께 준비하는 것이 안전합니다.</p>
+  </details>
+  <details><summary>주차장이 없어도 되나요?</summary>
+    <p>면적만 늘린 경우에는 주차장을 더 만들 의무가 없습니다. 다만 허가 없이 세대·가구 수를 늘렸거나, 근린생활시설로 허가받고 주택으로 쓰는 경우에는 주차장을 설치하거나 비용을 내야 합니다. 이 부분은 시·군·구 조례로 줄이거나 면제할 수 있어 지역마다 다릅니다.</p>
+  </details>
+  <details><summary>신고하면 오히려 단속되지 않을까요?</summary>
+    <p>특별법은 위반건축물을 정리할 기회를 주는 제도입니다. 다만 신고 내용을 검토하는 과정에서 위반 사항이 확인되면 관련 부서로 넘어갈 수 있으므로, 신고 전에 대상 여부와 쟁점을 먼저 확인하고 내는 것이 좋습니다.</p>
+  </details>
+  <details><summary>세움터로 직접 낼 수 있나요?</summary>
+    <p>시행령에 세움터(전자 시스템)로 제출할 수 있다고 정해져 있습니다. 다만 신고서에 붙이는 설계도서와 현장조사서는 건축사가 작성해야 합니다.</p>
+  </details>
 </section>
 
 <footer class="fine">
@@ -214,6 +240,7 @@ button{font:inherit}
     <li>「특정건축물 정리에 관한 특별조치법」(법률 제21820호)에 공개된 대상 기준으로 만든 간이 확인입니다. 법적 효력이 있는 판정이 아닙니다.</li>
     <li>실제 사용승인에는 제외 구역 해당 여부, 구조 안전, 방화·위생, 도로 기준, 지자체 조례, 건축위원회 심의가 더 적용됩니다.</li>
     <li>건축사 조성현 · 조성현미디어랩&amp;건축사사무소 · 전화 031-773-3311</li>
+    <li><a href="p/terms.html">이용약관</a> · <a href="p/privacy.html">개인정보처리방침</a> · <a href="p/cost.html">비용</a></li>
   </ul>
 </footer>
 
@@ -221,7 +248,7 @@ button{font:inherit}
 <script src="ordinance-data.js"></script>
 <script>
 (function(){
-  var st={type:null,built:null,resi:null,area:null,land:null,bnd:null,viol:[],region:null};
+  var st={type:null,built:null,resi:null,area:null,land:null,bnd:null,viol:[],region:null,who:null,caught:null};
   var ORD={};(window.ORD_DATA||[]).forEach(function(d){ORD[d.k]=d});
   var areaOpts={
     dasedae:{hint:"다세대주택은 한 세대의 전용면적이 기준입니다.",o:[["in","세대당 전용 85㎡ 이하 (약 25평)"],["over","85㎡ 초과"],["unknown","모르겠어요"]]},
@@ -271,6 +298,7 @@ button{font:inherit}
     if(pre&&st.area!=="mid")info.push("참고 · "+st.region+": "+preTxt+". 조례는 단독주택 면적과 주차장 기준에 영향을 주며, "+preTail);
     if(st.area==="mid"){
       if(R&&R.st==="공포"&&/330/.test(R.area))ok.push(st.region+" 조례로 단독주택 330㎡까지 대상입니다.");
+      else if(R&&R.st==="공포")chk.push(st.region+" 조례에는 단독주택 면적 확대(330㎡)가 없어 지금은 165㎡ 기준입니다.");
       else if(pre)chk.push(st.region+": "+preTxt+" (단독주택 330㎡ 이하 예정). 지금은 165㎡ 기준이며, "+preTail);
       else if(st.region)chk.push(st.region+"은(는) 아직 조례가 없어 지금은 165㎡ 기준입니다. 조례가 나온 뒤 신고하는 것이 유리합니다.");
       else chk.push("단독주택 165㎡ 초과 330㎡ 이하는 해당 지자체 조례가 허용해야 대상입니다. 8번에서 지역을 고르면 바로 확인됩니다.");
@@ -296,15 +324,15 @@ button{font:inherit}
     var need=["type","built","resi","area","land","bnd"],left=need.filter(function(k){return !st[k]}).length;
     var j=judge(),r=$("result"),cls="",tag,title,items,note="";
     if(j.no.length){cls="no";tag="대상 아님 가능성";title="이번 특별법의 대상이 아닐 가능성이 큽니다.";items=j.no;note="예외나 다른 합법화 방법이 있을 수 있습니다. 포기하기 전에 한 번 문의해 보세요."}
-    else if(left){tag="남은 질문 "+left+"개";title="질문에 답하면 결과가 여기에 나옵니다.";items=j.ok.concat(j.chk,j.info);if(!items.length)items=["1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다."]}
+    else if(left){tag="남은 질문 "+left+"개";title="질문에 답하면 결과가 여기에 나옵니다.";items=j.ok.concat(j.chk,j.info);if(!items.length)items=["1, 2, 3, 4, 6, 7번 질문이 결과를 정합니다. 5번과 선택 질문은 문의할 때 함께 전달되는 안내용입니다."]}
     else if(j.chk.length){cls="warn";tag="추가 확인 필요";title="대상일 수 있습니다. 몇 가지를 더 확인해야 합니다.";items=j.chk.concat(j.info);note="아래 연락처로 고른 내용을 알려 주시면 건축사가 확인해 드립니다."}
-    else{cls="ok";tag="대상 가능성 높음";title="양성화 대상일 가능성이 높습니다.";items=j.ok.concat(j.info);note="구조 안전, 제외 구역 등은 현장과 서류로 최종 확인합니다. 신고는 2026년 12월 17일부터 받습니다."}
+    else{cls="ok";tag="대상 가능성 높음";title="양성화 대상일 가능성이 높습니다.";items=j.ok.concat(j.info);note="구조 안전, 제외 구역 등은 현장과 서류로 최종 확인합니다. 신고 기간은 2026년 12월 17일부터 2028년 6월 16일까지입니다."}
     r.className="result"+(cls?" "+cls:"");$("rtag").textContent=tag;$("rtitle").textContent=title;$("rnote").textContent=note;
     var ul=$("rlist");ul.innerHTML="";items.forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li)});
   }
   function summary(){
     return ["[양성화 1차 문의]","건물 유형: "+(label.type[st.type]||"미응답"),"완공 시점: "+(label.built[st.built]||"미응답"),"주거 비율: "+(label.resi[st.resi]||"미응답"),
-      "면적: "+areaLabel(),"위반 내용: "+(st.viol.length?st.viol.join(", "):"미응답"),"대지: "+(label.land[st.land]||"미응답"),"대지 경계: "+(label.bnd[st.bnd]||"미응답"),"지역: "+(st.region||"미응답"),
+      "면적: "+areaLabel(),"위반 내용: "+(st.viol.length?st.viol.join(", "):"미응답"),"대지: "+(label.land[st.land]||"미응답"),"대지 경계: "+(label.bnd[st.bnd]||"미응답"),"지역: "+(st.region||"미응답"),"문의자: "+(st.who||"미응답"),"적발 여부: "+(st.caught||"미응답"),
       "간이 결과: "+$("rtag").textContent,"건물 주소: ","연락 가능한 시간: "].join("\n");
   }
   document.querySelectorAll(".opts").forEach(function(b){b.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});bind(b)});

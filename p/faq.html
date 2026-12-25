@@ -185,49 +185,99 @@ html body .pcta{margin:14px 0 6px}
 </style>
 <script src="v2.js" defer></script>
 <style>
-.fqs{display:grid;gap:10px}
-details.fq{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0;margin:0;scroll-margin-top:84px}
-details.fq summary{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:17px 18px;cursor:pointer;font-weight:700;font-size:17px;line-height:1.45;letter-spacing:-.02em}
-details.fq summary::-webkit-details-marker{display:none}
-details.fq summary::before{content:none}
-details.fq summary::after{content:"+";margin-left:auto;font-size:22px;line-height:1.1;font-weight:500;color:var(--sub);flex:none}
-details.fq[open] summary::after{content:"–"}
-details.fq summary i{font-style:normal;color:var(--accent);font-weight:800;min-width:20px;flex:none}
-details.fq>div{padding:0 18px 18px 50px}
-details.fq p{margin:0 0 8px;font-size:16px;line-height:1.7;color:var(--sub)}
-details.fq p.a{color:var(--ink);font-weight:700}
-details.fq a{color:var(--accent);font-weight:600;text-decoration:none;white-space:nowrap}
+.a3{--t:#1d1d1f;--g:#6e6e73;--b:#0071e3;--h:#e3e3e8}
+html body main.a3{gap:16px}
+.a3 .hero{padding:26px 2px 6px}
+.a3 .hero h1{font-size:clamp(34px,9.6vw,54px);font-weight:800;letter-spacing:-.045em;line-height:1.15;margin:0;color:var(--t)}
+html body .a3 .hero h1{font-size:clamp(26px,8.7vw,54px)}
+.a3 .hero .l1{white-space:nowrap}
+.a3 .hero h1 em{font-style:normal;background:linear-gradient(90deg,#0071e3,#7d5cff 55%,#e0457b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.a3 .hero>.go{display:inline-block;margin-top:14px}
+.a3 .hero p{margin:12px 0 0;font-size:17px;line-height:1.5;letter-spacing:-.015em;color:var(--g)}
+.a3 .pills{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 14px}
+.a3 .pills span{background:#fff;border-radius:999px;padding:9px 14px;font-size:14.5px;color:var(--g);box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.a3 .pills b{color:var(--t);margin-right:5px}.a3 .pills span:first-child b{color:var(--b)}
+.a3 a.go{color:var(--b);text-decoration:none;font-weight:600}
+.a3 .tile{background:#fff;border-radius:28px;padding:28px 24px 26px;box-shadow:0 8px 34px rgba(0,0,0,.055)}
+.a3 .tile h2{display:flex;gap:12px;align-items:flex-start;font-size:22px;font-weight:700;letter-spacing:-.035em;line-height:1.35;margin:0;color:var(--t)}
+.a3 .tile h2 i{flex:none;width:30px;height:30px;border-radius:50%;background:#f5f5f7;color:var(--g);font-style:normal;font-size:14px;font-weight:800;letter-spacing:0;display:grid;place-items:center}
+.a3 .hint{margin:10px 0 0;font-size:16px;line-height:1.5;letter-spacing:-.015em;color:var(--b)}
+.a3 ul.st{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.a3 ul.st li{border:1px solid var(--h);border-radius:16px;padding:15px 17px;margin:0}
+.a3 ul.st b{display:block;font-size:17.5px;font-weight:600;letter-spacing:-.025em;line-height:1.4;color:var(--t)}
+.a3 ul.st span{display:block;margin-top:4px;font-size:15.5px;line-height:1.5;letter-spacing:-.01em;color:var(--g)}
+.a3 ul.st span.both{color:var(--b);font-weight:600}
+.a3 .pair{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.a3 .pair div{border:1px solid var(--h);border-radius:16px;padding:16px 17px}
+.a3 .pair b{display:block;font-size:19px;font-weight:700;letter-spacing:-.03em;color:var(--t)}
+.a3 .pair small{display:block;margin-top:2px;font-size:15px;color:var(--g)}
+.a3 .ds{margin-top:12px}
+.a3 details.d{border-top:1px solid var(--h);padding:0;margin:0;background:none}
+.a3 details.d:first-child{border-top:0}
+.a3 details.d summary{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:16px 0;font-size:17.5px;font-weight:600;letter-spacing:-.025em;color:var(--t);cursor:pointer}
+.a3 details.d summary::-webkit-details-marker{display:none}
+.a3 details.d summary::before{content:none}
+.a3 details.d summary::after{content:"";width:8px;height:8px;border:solid #86868b;border-width:0 2px 2px 0;transform:rotate(45deg);margin:5px 4px 0 0;flex:none}
+.a3 details.d[open] summary::after{transform:rotate(225deg);margin-top:10px}
+.a3 details.d p{margin:0 0 18px;font-size:16px;line-height:1.6;color:var(--g)}
+.a3 .btn{display:block;text-align:center;background:#fee500;color:#191600;border-radius:16px;padding:16px;font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;margin-top:18px}
+.a3 .end .go{display:block;margin-top:16px;font-size:16px;text-align:center}
+.a3 .who{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.a3 .who>div{border:1px solid var(--h);border-radius:16px;padding:16px 15px}
+.a3 .who b{display:block;font-size:19px;font-weight:700;letter-spacing:-.03em;color:var(--t)}
+.a3 .who small{display:block;margin:2px 0 12px;font-size:14.5px;color:var(--g)}
+.a3 .who p{margin:0;padding:9px 0;border-top:1px solid var(--h);font-size:16px;letter-spacing:-.02em;color:var(--t);display:flex;justify-content:space-between;align-items:center}
+.a3 .who p em{font-style:normal;font-weight:700;color:var(--b);font-size:15px}
+.a3 .who p.x{color:#86868b}.a3 .who p.x em{color:#86868b;font-weight:500}
+.a3 .wmemo .go{display:inline-block;margin-top:8px}
+.a3 .wmemo{margin:14px 0 0;font-size:15.5px;line-height:1.55;letter-spacing:-.01em;color:var(--g)}
+.a3 details.q{background:#fff;border:0;border-radius:28px;padding:0;margin:0;box-shadow:0 8px 34px rgba(0,0,0,.055);scroll-margin-top:72px}
+.a3 details.q summary{list-style:none;display:block;position:relative;padding:26px 52px 24px 24px;cursor:pointer}
+.a3 details.q summary::-webkit-details-marker{display:none}
+.a3 details.q summary::before{content:none}
+.a3 details.q summary::after{content:"";position:absolute;right:26px;top:35px;width:8px;height:8px;border:solid #86868b;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.a3 details.q[open] summary::after{transform:rotate(225deg);top:40px}
+.a3 details.q .t{display:flex;gap:12px;align-items:flex-start;font-size:20px;font-weight:700;letter-spacing:-.035em;line-height:1.45;color:var(--t)}
+.a3 details.q .t i{flex:none;width:30px;height:30px;border-radius:50%;background:#f5f5f7;color:var(--g);font-style:normal;font-size:14px;font-weight:800;letter-spacing:0;display:grid;place-items:center}
+.a3 details.q .ans{display:block;margin-top:10px;margin-right:-28px;font-size:16px;font-weight:400;line-height:1.55;letter-spacing:-.015em;color:var(--b)}
+.a3 details.q .m{margin:-6px 24px 26px;padding:14px 0 0;border-top:1px solid var(--h);font-size:16px;line-height:1.65;letter-spacing:-.01em;color:var(--g)}
 </style>
 </head>
 <body>
 <header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="../">1분 확인</a><a href="../ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
 
-<main>
-<header class="top">
-  <h1>양성화, <em>자주 묻는 질문</em> 10가지</h1>
-  <p>실제로 많이 들어온 질문을 골라 답했습니다. 궁금한 것만 눌러 보세요.</p>
+<main class="a3">
+<header class="hero">
+  <h1>양성화,<br><em>자주 묻는 질문</em></h1>
+  <p>많이 들어온 질문 10가지에 답했습니다. 질문을 누르시면 자세한 설명이 나옵니다.</p>
 </header>
 
-<section class="fqs" aria-label="자주 묻는 질문">
-  <details class="fq" id="old"><summary><i>1</i><span>허가 없이 지은 오래된 집도 되나요?</span></summary><div><p class="a">대상이 될 수 있습니다. 건축물대장이 없는 무허가 주택도 신고할 수 있습니다. 오래된 것은 문제가 되지 않습니다.</p><p>집으로 쓰고 있는지, 면적이 기준 안에 드는지, 2023년 12월 31일 전에 완공됐는지, 땅과 도로에 문제가 없는지를 봅니다. 대장이 있는지는 직접 발급받아 확인하실 수 있습니다. <a href="ledger.html">건축물대장 발급 방법 →</a></p></div></details>
-  <details class="fq" id="area"><summary><i>2</i><span>면적이 얼마까지 되나요?</span></summary><div><p class="a">단독주택은 165㎡(약 50평)까지, 다가구주택은 660㎡(약 200평)까지입니다. 다세대주택은 한 세대의 전용면적이 85㎡ 이하여야 합니다.</p><p>모두 허가 없이 늘린 부분까지 더한 면적입니다. 단독주택은 지역 조례가 있으면 330㎡까지 넓어질 수 있습니다. 방만 빌려주는 다중주택은 단독주택 기준으로 봅니다. 허가받은 면적은 건축물대장에 나옵니다. <a href="ledger.html">건축물대장 발급 방법 →</a></p></div></details>
-  <details class="fq" id="shop"><summary><i>3</i><span>1층이 가게인 건물은 면적을 어디까지 세나요?</span></summary><div><p class="a">가게까지 합친 건물 전체 면적으로 봅니다. 집으로 쓰는 층만 세는 것이 아닙니다.</p><p>예를 들어 집이 400㎡, 가게와 사무실이 276㎡인 다가구주택은 모두 676㎡라서 660㎡ 기준을 넘습니다. 또 집으로 쓰는 면적이 건물 전체의 절반 이상이어야 합니다.</p></div></details>
-  <details class="fq" id="convert"><summary><i>4</i><span>가게로 허가받은 곳을 집으로 쓰고 있어요.</span></summary><div><p class="a">2023년 12월 31일 전부터 집으로 써 왔다면 대상이 될 수 있습니다.</p><p>불이 났을 때 피할 수 있는지 같은 안전 기준과 주차 기준을 맞춰야 합니다. 언제부터 집으로 썼는지 보여 줄 임대차계약서나 전입 기록을 미리 찾아 두시면 좋습니다.</p></div></details>
-  <details class="fq" id="rooms"><summary><i>5</i><span>방을 나눠서 세대를 늘렸는데 괜찮나요?</span></summary><div><p class="a">대상이 될 수 있지만, 안전 기준과 주차 기준을 함께 봅니다.</p><p>벽을 세워 세대를 나눈 경우에는 주차장을 더 만들어야 할 수 있습니다. 이 기준은 지역 조례로 줄거나 면제될 수 있어 지역마다 다릅니다.</p></div></details>
-  <details class="fq" id="cut"><summary><i>6</i><span>면적이 조금 넘는데, 일부를 뜯으면 되나요?</span></summary><div><p class="a">어렵습니다. 2023년 12월 31일 당시의 면적으로 판단합니다.</p><p>그때 이미 기준을 넘었다면, 지금 일부를 철거해 면적을 맞춰도 대상이 되지 않는다고 국토교통부 가이드가 설명합니다. 먼저 뜯지 마시고 확인부터 하세요.</p></div></details>
-  <details class="fq" id="fine"><summary><i>7</i><span>과태료는 얼마나 나오나요?</span></summary><div><p class="a">이행강제금 5회분이 기준입니다. 이미 내신 이행강제금이 있으면 그만큼 줄어듭니다.</p><p>추가로 늘린 부분 없이 다섯 번 이상 부과받으셨다면 과태료를 매기지 않습니다. 단속된 적이 없는 집도 신고하면 과태료가 나옵니다. 정확한 금액은 구청이나 시청이 정합니다.</p></div></details>
-  <details class="fq" id="before"><summary><i>8</i><span>제가 한 것이 아니라 전 주인이 늘린 거예요.</span></summary><div><p class="a">누가 늘렸는지와 상관없이 지금 주인이 신고할 수 있습니다.</p><p>과태료도 지금 주인에게 나옵니다. 전 주인이 내지 않은 이행강제금이 있더라도, 지금 주인에게 밀린 것이 없으면 신고할 수 있습니다.</p></div></details>
-  <details class="fq" id="ordinance"><summary><i>9</i><span>우리 동네 조례가 아직 없는데 기다려야 하나요?</span></summary><div><p class="a">대부분은 기다리지 않고 먼저 확인하실 수 있습니다.</p><p>조례에 따라 달라지는 것은 주로 주차 기준과 165㎡를 넘는 단독주택입니다. 나머지는 지금 볼 수 있습니다. 신고 기간은 2028년 6월 16일까지입니다. <a href="../ordinance.html">우리 동네 조례 보기 →</a></p></div></details>
-  <details class="fq" id="cost"><summary><i>10</i><span>비용은 얼마나 드나요?</span></summary><div><p class="a">사전 검토 5만 원부터 시작합니다. 다음 단계로 진행하시면 전액 공제됩니다.</p><p>끝까지 진행했을 때의 총액은 건물에 따라 다릅니다. 세 번만 누르시면 예상 금액이 나옵니다. <a href="cost.html">비용 계산해 보기 →</a></p></div></details>
-</section>
+<details class="q" id="old"><summary><span class="t"><i>1</i><span>허가 없이 지은 오래된 집도 되나요?</span></span><span class="ans">대상이 될 수 있습니다. 건축물대장이 없는 무허가 주택도 신고할 수 있습니다. 오래된 것은 문제가 되지 않습니다.</span></summary><p class="m">집으로 쓰고 있는지, 면적이 기준 안에 드는지, 2023년 12월 31일 전에 완공됐는지, 땅과 도로에 문제가 없는지를 봅니다. 대장이 있는지는 직접 발급받아 확인하실 수 있습니다. <a class="go" href="ledger.html">건축물대장 발급 방법 →</a></p></details>
 
-<section class="card">
+<details class="q" id="area"><summary><span class="t"><i>2</i><span>면적이 얼마까지 되나요?</span></span><span class="ans">단독주택은 165㎡(약 50평)까지, 다가구주택은 660㎡(약 200평)까지입니다. 다세대주택은 한 세대의 전용면적이 85㎡ 이하여야 합니다.</span></summary><p class="m">모두 허가 없이 늘린 부분까지 더한 면적입니다. 단독주택은 지역 조례가 있으면 330㎡까지 넓어질 수 있습니다. 방만 빌려주는 다중주택은 단독주택 기준으로 봅니다. 허가받은 면적은 건축물대장에 나옵니다. <a class="go" href="ledger.html">건축물대장 발급 방법 →</a></p></details>
+
+<details class="q" id="shop"><summary><span class="t"><i>3</i><span>1층이 가게인 건물은 면적을 어디까지 세나요?</span></span><span class="ans">가게까지 합친 건물 전체 면적으로 봅니다. 집으로 쓰는 층만 세는 것이 아닙니다.</span></summary><p class="m">예를 들어 집이 400㎡, 가게와 사무실이 276㎡인 다가구주택은 모두 676㎡라서 660㎡ 기준을 넘습니다. 또 집으로 쓰는 면적이 건물 전체의 절반 이상이어야 합니다.</p></details>
+
+<details class="q" id="convert"><summary><span class="t"><i>4</i><span>가게로 허가받은 곳을 집으로 쓰고 있어요.</span></span><span class="ans">2023년 12월 31일 전부터 집으로 써 왔다면 대상이 될 수 있습니다.</span></summary><p class="m">불이 났을 때 피할 수 있는지 같은 안전 기준과 주차 기준을 맞춰야 합니다. 언제부터 집으로 썼는지 보여 줄 임대차계약서나 전입 기록을 미리 찾아 두시면 좋습니다.</p></details>
+
+<details class="q" id="rooms"><summary><span class="t"><i>5</i><span>방을 나눠서 세대를 늘렸는데 괜찮나요?</span></span><span class="ans">대상이 될 수 있지만, 안전 기준과 주차 기준을 함께 봅니다.</span></summary><p class="m">벽을 세워 세대를 나눈 경우에는 주차장을 더 만들어야 할 수 있습니다. 이 기준은 지역 조례로 줄거나 면제될 수 있어 지역마다 다릅니다.</p></details>
+
+<details class="q" id="cut"><summary><span class="t"><i>6</i><span>면적이 조금 넘는데, 일부를 뜯으면 되나요?</span></span><span class="ans">어렵습니다. 2023년 12월 31일 당시의 면적으로 판단합니다.</span></summary><p class="m">그때 이미 기준을 넘었다면, 지금 일부를 철거해 면적을 맞춰도 대상이 되지 않는다고 국토교통부 가이드가 설명합니다. 먼저 뜯지 마시고 확인부터 하세요.</p></details>
+
+<details class="q" id="fine"><summary><span class="t"><i>7</i><span>과태료는 얼마나 나오나요?</span></span><span class="ans">이행강제금 5회분이 기준입니다. 이미 내신 이행강제금이 있으면 그만큼 줄어듭니다.</span></summary><p class="m">추가로 늘린 부분 없이 다섯 번 이상 부과받으셨다면 과태료를 매기지 않습니다. 단속된 적이 없는 집도 신고하면 과태료가 나옵니다. 정확한 금액은 구청이나 시청이 정합니다.</p></details>
+
+<details class="q" id="before"><summary><span class="t"><i>8</i><span>제가 한 것이 아니라 전 주인이 늘린 거예요.</span></span><span class="ans">누가 늘렸는지와 상관없이 지금 주인이 신고할 수 있습니다.</span></summary><p class="m">과태료도 지금 주인에게 나옵니다. 전 주인이 내지 않은 이행강제금이 있더라도, 지금 주인에게 밀린 것이 없으면 신고할 수 있습니다.</p></details>
+
+<details class="q" id="ordinance"><summary><span class="t"><i>9</i><span>우리 동네 조례가 아직 없는데 기다려야 하나요?</span></span><span class="ans">대부분은 기다리지 않고 먼저 확인하실 수 있습니다.</span></summary><p class="m">조례에 따라 달라지는 것은 주로 주차 기준과 165㎡를 넘는 단독주택입니다. 나머지는 지금 볼 수 있습니다. 신고 기간은 2028년 6월 16일까지입니다. <a class="go" href="../ordinance.html">우리 동네 조례 보기 →</a></p></details>
+
+<details class="q" id="cost"><summary><span class="t"><i>10</i><span>비용은 얼마나 드나요?</span></span><span class="ans">사전 검토 5만 원부터 시작합니다. 다음 단계로 진행하시면 전액 공제됩니다.</span></summary><p class="m">끝까지 진행했을 때의 총액은 건물에 따라 다릅니다. 세 번만 누르시면 예상 금액이 나옵니다. <a class="go" href="cost.html">비용 계산해 보기 →</a></p></details>
+
+<section class="tile end">
   <h2>우리 집은 어떤지 궁금하시면</h2>
-  <p>건물마다 사정이 달라 같은 질문도 답이 달라질 수 있습니다. 건물 주소와 늘리거나 바꾼 부분을 카카오톡으로 보내 주세요. 이 단계에서는 구청에 아무것도 제출하지 않습니다.</p>
-  <div class="contact">
-    <a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener" class="kakao"><small>주소와 바꾼 부분을 보내 주세요</small><strong>카카오톡으로 문의하기</strong></a>
-    <a href="../index.html" class="plain"><small>일곱 가지만 고르면 됩니다</small><strong>1분 확인 해 보기</strong></a>
-  </div>
+  <p class="hint">건물마다 사정이 달라 같은 질문도 답이 달라질 수 있습니다.</p>
+  <p class="wmemo">건물 주소와 늘리거나 바꾼 부분을 카카오톡으로 보내 주세요. 이 단계에서는 구청에 아무것도 제출하지 않습니다.</p>
+  <a class="btn" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
+  <a class="go" href="../index.html">1분 확인 해 보기</a>
 </section>
 
 <footer class="fine">

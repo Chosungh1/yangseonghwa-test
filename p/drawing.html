@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>건축물현황도 떼는 법 - 건축사 조성현의 공간노트</title>
+<title>건축물현황도 발급 방법 - 건축사 조성현의 공간노트</title>
 <meta name="description" content="2차 검토에 필요한 건축물현황도(배치도·평면도)를 건물 소유자가 직접 발급받는 방법을 정리했습니다.">
 <meta name="theme-color" content="#f5f5f7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -184,62 +184,109 @@ details p{margin:6px 0 0;color:var(--sub);font-size:15px}
 html body .pcta{margin:14px 0 6px}
 </style>
 <script src="v2.js" defer></script>
+<style>
+.a3{--t:#1d1d1f;--g:#6e6e73;--b:#0071e3;--h:#e3e3e8}
+html body main.a3{gap:16px}
+.a3 .hero{padding:26px 2px 6px}
+.a3 .hero h1{font-size:clamp(34px,9.6vw,54px);font-weight:800;letter-spacing:-.045em;line-height:1.15;margin:0;color:var(--t)}
+.a3 .hero h1 em{font-style:normal;background:linear-gradient(90deg,#0071e3,#7d5cff 55%,#e0457b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.a3 .hero p{margin:12px 0 0;font-size:17px;line-height:1.5;letter-spacing:-.015em;color:var(--g)}
+.a3 .pills{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 14px}
+.a3 .pills span{background:#fff;border-radius:999px;padding:9px 14px;font-size:14.5px;color:var(--g);box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.a3 .pills b{color:var(--t);margin-right:5px}.a3 .pills span:first-child b{color:var(--b)}
+.a3 a.go{color:var(--b);text-decoration:none;font-weight:600}
+.a3 .tile{background:#fff;border-radius:28px;padding:28px 24px 26px;box-shadow:0 8px 34px rgba(0,0,0,.055)}
+.a3 .tile h2{display:flex;gap:12px;align-items:flex-start;font-size:22px;font-weight:700;letter-spacing:-.035em;line-height:1.35;margin:0;color:var(--t)}
+.a3 .tile h2 i{flex:none;width:30px;height:30px;border-radius:50%;background:#f5f5f7;color:var(--g);font-style:normal;font-size:14px;font-weight:800;letter-spacing:0;display:grid;place-items:center}
+.a3 .hint{margin:10px 0 0;font-size:16px;line-height:1.5;letter-spacing:-.015em;color:var(--b)}
+.a3 ul.st{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.a3 ul.st li{border:1px solid var(--h);border-radius:16px;padding:15px 17px;margin:0}
+.a3 ul.st b{display:block;font-size:17.5px;font-weight:600;letter-spacing:-.025em;line-height:1.4;color:var(--t)}
+.a3 ul.st span{display:block;margin-top:4px;font-size:15.5px;line-height:1.5;letter-spacing:-.01em;color:var(--g)}
+.a3 ul.st span.both{color:var(--b);font-weight:600}
+.a3 .pair{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.a3 .pair div{border:1px solid var(--h);border-radius:16px;padding:16px 17px}
+.a3 .pair b{display:block;font-size:19px;font-weight:700;letter-spacing:-.03em;color:var(--t)}
+.a3 .pair small{display:block;margin-top:2px;font-size:15px;color:var(--g)}
+.a3 .ds{margin-top:12px}
+.a3 details.d{border-top:1px solid var(--h);padding:0;margin:0;background:none}
+.a3 details.d:first-child{border-top:0}
+.a3 details.d summary{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:16px 0;font-size:17.5px;font-weight:600;letter-spacing:-.025em;color:var(--t);cursor:pointer}
+.a3 details.d summary::-webkit-details-marker{display:none}
+.a3 details.d summary::before{content:none}
+.a3 details.d summary::after{content:"";width:8px;height:8px;border:solid #86868b;border-width:0 2px 2px 0;transform:rotate(45deg);margin:5px 4px 0 0;flex:none}
+.a3 details.d[open] summary::after{transform:rotate(225deg);margin-top:10px}
+.a3 details.d p{margin:0 0 18px;font-size:16px;line-height:1.6;color:var(--g)}
+.a3 .btn{display:block;text-align:center;background:#fee500;color:#191600;border-radius:16px;padding:16px;font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;margin-top:18px}
+.a3 .end .go{display:block;margin-top:16px;font-size:16px;text-align:center}
+</style>
 </head>
 <body>
 <header class="nav"><div><b>건축사 조성현의 공간노트</b><nav><a href="../">1분 확인</a><a href="../ordinance.html">우리 동네 조례</a><a href="cost.html">비용</a><a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">문의</a></nav></div></header>
 
-<main>
-<nav class="pgtabs" aria-label="안내 페이지"><a href="review.html">사전 검토 안내<small>서류 검토 · 샘플 결과표</small></a><a href="guide.html">진행·비용 안내<small>단계별 비용과 준비 서류</small></a></nav>
-
-<header class="top">
-  <h1>건축물현황도, <em>이렇게 떼시면</em> 됩니다</h1>
-  <p>2차 검토는 허가받을 때의 도면과 지금 건물을 견주는 일입니다. 그 도면은 건물 주인이 직접 떼시는 것이 가장 빠릅니다.</p>
+<main class="a3">
+<header class="hero">
+  <h1>건축물현황도, <em>이렇게 발급합니다</em></h1>
+  <p>2차 검토는 허가받을 때의 도면과 지금 건물을 견주는 일입니다. 그 도면은 건물 소유자가 직접 발급받으시는 것이 가장 빠릅니다.</p>
+  <div class="pills"><span><b>무료</b>세움터</span><span><b>한 면 100원</b>방문 발급</span></div>
+  <a class="go" href="ledger.html">건축물대장 발급 방법 →</a>
 </header>
 
-<section class="card">
-  <h2>건축물현황도가 무엇인가요</h2>
-  <ul>
-    <li>구청이 건축물대장과 함께 보관하는 <b>배치도와 층별 평면도</b>입니다.</li>
-    <li>평면도는 집 안 구조가 나오는 서류라서 <b>건물 소유자</b>나 소유자의 동의를 받은 사람만 뗄 수 있습니다. 그래서 주인이 직접 떼시면 위임장을 주고받는 시간이 줄어듭니다.</li>
-    <li>사전 검토 결과를 받으실 때 미리 떼어 두시면 2차 검토 날짜를 빨리 잡을 수 있습니다.</li>
+<section class="tile">
+  <h2>건축물현황도가 무엇인가요?</h2>
+  <p class="hint">구청이 건축물대장과 함께 보관하는 도면입니다.</p>
+  <div class="pair"><div><b>배치도</b><small>땅 위의 건물 위치</small></div><div><b>평면도</b><small>층마다 집 안 구조</small></div></div>
+</section>
+
+<section class="tile">
+  <h2>누가 발급받을 수 있나요?</h2>
+  <p class="hint">평면도는 집 안 구조가 나와서 정해진 사람만 발급 가능합니다.</p>
+  <ul class="st">
+    <li><b>건물 소유자</b><span>신분증이나 본인 인증으로 바로 신청합니다. 위임장을 주고받는 시간이 들지 않습니다.</span></li>
+    <li><b>소유자의 배우자, 부모, 자녀</b><span>가족 관계를 확인하는 서류가 필요할 수 있습니다.</span></li>
+    <li><b>소유자의 동의를 받은 사람</b><span>동의서나 위임장이 필요합니다.</span></li>
   </ul>
 </section>
 
-<h2 style="margin:28px 4px 10px;font-size:22px">방법 1 · 인터넷으로 떼기 <small style="font-weight:500;color:var(--sub);font-size:14px">무료</small></h2>
-<ol class="flow">
-  <li><span class="fn">1</span><div><b>세움터에 들어갑니다</b><small>국토교통부 건축행정시스템 · <a href="https://www.eais.go.kr" target="_blank" rel="noopener">www.eais.go.kr</a></small></div></li>
-  <li><span class="fn">2</span><div><b>‘건축물대장 발급’을 고릅니다</b><small>회원이 아니어도 됩니다</small></div></li>
-  <li><span class="fn">3</span><div><b>본인 인증을 합니다</b><small>화면에서 안내하는 인증서로 소유자 본인임을 확인합니다</small></div></li>
-  <li><span class="fn">4</span><div><b>건물 주소를 넣고 대장을 고릅니다</b><small>단독·다가구는 일반건축물대장, 다세대·연립은 내 세대(전유부)</small></div></li>
-  <li><span class="fn">5</span><div><b>‘건축물현황도’에서 배치도와 평면도를 모두 체크합니다</b><small>층이 여러 개면 모든 층을 고릅니다</small></div></li>
-  <li><span class="fn">6</span><div><b>PDF로 저장해 카카오톡 채널로 보내 주세요</b><small>휴대폰으로 찍은 사진보다 PDF 파일이 정확합니다</small></div></li>
-</ol>
-<p class="sub" style="margin:-10px 2px 0">세움터 화면과 메뉴 이름은 바뀔 수 있습니다. 막히는 곳이 있으면 화면을 찍어 카카오톡 채널로 보내 주세요.</p>
-
-<section class="card">
-  <h2>방법 2 · 구청, 동사무소, 면사무소에 가서 떼기</h2>
-  <ul>
-    <li>건물 소유자가 신분증을 가지고 <b>시청·군청·구청</b>이나 가까운 <b>동사무소(주민센터)·읍사무소·면사무소</b>에 가시면 됩니다. 건물이 다른 동네에 있어도 됩니다.</li>
-    <li>창구에서 “건축물현황도, <b>배치도와 모든 층 평면도</b>를 떼러 왔다”고 말씀하시면 됩니다.</li>
-    <li>수수료는 도면 한 면에 100원입니다. 지역에 따라 더 낮을 수 있습니다.</li>
-    <li>소유자의 배우자, 부모, 자녀도 뗄 수 있습니다. 가족 관계를 확인하는 서류가 필요할 수 있으니 가시기 전에 가실 곳에 전화로 확인해 주세요.</li>
+<section class="tile">
+  <h2><i>1</i><span>세움터에서 발급</span></h2>
+  <p class="hint">인터넷 · 무료</p>
+  <ul class="st">
+    <li><b>세움터에 들어갑니다</b><span><a class="go" href="https://www.eais.go.kr" target="_blank" rel="noopener">www.eais.go.kr</a><br>국토교통부 건축행정시스템입니다.</span></li>
+    <li><b>‘건축물현황도 발급’을 고릅니다</b><span>민원서비스의 발급서비스 안에 있습니다.</span></li>
+    <li><b>소유자 본인 인증을 합니다</b><span>화면에서 안내하는 인증서로 확인합니다.</span></li>
+    <li><b>건물 주소를 넣고 대장을 고릅니다</b><span>단독·다가구는 일반건축물대장, 다세대·연립은 우리 집(전유부)입니다.</span></li>
+    <li><b>배치도와 평면도를 모두 고릅니다</b><span>층이 여러 개면 모든 층을 고릅니다.</span></li>
+    <li><b>PDF로 저장해 카카오톡 채널로 보내 주세요</b><span>휴대폰으로 찍은 사진보다 PDF 파일이 정확합니다.</span></li>
   </ul>
 </section>
 
-<section class="card">
+<section class="tile">
+  <h2><i>2</i><span>구청, 동사무소, 면사무소에서 발급</span></h2>
+  <p class="hint">도면 한 면에 100원 · 지역에 따라 더 낮을 수 있습니다</p>
+  <ul class="st">
+    <li><b>신분증을 가지고 가까운 곳으로 갑니다</b><span>시청·군청·구청, 동사무소(주민센터), 읍사무소·면사무소 모두 됩니다. 건물이 있는 동네가 아니어도 됩니다.</span></li>
+    <li><b>“건축물현황도 발급해 주세요”</b><span>배치도와 모든 층 평면도를 함께 달라고 말씀하세요.</span></li>
+    <li><b>가족이 가실 때는 먼저 전화해 보세요</b><span>필요한 서류가 지역마다 다를 수 있습니다.</span></li>
+  </ul>
+</section>
+
+<section class="tile">
   <h2>이런 경우에는</h2>
-  <details><summary>현황도가 없다고 나옵니다</summary><p>오래된 건물은 현황도가 남아 있지 않을 수 있습니다. 그대로 알려 주세요. 이때는 허가받을 때 낸 서류를 정보공개청구로 받아 봅니다. 소유자 본인이 정보공개포털(<a href="https://www.open.go.kr" target="_blank" rel="noopener">www.open.go.kr</a>)에서 청구하실 수 있고, 청구할 내용은 사무소가 적어 드립니다. 법으로 정한 결정 기한은 10일이며 한 차례 연장될 수 있습니다. 도면이 끝내 없으면 건축물대장의 층별 면적, 현장 확인, 연도별 항공사진으로 판단합니다.</p></details>
-  <details><summary>인터넷도 방문도 어렵습니다</summary><p>위임장을 받아 사무소가 발급하거나 청구합니다. 양식은 보내 드립니다. 서류를 주고받는 시간만큼 2차 검토 날짜가 늦어지고, 인감 날인 위임장과 인감증명서 원본을 요구하는 지역은 우편으로 받아야 합니다.</p></details>
-  <details><summary>공동 소유이거나 주인이 따로 있습니다</summary><p>접수는 건물 소유주 명의로 진행합니다. 현황도도 소유자가 떼거나 소유자의 동의를 받아야 합니다.</p></details>
-  <details><summary>도면과 지금 건물이 많이 다릅니다</summary><p>괜찮습니다. 다른 부분을 찾는 것이 2차 검토입니다. 받으신 그대로 보내 주세요.</p></details>
+  <div class="ds">
+  <details class="d"><summary>현황도가 없다고 나옵니다</summary><p>오래된 건물은 현황도가 남아 있지 않을 수 있습니다. 그대로 알려 주세요. 이때는 허가받을 때 낸 서류를 정보공개청구로 받아 봅니다. 소유자 본인이 정보공개포털(<a class="go" href="https://www.open.go.kr" target="_blank" rel="noopener">www.open.go.kr</a>)에서 청구하실 수 있고, 청구할 내용은 사무소가 적어 드립니다. 법으로 정한 결정 기한은 10일이며 한 차례 연장될 수 있습니다. 도면이 끝내 없으면 건축물대장의 층별 면적, 현장 확인, 연도별 항공사진으로 판단합니다.</p></details>
+  <details class="d"><summary>인터넷도 방문도 어렵습니다</summary><p>위임장을 받아 사무소가 발급하거나 청구합니다. 양식은 보내 드립니다. 서류를 주고받는 시간만큼 2차 검토 날짜가 늦어지고, 인감 날인 위임장과 인감증명서 원본을 요구하는 지역은 우편으로 받아야 합니다.</p></details>
+  <details class="d"><summary>공동 소유이거나 주인이 따로 있습니다</summary><p>접수는 건물 소유주 명의로 진행합니다. 현황도도 소유자가 발급받거나 소유자의 동의를 받아야 합니다.</p></details>
+  <details class="d"><summary>도면과 지금 건물이 많이 다릅니다</summary><p>괜찮습니다. 다른 부분을 찾는 것이 2차 검토입니다. 받으신 그대로 보내 주세요.</p></details>
+  <details class="d"><summary>화면이 안내와 다릅니다</summary><p>세움터 화면과 메뉴 이름은 바뀔 수 있습니다. 막히는 곳이 있으면 화면을 찍어 카카오톡 채널로 보내 주세요.</p></details>
+  </div>
 </section>
 
-<section class="card">
-  <h2>보내실 곳</h2>
-  <div class="contact">
-    <a href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener" class="kakao"><small>PDF 파일을 그대로 보내 주세요</small><strong>카카오톡 채널로 보내기</strong></a>
-    <a href="guide.html" class="plain"><small>단계별 비용과 준비 서류</small><strong>진행·비용 안내 보기</strong></a>
-  </div>
+<section class="tile end">
+  <h2>발급받으신 도면을 보내 주세요</h2>
+  <p class="hint">PDF 파일을 그대로 보내 주시면 됩니다.</p>
+  <a class="btn" href="https://pf.kakao.com/_pesxmX/chat" target="_blank" rel="noopener">카카오톡으로 보내기</a>
+  <a class="go" href="guide.html">진행·비용 안내 보기</a>
 </section>
 
 <footer class="fine">

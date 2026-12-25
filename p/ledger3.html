@@ -220,6 +220,15 @@ html body main.a3{gap:16px}
 .a3 details.d p{margin:0 0 18px;font-size:16px;line-height:1.6;color:var(--g)}
 .a3 .btn{display:block;text-align:center;background:#fee500;color:#191600;border-radius:16px;padding:16px;font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;margin-top:18px}
 .a3 .end .go{display:block;margin-top:16px;font-size:16px;text-align:center}
+.a3 .who{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.a3 .who>div{border:1px solid var(--h);border-radius:16px;padding:16px 15px}
+.a3 .who b{display:block;font-size:19px;font-weight:700;letter-spacing:-.03em;color:var(--t)}
+.a3 .who small{display:block;margin:2px 0 12px;font-size:14.5px;color:var(--g)}
+.a3 .who p{margin:0;padding:9px 0;border-top:1px solid var(--h);font-size:16px;letter-spacing:-.02em;color:var(--t);display:flex;justify-content:space-between;align-items:center}
+.a3 .who p em{font-style:normal;font-weight:700;color:var(--b);font-size:15px}
+.a3 .who p.x{color:#86868b}.a3 .who p.x em{color:#86868b;font-weight:500}
+.a3 .wmemo .go{display:inline-block;margin-top:8px}
+.a3 .wmemo{margin:14px 0 0;font-size:15.5px;line-height:1.55;letter-spacing:-.01em;color:var(--g)}
 </style>
 </head>
 <body>
@@ -230,8 +239,17 @@ html body main.a3{gap:16px}
   <h1>건축물대장, <em>주소만 있으면</em> 발급 가능합니다</h1>
   <p>집주인이 아니어도 됩니다. 부모님 댁 대장도 위임장 없이 신청할 수 있습니다.</p>
   <div class="pills"><span><b>무료</b>정부24·세움터</span><span><b>500원</b>동사무소 방문</span></div>
-  <a class="go" href="drawing.html">도면도 필요하시면, 건축물현황도 발급 방법 →</a>
 </header>
+
+<section class="tile">
+  <h2>대장과 도면은 다릅니다</h2>
+  <p class="hint">대장은 누구나, 집 안 도면은 소유자가 발급받습니다.</p>
+  <div class="who">
+    <div><b>누구나</b><small>주소만 있으면</small><p>건축물대장<em>가능</em></p><p class="x">평면도<em>불가</em></p></div>
+    <div><b>건물 소유자</b><small>본인 확인 후</small><p>건축물대장<em>가능</em></p><p>평면도<em>가능</em></p></div>
+  </div>
+  <p class="wmemo">건축물대장에는 면적, 층수, 용도가 글자로 나옵니다. 집 안 구조가 그려진 평면도는 건축물현황도에 들어 있습니다. 소유자의 가족이나 동의를 받은 사람도 서류를 갖추면 발급 가능합니다.<br><a class="go" href="drawing.html">평면도가 필요하시면, 건축물현황도 발급 방법 →</a></p>
+</section>
 
 <section class="tile">
   <h2>다세대·연립(빌라)인가요?</h2>
